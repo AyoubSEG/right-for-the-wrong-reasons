@@ -1,0 +1,7 @@
+,,shared_vm_goodware_flagged,shared_vm_goodware_flagged,control_goodware_flagged,control_goodware_flagged,shared_vm_ransomware_recall,shared_vm_ransomware_recall
+,,mean,std,mean,std,mean,std
+version,feature_set,,,,,,
+RFE,all,0.0,0.0,0.02,0.0079,0.8714,0.002
+RFE,only_behaviour,0.0269,0.0105,0.1104,0.0161,0.949,0.0056
+RFE,without_env_identity,0.0,0.0,0.0181,0.005,0.9543,0.0073
+RFE,without_identity_sandbox_provenance,0.0,0.0,0.0199,0.0076,0.9416,0.0303

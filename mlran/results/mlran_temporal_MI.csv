@@ -1,0 +1,4 @@
+version,feature_set,n_train,n_test,accuracy,balanced_accuracy,f1,fpr,recall
+MI,all,2830,2050,0.9385,0.9461,0.9519,0.03,0.9223
+MI,without_identity_sandbox_provenance,2830,2050,0.9371,0.9454,0.9506,0.0286,0.9193
+MI,only_behaviour,2830,2050,0.7932,0.8341,0.818,0.0372,0.7054

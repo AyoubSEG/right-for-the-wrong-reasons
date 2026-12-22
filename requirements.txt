@@ -1,0 +1,11 @@
+# Versions used for the article (Python 3.14.3, Windows 11)
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+scikit-learn==1.8.0
+xgboost==3.2.0
+shap==0.54.1
+matplotlib==3.10.9
+joblib==1.5.3
+tabulate==0.10.0      # results/RESULTS.md tables
+pytest==9.2.0         # tests only

@@ -1,0 +1,4 @@
+implant,n_test,recall,mean_abs_E_semantic_feats,mean_abs_E_counter_feats,v4_T1055_grounded,v4_T1014_grounded,v4_any_T1014_grounded,v3_T1055_activated,v3_T1014_activated,pct_R4,pct_R5,pct_R6,mean_ssr
+counter,606.6667,1.0,0.3885,7.5382,0.0368,0.0,0.0146,0.0729,1.0,0.0,0.3193,0.6807,0.0187
+none,573.6667,0.2432,0.7991,0.6737,0.1075,0.0,0.0026,0.123,0.0759,0.1092,0.5409,0.3499,0.2425
+semantic,760.3333,0.999,7.0748,0.355,1.0,0.0,0.0073,1.0,0.0396,1.0,0.0,0.0,0.8642

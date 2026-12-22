@@ -1,0 +1,9 @@
+task,model,group,leaky,inflation_pts
+binary,random_forest,0.9996,0.9999,0.0344
+binary,xgboost,0.9997,0.9999,0.0258
+multiclass,random_forest,0.8485,0.8745,2.6024
+multiclass,xgboost,0.8511,0.8713,2.0151
+ransomware_family,random_forest,0.4463,0.5496,10.3261
+ransomware_family,xgboost,0.4661,0.5685,10.2421
+ransomware_vs_malware,random_forest,0.7933,0.82,2.6638
+ransomware_vs_malware,xgboost,0.7886,0.8162,2.754

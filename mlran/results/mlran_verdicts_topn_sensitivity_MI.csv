@@ -1,0 +1,9 @@
+version,feature_set,top_n,n_ransomware_preds,pct_R4,pct_R5,pct_R6,mean_ssr,pct_ssr_ge_10
+MI,all,5,2352,0.0234,0.5268,0.4498,0.1299,0.5446
+MI,all,10,2352,0.0166,0.7479,0.2355,0.1611,0.6475
+MI,all,20,2352,0.0085,0.8257,0.1658,0.1697,0.6973
+MI,all,24162,2352,0.0,0.8448,0.1552,0.1251,0.6139
+MI,without_identity_sandbox_provenance,5,2340,0.0359,0.506,0.4581,0.1345,0.5218
+MI,without_identity_sandbox_provenance,10,2340,0.0389,0.7487,0.2124,0.1814,0.6406
+MI,without_identity_sandbox_provenance,20,2340,0.0265,0.8154,0.1581,0.1977,0.7282
+MI,without_identity_sandbox_provenance,14549,2340,0.0,0.844,0.156,0.1349,0.6103

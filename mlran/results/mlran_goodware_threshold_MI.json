@@ -1,0 +1,156 @@
+{
+  "n_behaviour_features": 860,
+  "rules": {
+    "presence": {
+      "version": "MI",
+      "rule": "presence",
+      "description": "presence only (article)",
+      "eligible_features": 860.0,
+      "n_ransomware_preds": 2352,
+      "pct_any_technique": 0.7644557823129252,
+      "pct_R4": 0.016581632653061226,
+      "pct_R5": 0.747874149659864,
+      "pct_R6": 0.23554421768707484,
+      "mean_ssr": 0.16112229040506074,
+      "share_counter_semantic": 0.0013972987166388441,
+      "profiled_runs": 502,
+      "profiled_with_technique": 414,
+      "runs_T1055": 309,
+      "precision_runs": 0.5230676328502415,
+      "null_runs": 0.4082258735909822,
+      "p_runs": 0.018998100189981004,
+      "precision_families": 0.411789582433764,
+      "null_families": 0.40875399610729285,
+      "p_families": 0.4560543945605439
+    },
+    "q90": {
+      "version": "MI",
+      "rule": "q90",
+      "description": "rarer than the 90th percentile of goodware",
+      "eligible_features": 751.0,
+      "n_ransomware_preds": 2352,
+      "pct_any_technique": 0.15008503401360543,
+      "pct_R4": 0.0008503401360544217,
+      "pct_R5": 0.14923469387755103,
+      "pct_R6": 0.8499149659863946,
+      "mean_ssr": 0.021514131512088735,
+      "share_counter_semantic": 0.14100545760961083,
+      "profiled_runs": 502,
+      "profiled_with_technique": 38,
+      "runs_T1055": 5,
+      "precision_runs": 0.5263157894736842,
+      "null_runs": 0.27068552631578946,
+      "p_runs": 0.11508849115088492,
+      "precision_families": 0.36363636363636365,
+      "null_families": 0.2729547860962567,
+      "p_families": 0.22207779222077792
+    },
+    "lt25": {
+      "version": "MI",
+      "rule": "lt25",
+      "description": "present in < 25% of goodware",
+      "eligible_features": 779.0,
+      "n_ransomware_preds": 2352,
+      "pct_any_technique": 0.28656462585034015,
+      "pct_R4": 0.0008503401360544217,
+      "pct_R5": 0.2857142857142857,
+      "pct_R6": 0.7134353741496599,
+      "mean_ssr": 0.04283011971518108,
+      "share_counter_semantic": 0.1196894694065185,
+      "profiled_runs": 502,
+      "profiled_with_technique": 69,
+      "runs_T1055": 5,
+      "precision_runs": 0.4782608695652174,
+      "null_runs": 0.22913502415458933,
+      "p_runs": 0.0387961203879612,
+      "precision_families": 0.2692307692307692,
+      "null_families": 0.22586376068376066,
+      "p_families": 0.2893710628937106
+    },
+    "lt50": {
+      "version": "MI",
+      "rule": "lt50",
+      "description": "present in < 50% of goodware",
+      "eligible_features": 840.8,
+      "n_ransomware_preds": 2352,
+      "pct_any_technique": 0.30017006802721086,
+      "pct_R4": 0.0012755102040816326,
+      "pct_R5": 0.29889455782312924,
+      "pct_R6": 0.6998299319727891,
+      "mean_ssr": 0.04552916761679113,
+      "share_counter_semantic": 0.11699042150490845,
+      "profiled_runs": 502,
+      "profiled_with_technique": 78,
+      "runs_T1055": 5,
+      "precision_runs": 0.40705128205128205,
+      "null_runs": 0.22757895299145298,
+      "p_runs": 0.0585941405859414,
+      "precision_families": 0.27013888888888893,
+      "null_families": 0.2263833869047619,
+      "p_families": 0.2770722927707229
+    },
+    "more_in_ransomware": {
+      "version": "MI",
+      "rule": "more_in_ransomware",
+      "description": "more frequent in ransomware than in goodware",
+      "eligible_features": 725.0,
+      "n_ransomware_preds": 2352,
+      "pct_any_technique": 0.5569727891156463,
+      "pct_R4": 0.0012755102040816326,
+      "pct_R5": 0.5556972789115646,
+      "pct_R6": 0.44302721088435376,
+      "mean_ssr": 0.07183407060326139,
+      "share_counter_semantic": 0.09068551851843819,
+      "profiled_runs": 502,
+      "profiled_with_technique": 291,
+      "runs_T1055": 5,
+      "precision_runs": 0.6265750286368842,
+      "null_runs": 0.5721590206185567,
+      "p_runs": 0.23987601239876014,
+      "precision_families": 0.6123891670905361,
+      "null_families": 0.5756167296063924,
+      "p_families": 0.1591840815918408
+    }
+  },
+  "examples": {
+    "API:NtAllocateVirtualMemory": {
+      "techniques": [
+        "T1055"
+      ],
+      "goodware": 0.9121568627450979,
+      "ransomware": 0.7643776824034333
+    },
+    "API:NtProtectVirtualMemory": {
+      "techniques": [
+        "T1055"
+      ],
+      "goodware": 0.8199999999999998,
+      "ransomware": 0.5901287553648069
+    },
+    "SIGNATURE:allocates_rwx": {
+      "techniques": [
+        "T1055"
+      ],
+      "goodware": 0.8227450980392155,
+      "ransomware": 0.5090128755364807
+    },
+    "API:NtWriteFile": {
+      "techniques": [
+        "T1486"
+      ],
+      "goodware": 0.8454901960784311,
+      "ransomware": 0.46351931330472107
+    },
+    "API:CreateProcessInternalW": {
+      "techniques": [
+        "T1106"
+      ],
+      "goodware": 0.7019607843137253,
+      "ransomware": 0.515450643776824
+    }
+  },
+  "T1055_features": {
+    "n": 14,
+    "more_frequent_in_goodware": 5
+  }
+}

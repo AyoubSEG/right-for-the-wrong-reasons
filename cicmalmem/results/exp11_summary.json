@@ -1,0 +1,137 @@
+{
+  "grid": [
+    {
+      "max_depth": 4,
+      "n_estimators": 200,
+      "learning_rate": 0.05
+    },
+    {
+      "max_depth": 4,
+      "n_estimators": 200,
+      "learning_rate": 0.1
+    },
+    {
+      "max_depth": 4,
+      "n_estimators": 400,
+      "learning_rate": 0.05
+    },
+    {
+      "max_depth": 4,
+      "n_estimators": 400,
+      "learning_rate": 0.1
+    },
+    {
+      "max_depth": 6,
+      "n_estimators": 200,
+      "learning_rate": 0.05
+    },
+    {
+      "max_depth": 6,
+      "n_estimators": 200,
+      "learning_rate": 0.1
+    },
+    {
+      "max_depth": 6,
+      "n_estimators": 400,
+      "learning_rate": 0.05
+    },
+    {
+      "max_depth": 6,
+      "n_estimators": 400,
+      "learning_rate": 0.1
+    },
+    {
+      "max_depth": 8,
+      "n_estimators": 200,
+      "learning_rate": 0.05
+    },
+    {
+      "max_depth": 8,
+      "n_estimators": 200,
+      "learning_rate": 0.1
+    },
+    {
+      "max_depth": 8,
+      "n_estimators": 400,
+      "learning_rate": 0.05
+    },
+    {
+      "max_depth": 8,
+      "n_estimators": 400,
+      "learning_rate": 0.1
+    }
+  ],
+  "summary": [
+    {
+      "task": "binary",
+      "default_accuracy_mean": 0.9997,
+      "default_accuracy_std": 0.0004,
+      "tuned_accuracy_mean": 0.9996,
+      "tuned_accuracy_std": 0.0004,
+      "default_balanced_accuracy_mean": 0.9997,
+      "default_balanced_accuracy_std": 0.0004,
+      "tuned_balanced_accuracy_mean": 0.9996,
+      "tuned_balanced_accuracy_std": 0.0004,
+      "gain_balanced_accuracy_pts": -0.01
+    },
+    {
+      "task": "multiclass",
+      "default_accuracy_mean": 0.8511,
+      "default_accuracy_std": 0.0039,
+      "tuned_accuracy_mean": 0.8569,
+      "tuned_accuracy_std": 0.0031,
+      "default_balanced_accuracy_mean": 0.7747,
+      "default_balanced_accuracy_std": 0.0057,
+      "tuned_balanced_accuracy_mean": 0.7834,
+      "tuned_balanced_accuracy_std": 0.0048,
+      "gain_balanced_accuracy_pts": 0.87
+    },
+    {
+      "task": "ransomware_family",
+      "default_accuracy_mean": 0.4661,
+      "default_accuracy_std": 0.0303,
+      "tuned_accuracy_mean": 0.4661,
+      "tuned_accuracy_std": 0.0282,
+      "default_balanced_accuracy_mean": 0.459,
+      "default_balanced_accuracy_std": 0.0304,
+      "tuned_balanced_accuracy_mean": 0.4586,
+      "tuned_balanced_accuracy_std": 0.0272,
+      "gain_balanced_accuracy_pts": -0.04
+    },
+    {
+      "task": "ransomware_vs_malware",
+      "default_accuracy_mean": 0.7886,
+      "default_accuracy_std": 0.0075,
+      "tuned_accuracy_mean": 0.797,
+      "tuned_accuracy_std": 0.0015,
+      "default_balanced_accuracy_mean": 0.7338,
+      "default_balanced_accuracy_std": 0.0067,
+      "tuned_balanced_accuracy_mean": 0.7525,
+      "tuned_balanced_accuracy_std": 0.0052,
+      "gain_balanced_accuracy_pts": 1.87
+    }
+  ],
+  "chosen": {
+    "binary": {
+      "6 / 200 / 0.1": 1,
+      "6 / 400 / 0.05": 1,
+      "4 / 400 / 0.1": 1,
+      "4 / 200 / 0.05": 1,
+      "6 / 200 / 0.05": 1
+    },
+    "multiclass": {
+      "8 / 400 / 0.05": 4,
+      "6 / 400 / 0.1": 1
+    },
+    "ransomware_family": {
+      "8 / 200 / 0.05": 2,
+      "8 / 200 / 0.1": 1,
+      "6 / 200 / 0.05": 1,
+      "6 / 200 / 0.1": 1
+    },
+    "ransomware_vs_malware": {
+      "8 / 400 / 0.1": 5
+    }
+  },
+  "elapsed_min": 391.8486079454422
+}

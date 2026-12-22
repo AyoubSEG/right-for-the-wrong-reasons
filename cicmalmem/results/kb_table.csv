@@ -1,0 +1,56 @@
+variable,plugin,kind,expected_direction,techniques,strength,rationale,benign_median,malware_median,auc_malware_gt_benign,separability,confounded,confounded_range,observed_shift,inverted
+pslist.nproc,pslist,contextual,,,,Process count: system-size measure.,42.0,40.0,0.3231,0.3538,False,False,down,False
+pslist.nppid,pslist,indicator,up,T1134.004,weak,Unusually many distinct parent PIDs may reflect re-parented (spoofed) processes.,12.0,16.0,0.776,0.552,True,False,up,False
+pslist.avg_threads,pslist,contextual,,,,Average threads per process: workload measure.,12.8382,9.9737,0.0385,0.923,True,False,down,False
+pslist.nprocs64bit,pslist,contextual,,,,64-bit process count (constant in this dataset).,,,,,,,constant,False
+pslist.avg_handlers,pslist,contextual,,,,Average handles per process: workload measure.,289.6489,208.7381,0.0078,0.9843,True,False,down,False
+dlllist.ndlls,dlllist,contextual,,,,Loaded DLL count: system-size measure.,2086.0,1557.0,0.0225,0.955,True,False,down,False
+dlllist.avg_dlls_per_proc,dlllist,contextual,,,,DLLs per process: workload measure.,49.5973,38.8409,0.0025,0.995,True,False,down,False
+handles.nhandles,handles,contextual,,,,Total handle count: system-size measure.,12186.0,8417.0,0.0172,0.9656,True,False,down,False
+handles.avg_handles_per_proc,handles,contextual,,,,Handles per process: workload measure.,291.258,209.6744,0.0072,0.9856,True,False,down,False
+handles.nport,handles,indicator,up,T1071,weak,Port handles may reflect network/C2 activity (constant here → unobservable).,,,,,,,constant,False
+handles.nfile,handles,indicator,up,T1486;T1083,weak,"Mass file handles are consistent with bulk file access (encryption, discovery).",1080.0,646.0,0.0266,0.9469,True,True,down,True
+handles.nevent,handles,contextual,,,,"Event objects: generic synchronisation, workload measure.",4322.0,2925.0,0.0106,0.9787,True,False,down,False
+handles.ndesktop,handles,contextual,,,,Desktop objects: session/UI measure.,46.0,43.0,0.2136,0.5728,True,False,down,False
+handles.nkey,handles,indicator,up,T1112;T1547.001,weak,Many open registry keys are consistent with registry tampering / Run-key persistence.,857.0,676.0,0.0181,0.9637,True,False,down,True
+handles.nthread,handles,indicator,up,T1055,weak,Thread handles (incl. to foreign processes) are used by thread-hijacking injection.,1169.0,709.0,0.0108,0.9784,True,False,down,True
+handles.ndirectory,handles,indicator,up,T1083,weak,Directory handles are consistent with file-system traversal.,104.0,101.0,0.3143,0.3714,False,False,down,True
+handles.nsemaphore,handles,contextual,,,,"Semaphores: generic synchronisation, workload measure.",750.0,615.0,0.0175,0.9649,False,False,down,False
+handles.ntimer,handles,contextual,,,,"Timers: generic, workload measure.",142.0,120.0,0.0214,0.9572,True,False,down,False
+handles.nsection,handles,indicator,up,T1055,weak,Section objects are used by mapping-based injection / hollowing.,415.0,177.0,0.0105,0.979,True,False,down,True
+handles.nmutant,handles,indicator,up,T1480.002,weak,Mutexes are used by malware to avoid re-infection (ATT&CK T1480.002).,366.0,259.0,0.0117,0.9766,True,False,down,True
+ldrmodules.not_in_load,ldrmodules,indicator,up,T1055;T1620,medium,Modules missing from the PEB load list indicate injected/hidden code.,74.0,46.0,0.0239,0.9522,True,False,down,True
+ldrmodules.not_in_init,ldrmodules,indicator,up,T1055;T1620,medium,Modules missing from the PEB init list indicate injected/hidden code.,115.0,85.0,0.0399,0.9201,True,False,down,True
+ldrmodules.not_in_mem,ldrmodules,indicator,up,T1055;T1620,medium,Modules missing from the PEB memory list indicate injected/hidden code.,74.0,46.0,0.0239,0.9521,True,False,down,True
+ldrmodules.not_in_load_avg,ldrmodules,indicator,up,T1055;T1620,medium,Per-process rate of unlinked modules.,0.0363,0.029,0.0753,0.8494,True,False,down,True
+ldrmodules.not_in_init_avg,ldrmodules,indicator,up,T1055;T1620,medium,Per-process rate of unlinked modules.,0.0549,0.0536,0.3944,0.2111,False,False,down,True
+ldrmodules.not_in_mem_avg,ldrmodules,indicator,up,T1055;T1620,medium,Per-process rate of unlinked modules.,0.0363,0.029,0.0753,0.8493,True,False,down,True
+malfind.ninjections,malfind,indicator,up,T1055;T1620,strong,Private executable regions flagged by malfind are the canonical injection artifact.,4.0,3.0,0.2807,0.4386,False,False,down,True
+malfind.commitCharge,malfind,indicator,up,T1055,medium,Committed size of suspicious regions.,5.0,3.0,0.1963,0.6074,True,True,down,True
+malfind.protection,malfind,indicator,up,T1055;T1620,strong,PAGE_EXECUTE_READWRITE private memory is a strong injection indicator.,25.0,18.0,0.2719,0.4563,False,False,down,True
+malfind.uniqueInjections,malfind,indicator,up,T1055,strong,Distinct injected regions per process.,1.3333,1.0,0.1531,0.6939,True,True,down,True
+psxview.not_in_pslist,psxview,indicator,up,T1014,medium,Process absent from the pslist view but present elsewhere: DKOM-style hiding.,0.0,1.0,0.5937,0.1874,False,False,up,False
+psxview.not_in_eprocess_pool,psxview,indicator,up,T1014,medium,Process absent from the eprocess_pool view but present elsewhere: DKOM-style hiding.,0.0,0.0,0.5016,0.0031,False,False,none,False
+psxview.not_in_ethread_pool,psxview,indicator,up,T1014,medium,Process absent from the ethread_pool view but present elsewhere: DKOM-style hiding.,0.0,1.0,0.6028,0.2057,False,False,up,False
+psxview.not_in_pspcid_list,psxview,indicator,up,T1014,medium,Process absent from the pspcid_list view but present elsewhere: DKOM-style hiding.,0.0,1.0,0.5939,0.1878,False,False,up,False
+psxview.not_in_csrss_handles,psxview,indicator,up,T1014,medium,Process absent from the csrss_handles view but present elsewhere: DKOM-style hiding.,4.0,5.0,0.6032,0.2064,False,False,up,False
+psxview.not_in_session,psxview,indicator,up,T1014,medium,Process absent from the session view but present elsewhere: DKOM-style hiding.,2.0,3.0,0.5936,0.1872,False,False,up,False
+psxview.not_in_deskthrd,psxview,indicator,up,T1014,medium,Process absent from the deskthrd view but present elsewhere: DKOM-style hiding.,6.0,8.0,0.6053,0.2106,False,False,up,False
+psxview.not_in_pslist_false_avg,psxview,indicator,up,T1014,weak,Per-process rate of pslist-view inconsistencies (noisier: exited processes).,0.0029,0.0244,0.5691,0.1383,False,False,up,False
+psxview.not_in_eprocess_pool_false_avg,psxview,indicator,up,T1014,weak,Per-process rate of eprocess_pool-view inconsistencies (noisier: exited processes).,0.0,0.0,0.4987,0.0027,False,False,none,False
+psxview.not_in_ethread_pool_false_avg,psxview,indicator,up,T1014,weak,Per-process rate of ethread_pool-view inconsistencies (noisier: exited processes).,0.0129,0.0317,0.5833,0.1667,False,False,up,False
+psxview.not_in_pspcid_list_false_avg,psxview,indicator,up,T1014,weak,Per-process rate of pspcid_list-view inconsistencies (noisier: exited processes).,0.0029,0.0244,0.5693,0.1386,False,False,up,False
+psxview.not_in_csrss_handles_false_avg,psxview,indicator,up,T1014,weak,Per-process rate of csrss_handles-view inconsistencies (noisier: exited processes).,0.1064,0.1364,0.6463,0.2926,False,False,up,False
+psxview.not_in_session_false_avg,psxview,indicator,up,T1014,weak,Per-process rate of session-view inconsistencies (noisier: exited processes).,0.0513,0.0741,0.6219,0.2439,False,False,up,False
+psxview.not_in_deskthrd_false_avg,psxview,indicator,up,T1014,weak,Per-process rate of deskthrd-view inconsistencies (noisier: exited processes).,0.1538,0.1818,0.6669,0.3337,False,False,up,False
+modules.nmodules,modules,indicator,up,T1547.006;T1014,weak,Extra kernel modules are consistent with driver-based persistence/rootkits.,138.0,138.0,0.4769,0.0463,False,False,none,False
+svcscan.nservices,svcscan,contextual,,,,"Registered-service count: installation/configuration measure. T1489 (v20.1) describes stopping or disabling services; neither removes a service record. Only deletion would lower this count, and the drop is identical in all 15 families, adware included.",395.0,389.0,0.0035,0.993,True,True,down,False
+svcscan.kernel_drivers,svcscan,indicator,up,T1543.003;T1014,weak,Extra kernel-driver services are consistent with driver installation.,222.0,221.0,0.0057,0.9885,True,True,down,True
+svcscan.fs_drivers,svcscan,indicator,up,T1543.003,weak,"Extra file-system drivers (e.g., filter drivers).",26.0,26.0,0.4989,0.0021,False,False,none,False
+svcscan.process_services,svcscan,indicator,up,T1543.003,weak,Extra own-process services are consistent with service persistence.,27.0,24.0,0.1159,0.7683,True,True,down,True
+svcscan.shared_process_services,svcscan,indicator,up,T1543.003,weak,Extra shared-process (svchost) services.,118.0,116.0,0.0054,0.9893,True,True,down,True
+svcscan.interactive_process_services,svcscan,contextual,,,,Interactive services (constant in this dataset).,,,,,,,constant,False
+svcscan.nactive,svcscan,indicator,down,T1489,weak,"Fewer RUNNING services is consistent with Service Stop (ransomware). Semantically valid, yet on this dataset ~94 % of malware rows sit below the benign P10: without an environment audit this entry alone would ground T1489 for almost every sample.",123.0,121.0,0.0433,0.9134,True,False,down,False
+callbacks.ncallbacks,callbacks,indicator,up,T1014,weak,Kernel callbacks are a rootkit hooking mechanism.,88.0,87.0,0.1257,0.7486,False,False,down,True
+callbacks.nanonymous,callbacks,indicator,up,T1014,strong,Callbacks from no known module are a classic rootkit artifact.,0.0,0.0,0.5009,0.0017,False,False,none,False
+callbacks.ngeneric,callbacks,indicator,up,T1014,weak,Generic kernel callbacks.,8.0,8.0,0.4999,0.0002,False,False,none,False

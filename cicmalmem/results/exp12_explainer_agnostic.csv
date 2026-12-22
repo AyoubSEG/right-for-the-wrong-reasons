@@ -1,0 +1,7 @@
+task,explainer,n,pct_R4,pct_R5,pct_R6,mean_ssr,pct_any_grounded,verdict_agreement_with_treeshap,top10_jaccard_with_treeshap
+multiclass,treeshap,400,0.0,0.0525,0.9475,0.0015,0.0525,1.0,1.0
+multiclass,saabas,400,0.0,0.0,1.0,0.0,0.0,0.9475,0.76
+multiclass,lime_like,400,0.0,0.06,0.94,0.0045,0.06,0.9175,0.599
+ransomware_vs_malware,treeshap,400,0.01,0.43,0.56,0.1225,0.44,1.0,1.0
+ransomware_vs_malware,saabas,400,0.0125,0.37,0.6175,0.1039,0.3825,0.915,0.6536
+ransomware_vs_malware,lime_like,400,0.0475,0.28,0.6725,0.1045,0.3275,0.765,0.2415

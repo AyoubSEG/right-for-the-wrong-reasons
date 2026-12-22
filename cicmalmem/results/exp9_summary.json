@@ -1,0 +1,280 @@
+{
+  "ratio_identities": {
+    "n_rows": 58596,
+    "n_benign": 29298,
+    "n_malware": 29298,
+    "malware_consistent": 1.0,
+    "benign_consistent": 0.057375930097617586,
+    "benign_first_inconsistent_position": 1535,
+    "benign_consistent_before_boundary": 1.0,
+    "benign_consistent_after_boundary": 0.0052587976803659545,
+    "benign_consistent_by_decile_of_file": [
+      1541,
+      11,
+      19,
+      12,
+      13,
+      25,
+      18,
+      11,
+      15,
+      16
+    ]
+  },
+  "benign_rows_after_dedup": {
+    "real": 1532,
+    "synthetic": 27699,
+    "real_by_nservices": {
+      "395": 1137,
+      "392": 379,
+      "393": 8,
+      "388": 5,
+      "389": 2,
+      "391": 1
+    },
+    "all_by_nservices": {
+      "395": 21455,
+      "392": 7238,
+      "393": 224,
+      "394": 170,
+      "388": 85,
+      "389": 25
+    }
+  },
+  "detection": [
+    {
+      "benign": "all_rows",
+      "task": "binary",
+      "accuracy_mean": 0.9997,
+      "balanced_accuracy_mean": 0.9997,
+      "mcc_mean": 0.9994,
+      "benign_fpr_mean": 0.0001,
+      "malware_recall_mean": 0.9996,
+      "accuracy_std": 0.0003,
+      "balanced_accuracy_std": 0.0003,
+      "mcc_std": 0.0006,
+      "benign_fpr_std": 0.0001,
+      "malware_recall_std": 0.0006
+    },
+    {
+      "benign": "all_rows",
+      "task": "multiclass",
+      "accuracy_mean": 0.8492,
+      "balanced_accuracy_mean": 0.7718,
+      "mcc_mean": 0.773,
+      "benign_fpr_mean": 0.0001,
+      "malware_recall_mean": 0.9995,
+      "accuracy_std": 0.0083,
+      "balanced_accuracy_std": 0.0125,
+      "mcc_std": 0.0125,
+      "benign_fpr_std": 0.0001,
+      "malware_recall_std": 0.0007
+    },
+    {
+      "benign": "real_benign_only",
+      "task": "binary",
+      "accuracy_mean": 0.9997,
+      "balanced_accuracy_mean": 0.9983,
+      "mcc_mean": 0.9968,
+      "benign_fpr_mean": 0.0033,
+      "malware_recall_mean": 0.9998,
+      "accuracy_std": 0.0003,
+      "balanced_accuracy_std": 0.0012,
+      "mcc_std": 0.0031,
+      "benign_fpr_std": 0.0025,
+      "malware_recall_std": 0.0003
+    },
+    {
+      "benign": "real_benign_only",
+      "task": "multiclass",
+      "accuracy_mean": 0.7141,
+      "balanced_accuracy_mean": 0.7735,
+      "mcc_mean": 0.59,
+      "benign_fpr_mean": 0.0026,
+      "malware_recall_mean": 0.9999,
+      "accuracy_std": 0.011,
+      "balanced_accuracy_std": 0.008,
+      "mcc_std": 0.0156,
+      "benign_fpr_std": 0.0022,
+      "malware_recall_std": 0.0003
+    }
+  ],
+  "best_stumps_real_benign": [
+    {
+      "feature": "svcscan.shared_process_services",
+      "balanced_accuracy_mean": 0.9962,
+      "balanced_accuracy_std": 0.002
+    },
+    {
+      "feature": "svcscan.kernel_drivers",
+      "balanced_accuracy_mean": 0.9962,
+      "balanced_accuracy_std": 0.002
+    },
+    {
+      "feature": "svcscan.nservices",
+      "balanced_accuracy_mean": 0.9961,
+      "balanced_accuracy_std": 0.0019
+    },
+    {
+      "feature": "handles.nmutant",
+      "balanced_accuracy_mean": 0.9861,
+      "balanced_accuracy_std": 0.0034
+    },
+    {
+      "feature": "handles.nsection",
+      "balanced_accuracy_mean": 0.9851,
+      "balanced_accuracy_std": 0.0025
+    }
+  ],
+  "audit_real_vs_all": [
+    {
+      "benign": "all_rows",
+      "n_benign": 29231,
+      "eit_confounded_iqr": 27,
+      "eit_confounded_range": 7,
+      "n_indicators": 40,
+      "n_inverted": 20,
+      "malfind_inverted": 4,
+      "confounded": [
+        "dlllist.avg_dlls_per_proc",
+        "dlllist.ndlls",
+        "handles.avg_handles_per_proc",
+        "handles.ndesktop",
+        "handles.nevent",
+        "handles.nfile",
+        "handles.nhandles",
+        "handles.nkey",
+        "handles.nmutant",
+        "handles.nsection",
+        "handles.nthread",
+        "handles.ntimer",
+        "ldrmodules.not_in_init",
+        "ldrmodules.not_in_load",
+        "ldrmodules.not_in_load_avg",
+        "ldrmodules.not_in_mem",
+        "ldrmodules.not_in_mem_avg",
+        "malfind.commitCharge",
+        "malfind.uniqueInjections",
+        "pslist.avg_handlers",
+        "pslist.avg_threads",
+        "pslist.nppid",
+        "svcscan.kernel_drivers",
+        "svcscan.nactive",
+        "svcscan.nservices",
+        "svcscan.process_services",
+        "svcscan.shared_process_services"
+      ]
+    },
+    {
+      "benign": "real_benign_only",
+      "n_benign": 1532,
+      "eit_confounded_iqr": 27,
+      "eit_confounded_range": 7,
+      "n_indicators": 40,
+      "n_inverted": 20,
+      "malfind_inverted": 4,
+      "confounded": [
+        "dlllist.avg_dlls_per_proc",
+        "dlllist.ndlls",
+        "handles.avg_handles_per_proc",
+        "handles.ndesktop",
+        "handles.nevent",
+        "handles.nfile",
+        "handles.nhandles",
+        "handles.nkey",
+        "handles.nmutant",
+        "handles.nsection",
+        "handles.nthread",
+        "handles.ntimer",
+        "ldrmodules.not_in_init",
+        "ldrmodules.not_in_load",
+        "ldrmodules.not_in_load_avg",
+        "ldrmodules.not_in_mem",
+        "ldrmodules.not_in_mem_avg",
+        "malfind.commitCharge",
+        "malfind.uniqueInjections",
+        "pslist.avg_handlers",
+        "pslist.avg_threads",
+        "pslist.nppid",
+        "svcscan.kernel_drivers",
+        "svcscan.nactive",
+        "svcscan.nservices",
+        "svcscan.process_services",
+        "svcscan.shared_process_services"
+      ]
+    }
+  ],
+  "eit_flag_agreement": {
+    "both": 27,
+    "only_all": [],
+    "only_real": []
+  },
+  "transfer_real_benign": [
+    {
+      "direction": "392 -> 395",
+      "features": "all",
+      "unseen_benign_flagged_mean": 0.4918,
+      "unseen_benign_flagged_std": 0.0963,
+      "seen_benign_flagged_mean": 0.0053,
+      "seen_benign_flagged_std": 0.0072,
+      "malware_detected_mean": 1.0,
+      "malware_detected_std": 0.0,
+      "n_unseen_benign_mean": 1137.0
+    },
+    {
+      "direction": "392 -> 395",
+      "features": "no_eit",
+      "unseen_benign_flagged_mean": 0.9641,
+      "unseen_benign_flagged_std": 0.0265,
+      "seen_benign_flagged_mean": 0.0658,
+      "seen_benign_flagged_std": 0.0596,
+      "malware_detected_mean": 0.9987,
+      "malware_detected_std": 0.002,
+      "n_unseen_benign_mean": 1137.0
+    },
+    {
+      "direction": "392 -> 395",
+      "features": "no_svcscan",
+      "unseen_benign_flagged_mean": 0.4631,
+      "unseen_benign_flagged_std": 0.01,
+      "seen_benign_flagged_mean": 0.0079,
+      "seen_benign_flagged_std": 0.0072,
+      "malware_detected_mean": 0.9998,
+      "malware_detected_std": 0.0004,
+      "n_unseen_benign_mean": 1137.0
+    },
+    {
+      "direction": "395 -> 392",
+      "features": "all",
+      "unseen_benign_flagged_mean": 1.0,
+      "unseen_benign_flagged_std": 0.0,
+      "seen_benign_flagged_mean": 0.0,
+      "seen_benign_flagged_std": 0.0,
+      "malware_detected_mean": 1.0,
+      "malware_detected_std": 0.0,
+      "n_unseen_benign_mean": 379.0
+    },
+    {
+      "direction": "395 -> 392",
+      "features": "no_eit",
+      "unseen_benign_flagged_mean": 0.8876,
+      "unseen_benign_flagged_std": 0.1648,
+      "seen_benign_flagged_mean": 0.0079,
+      "seen_benign_flagged_std": 0.009,
+      "malware_detected_mean": 0.9992,
+      "malware_detected_std": 0.001,
+      "n_unseen_benign_mean": 379.0
+    },
+    {
+      "direction": "395 -> 392",
+      "features": "no_svcscan",
+      "unseen_benign_flagged_mean": 0.695,
+      "unseen_benign_flagged_std": 0.0262,
+      "seen_benign_flagged_mean": 0.0035,
+      "seen_benign_flagged_std": 0.0048,
+      "malware_detected_mean": 1.0,
+      "malware_detected_std": 0.0,
+      "n_unseen_benign_mean": 379.0
+    }
+  ]
+}

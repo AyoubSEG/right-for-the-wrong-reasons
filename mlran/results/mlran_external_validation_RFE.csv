@@ -1,0 +1,3 @@
+version,feature_set,n_profiled_runs,n_with_accepted_technique,precision_accepted,null_mean,p_value,precision_present_model_free,null_mean_present,p_value_present,mean_n_accepted,mean_n_present
+RFE,all,500,415,0.5333,0.5088,0.029,0.5146,0.5054,0.1019,1.8602,6.5166
+RFE,without_identity_sandbox_provenance,500,424,0.5305,0.5124,0.0679,0.5147,0.5051,0.1199,2.125,6.5011

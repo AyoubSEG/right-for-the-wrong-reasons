@@ -1,0 +1,78 @@
+{
+  "n_samples_per_task": 400,
+  "n_perturbations": 1000,
+  "results": [
+    {
+      "task": "multiclass",
+      "explainer": "treeshap",
+      "n": 400,
+      "pct_R4": 0.0,
+      "pct_R5": 0.0525,
+      "pct_R6": 0.9475,
+      "mean_ssr": 0.0015,
+      "pct_any_grounded": 0.0525,
+      "verdict_agreement_with_treeshap": 1.0,
+      "top10_jaccard_with_treeshap": 1.0
+    },
+    {
+      "task": "multiclass",
+      "explainer": "saabas",
+      "n": 400,
+      "pct_R4": 0.0,
+      "pct_R5": 0.0,
+      "pct_R6": 1.0,
+      "mean_ssr": 0.0,
+      "pct_any_grounded": 0.0,
+      "verdict_agreement_with_treeshap": 0.9475,
+      "top10_jaccard_with_treeshap": 0.76
+    },
+    {
+      "task": "multiclass",
+      "explainer": "lime_like",
+      "n": 400,
+      "pct_R4": 0.0,
+      "pct_R5": 0.06,
+      "pct_R6": 0.94,
+      "mean_ssr": 0.0045,
+      "pct_any_grounded": 0.06,
+      "verdict_agreement_with_treeshap": 0.9175,
+      "top10_jaccard_with_treeshap": 0.599
+    },
+    {
+      "task": "ransomware_vs_malware",
+      "explainer": "treeshap",
+      "n": 400,
+      "pct_R4": 0.01,
+      "pct_R5": 0.43,
+      "pct_R6": 0.56,
+      "mean_ssr": 0.1225,
+      "pct_any_grounded": 0.44,
+      "verdict_agreement_with_treeshap": 1.0,
+      "top10_jaccard_with_treeshap": 1.0
+    },
+    {
+      "task": "ransomware_vs_malware",
+      "explainer": "saabas",
+      "n": 400,
+      "pct_R4": 0.0125,
+      "pct_R5": 0.37,
+      "pct_R6": 0.6175,
+      "mean_ssr": 0.1039,
+      "pct_any_grounded": 0.3825,
+      "verdict_agreement_with_treeshap": 0.915,
+      "top10_jaccard_with_treeshap": 0.6536
+    },
+    {
+      "task": "ransomware_vs_malware",
+      "explainer": "lime_like",
+      "n": 400,
+      "pct_R4": 0.0475,
+      "pct_R5": 0.28,
+      "pct_R6": 0.6725,
+      "mean_ssr": 0.1045,
+      "pct_any_grounded": 0.3275,
+      "verdict_agreement_with_treeshap": 0.765,
+      "top10_jaccard_with_treeshap": 0.2415
+    }
+  ]
+}

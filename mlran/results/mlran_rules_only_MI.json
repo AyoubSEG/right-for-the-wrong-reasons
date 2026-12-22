@@ -1,0 +1,44 @@
+{
+  "rules_only": {
+    "signatures": [
+      "SIGNATURE:ransomware_appends_extensions",
+      "SIGNATURE:ransomware_extensions",
+      "SIGNATURE:ransomware_file_moves",
+      "SIGNATURE:ransomware_message",
+      "SIGNATURE:ransomware_shadowcopy"
+    ],
+    "recall": 0.15064377682403435,
+    "fpr": 0.03058823529411765,
+    "balanced_accuracy": 0.5600277707649584,
+    "per_signature": {
+      "SIGNATURE:ransomware_appends_extensions": {
+        "ransomware": 0.10128755364806867,
+        "goodware": 0.00196078431372549
+      },
+      "SIGNATURE:ransomware_extensions": {
+        "ransomware": 0.05965665236051502,
+        "goodware": 0.01568627450980392
+      },
+      "SIGNATURE:ransomware_file_moves": {
+        "ransomware": 0.10128755364806867,
+        "goodware": 0.0035294117647058825
+      },
+      "SIGNATURE:ransomware_message": {
+        "ransomware": 0.05708154506437768,
+        "goodware": 0.01215686274509804
+      },
+      "SIGNATURE:ransomware_shadowcopy": {
+        "ransomware": 0.05278969957081545,
+        "goodware": 0.0
+      }
+    },
+    "n_ransomware_behaviour_observed": 351,
+    "n_ransomware_silent": 1979,
+    "model_recall_behaviour_observed": 1.0,
+    "model_recall_silent": 0.9909044972208186,
+    "mean_ssr_behaviour_observed": 0.17978984894217573,
+    "mean_ssr_silent": 0.15904725287502194,
+    "pct_R6_silent": 0.25854156042835286,
+    "pct_R6_behaviour_observed": 0.07977207977207977
+  }
+}

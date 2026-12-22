@@ -1,0 +1,421 @@
+{
+  "binary": {
+    "n_test": 11244,
+    "timing_ms": {
+      "predict_ms": 0.0010254500981795327,
+      "shap_ms": 0.023927967644212764,
+      "reasoning_ms": 0.0635239841334975,
+      "n": 11244
+    },
+    "verdicts_by_true_class": {
+      "Benign": {
+        "R1": 0.9964,
+        "R2": 0.0,
+        "R3": 0.0034,
+        "R4": 0,
+        "R5": 0,
+        "R6": 0.0002
+      },
+      "Malware": {
+        "R1": 0.0,
+        "R2": 0.0004,
+        "R3": 0.0,
+        "R4": 0,
+        "R5": 0,
+        "R6": 0.9996
+      }
+    },
+    "mean_ssr_by_true_class": {
+      "Benign": 0.0,
+      "Malware": 0.0
+    },
+    "malicious_preds": {
+      "n": 5364,
+      "mean_ssr": 0.0,
+      "pct_R4": 0.0,
+      "pct_R5": 0.0,
+      "pct_R6": 1.0,
+      "evidence_composition": {
+        "share_grounded": 0.0,
+        "share_confounded": 0.012,
+        "share_counter": 0.1475,
+        "share_contextual": 0.8405
+      }
+    },
+    "grounded_ttp_counts": {},
+    "confounded_features": [
+      "dlllist.avg_dlls_per_proc",
+      "dlllist.ndlls",
+      "handles.avg_handles_per_proc",
+      "handles.ndesktop",
+      "handles.nevent",
+      "handles.nfile",
+      "handles.nhandles",
+      "handles.nkey",
+      "handles.nmutant",
+      "handles.nsection",
+      "handles.nthread",
+      "handles.ntimer",
+      "ldrmodules.not_in_init",
+      "ldrmodules.not_in_load",
+      "ldrmodules.not_in_load_avg",
+      "ldrmodules.not_in_mem",
+      "ldrmodules.not_in_mem_avg",
+      "malfind.commitCharge",
+      "malfind.uniqueInjections",
+      "pslist.avg_handlers",
+      "pslist.avg_threads",
+      "pslist.nppid",
+      "svcscan.kernel_drivers",
+      "svcscan.nactive",
+      "svcscan.nservices",
+      "svcscan.process_services",
+      "svcscan.shared_process_services"
+    ],
+    "error_rate_by_rule": {
+      "R1": {
+        "n": 5858.0,
+        "error_rate": 0.0
+      },
+      "R2": {
+        "n": 2.0,
+        "error_rate": 1.0
+      },
+      "R3": {
+        "n": 20.0,
+        "error_rate": 0.0
+      },
+      "R6": {
+        "n": 5364.0,
+        "error_rate": 0.0002
+      }
+    },
+    "fn_guard": {
+      "n_ref_preds": 5880,
+      "n_false_negatives": 2,
+      "R2_flagged": 2,
+      "R2_precision": 1.0,
+      "R2_recall": 1.0,
+      "base_error_rate": 0.0003401360544217687,
+      "conf_baseline_precision": 1.0,
+      "conf_baseline_recall": 1.0,
+      "auc_error_from_low_confidence": 1.0,
+      "auc_error_from_malice_ratio": 1.0
+    }
+  },
+  "multiclass": {
+    "n_test": 11244,
+    "timing_ms": {
+      "predict_ms": 0.0025142303610645295,
+      "shap_ms": 0.7490730082085446,
+      "reasoning_ms": 0.06354400077692261,
+      "n": 11244
+    },
+    "verdicts_by_true_class": {
+      "Benign": {
+        "R1": 0.9998,
+        "R2": 0,
+        "R3": 0.0,
+        "R4": 0,
+        "R5": 0.0,
+        "R6": 0.0002
+      },
+      "Spyware": {
+        "R1": 0.0,
+        "R2": 0,
+        "R3": 0.0,
+        "R4": 0,
+        "R5": 0.0856,
+        "R6": 0.9144
+      },
+      "Ransomware": {
+        "R1": 0.0,
+        "R2": 0,
+        "R3": 0.0,
+        "R4": 0,
+        "R5": 0.0596,
+        "R6": 0.9404
+      },
+      "Trojan": {
+        "R1": 0.0006,
+        "R2": 0,
+        "R3": 0.0011,
+        "R4": 0,
+        "R5": 0.004,
+        "R6": 0.9943
+      }
+    },
+    "mean_ssr_by_true_class": {
+      "Benign": 0.0,
+      "Ransomware": 0.0017,
+      "Spyware": 0.0024,
+      "Trojan": 0.0001
+    },
+    "malicious_preds": {
+      "n": 5363,
+      "mean_ssr": 0.0013871762028157997,
+      "pct_R4": 0.0,
+      "pct_R5": 0.050344956181241844,
+      "pct_R6": 0.9496550438187582,
+      "evidence_composition": {
+        "share_grounded": 0.0014,
+        "share_confounded": 0.0116,
+        "share_counter": 0.1645,
+        "share_contextual": 0.8225
+      }
+    },
+    "grounded_ttp_counts": {
+      "T1055": 270,
+      "T1620": 270
+    },
+    "confounded_features": [
+      "dlllist.avg_dlls_per_proc",
+      "dlllist.ndlls",
+      "handles.avg_handles_per_proc",
+      "handles.ndesktop",
+      "handles.nevent",
+      "handles.nfile",
+      "handles.nhandles",
+      "handles.nkey",
+      "handles.nmutant",
+      "handles.nsection",
+      "handles.nthread",
+      "handles.ntimer",
+      "ldrmodules.not_in_init",
+      "ldrmodules.not_in_load",
+      "ldrmodules.not_in_load_avg",
+      "ldrmodules.not_in_mem",
+      "ldrmodules.not_in_mem_avg",
+      "malfind.commitCharge",
+      "malfind.uniqueInjections",
+      "pslist.avg_handlers",
+      "pslist.avg_threads",
+      "pslist.nppid",
+      "svcscan.kernel_drivers",
+      "svcscan.nactive",
+      "svcscan.nservices",
+      "svcscan.process_services",
+      "svcscan.shared_process_services"
+    ],
+    "ransomware_tag_on_ransomware_preds": {
+      "NOT_CORROBORATED": 0.9364,
+      "WEAK": 0.0636
+    },
+    "error_rate_by_rule": {
+      "R1": {
+        "n": 5879.0,
+        "error_rate": 0.0002
+      },
+      "R3": {
+        "n": 2.0,
+        "error_rate": 1.0
+      },
+      "R5": {
+        "n": 270.0,
+        "error_rate": 0.1815
+      },
+      "R6": {
+        "n": 5093.0,
+        "error_rate": 0.3089
+      }
+    },
+    "fn_guard": {
+      "n_ref_preds": 5881,
+      "n_false_negatives": 3,
+      "R2_flagged": 0,
+      "R2_precision": 0.0,
+      "R2_recall": 0.0,
+      "base_error_rate": 0.0005101173269852066,
+      "conf_baseline_precision": 0.0,
+      "conf_baseline_recall": 0.0,
+      "auc_error_from_low_confidence": 1.0,
+      "auc_error_from_malice_ratio": 1.0
+    }
+  },
+  "ransomware_vs_malware": {
+    "n_test": 5769,
+    "timing_ms": {
+      "predict_ms": 0.002078609959177013,
+      "shap_ms": 0.25078410973353,
+      "reasoning_ms": 0.07414330145084873,
+      "n": 5769
+    },
+    "verdicts_by_true_class": {
+      "OtherMalware": {
+        "R1": 0.3868,
+        "R2": 0.1632,
+        "R3": 0.3428,
+        "R4": 0.0008,
+        "R5": 0.0364,
+        "R6": 0.07
+      },
+      "Ransomware": {
+        "R1": 0.0494,
+        "R2": 0.2033,
+        "R3": 0.1357,
+        "R4": 0.0055,
+        "R5": 0.2725,
+        "R6": 0.3335
+      }
+    },
+    "mean_ssr_by_true_class": {
+      "OtherMalware": 0.1007,
+      "Ransomware": 0.1259
+    },
+    "malicious_preds": {
+      "n": 1618,
+      "mean_ssr": 0.12142330148167355,
+      "pct_R4": 0.00865265760197775,
+      "pct_R5": 0.41903584672435107,
+      "pct_R6": 0.5723114956736712,
+      "evidence_composition": {
+        "share_grounded": 0.1214,
+        "share_confounded": 0.0,
+        "share_counter": 0.5882,
+        "share_contextual": 0.2903
+      }
+    },
+    "grounded_ttp_counts": {
+      "T1055": 453,
+      "T1486": 338,
+      "T1083": 338,
+      "T1112": 204,
+      "T1547.001": 204,
+      "T1620": 66,
+      "T1489": 49,
+      "T1014": 3
+    },
+    "confounded_features": [],
+    "ransomware_tag_on_ransomware_preds": {
+      "NOT_CORROBORATED": 0.5723,
+      "WEAK": 0.241,
+      "CORROBORATED": 0.1867
+    },
+    "error_rate_by_rule": {
+      "R1": {
+        "n": 1563.0,
+        "error_rate": 0.0627
+      },
+      "R2": {
+        "n": 1021.0,
+        "error_rate": 0.3947
+      },
+      "R3": {
+        "n": 1567.0,
+        "error_rate": 0.1717
+      },
+      "R4": {
+        "n": 14.0,
+        "error_rate": 0.2143
+      },
+      "R5": {
+        "n": 678.0,
+        "error_rate": 0.2035
+      },
+      "R6": {
+        "n": 926.0,
+        "error_rate": 0.2862
+      }
+    },
+    "fn_guard": {
+      "n_ref_preds": 4151,
+      "n_false_negatives": 770,
+      "R2_flagged": 1021,
+      "R2_precision": 0.39471106758080315,
+      "R2_recall": 0.5233766233766234,
+      "base_error_rate": 0.18549747048903878,
+      "conf_baseline_precision": 0.40940254652301666,
+      "conf_baseline_recall": 0.5428571428571428,
+      "auc_error_from_low_confidence": 0.7483822891098845,
+      "auc_error_from_malice_ratio": 0.7497280448034662
+    }
+  },
+  "v3_vs_v4": {
+    "malicious_preds": 5363,
+    "v3_pct_with_any_ttp": 1.0,
+    "v3_total_activations": 39760,
+    "v3_valid_activation_rate": 0.010890342052313883,
+    "v3_ransomware_confirmed_on_true_ransomware": 1.0,
+    "v4_R4_on_true_ransomware": 0.0,
+    "v4_any_grounded_on_true_ransomware": 0.07243816254416961
+  },
+  "sensitivity_range": {
+    "mean_ssr_min": 0.0,
+    "mean_ssr_max": 0.020849480296055097,
+    "pct_R6_min": 0.02051090807383927,
+    "pct_R6_max": 1.0,
+    "max_ssr_setting": {
+      "q": 0.5,
+      "top_n": 52,
+      "eit": false,
+      "mean_ssr": 0.020849480296055097,
+      "pct_R6": 0.02051090807383927,
+      "pct_R4": 0.0,
+      "pct_any_grounded": 0.9794890919261607
+    }
+  },
+  "ratification": [
+    {
+      "kb": "corrected",
+      "environment_audit": true,
+      "n": 5363,
+      "mean_ssr": 0.0014,
+      "pct_any_grounded": 0.0503,
+      "pct_R4": 0.0,
+      "pct_R6": 0.9497,
+      "pct_T1489_grounded": 0.0,
+      "top_technique": "T1055",
+      "top_technique_share": 0.0503
+    },
+    {
+      "kb": "corrected",
+      "environment_audit": false,
+      "n": 5363,
+      "mean_ssr": 0.013,
+      "pct_any_grounded": 0.0979,
+      "pct_R4": 0.0,
+      "pct_R6": 0.9021,
+      "pct_T1489_grounded": 0.0,
+      "top_technique": "T1055",
+      "top_technique_share": 0.091
+    },
+    {
+      "kb": "naive_nservices_T1489",
+      "environment_audit": true,
+      "n": 5363,
+      "mean_ssr": 0.0014,
+      "pct_any_grounded": 0.0503,
+      "pct_R4": 0.0,
+      "pct_R6": 0.9497,
+      "pct_T1489_grounded": 0.0,
+      "top_technique": "T1055",
+      "top_technique_share": 0.0503
+    },
+    {
+      "kb": "naive_nservices_T1489",
+      "environment_audit": false,
+      "n": 5363,
+      "mean_ssr": 0.3258,
+      "pct_any_grounded": 1.0,
+      "pct_R4": 0.0041,
+      "pct_R6": 0.0,
+      "pct_T1489_grounded": 1.0,
+      "top_technique": "T1489",
+      "top_technique_share": 1.0
+    }
+  ],
+  "model_agnostic_mlp": {
+    "n": 400,
+    "mlp_accuracy_subset": 0.685,
+    "mlp_mal_pred_mean_ssr": 0.029633419340941707,
+    "mlp_mal_pred_pct_R6": 0.91,
+    "xgb_mal_pred_mean_ssr": 0.001351363363583846,
+    "xgb_mal_pred_pct_R6": 0.95,
+    "mlp_timing_ms": {
+      "predict_ms": 0.005033016204833984,
+      "shap_ms": 66.4071935415268,
+      "reasoning_ms": 0.02547919750213623,
+      "n": 400
+    }
+  }
+}

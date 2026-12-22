@@ -1,0 +1,16 @@
+cls,family,n_heldout,detection_rate,class_recall,benign_fpr,heldout_pct_R6,heldout_mean_ssr,rvm_recall_unseen_family,rvm_false_positive_rate_other_malware
+Ransomware,Ako,2000,1.0,0.4875,0.0002,1.0,0.0,0.4185,0.0819
+Ransomware,Conti,1988,1.0,0.4316,0.0002,0.995,0.0002,0.3255,0.0761
+Ransomware,Maze,1754,1.0,0.4994,0.0,0.9994,0.0,0.4322,0.0796
+Ransomware,Pysa,1659,0.9994,0.4792,0.0003,0.9982,0.0001,0.4129,0.0756
+Ransomware,Shade,2128,1.0,0.4243,0.0003,1.0,0.0,0.3195,0.0827
+Spyware,180solutions,2000,1.0,0.3945,0.0002,1.0,0.0,,
+Spyware,CWS,2000,1.0,0.542,0.0002,0.719,0.0094,,
+Spyware,Gator,1995,1.0,0.6501,0.0002,1.0,0.0,,
+Spyware,TIBS,1410,1.0,0.7057,0.0,0.9532,0.0014,,
+Spyware,Transponder,2410,0.9751,0.7386,0.0,0.9953,0.0002,,
+Trojan,Emotet,1967,1.0,0.3518,0.0002,1.0,0.0,,
+Trojan,Reconyc,1570,0.9924,0.5745,0.0,1.0,0.0,,
+Trojan,Refroso,2000,1.0,0.557,0.0,0.995,0.0002,,
+Trojan,Scar,2000,1.0,0.44,0.0,0.99,0.0013,,
+Trojan,Zeus,1950,1.0,0.1,0.0002,1.0,0.0,,

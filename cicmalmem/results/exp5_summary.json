@@ -1,0 +1,14 @@
+{
+  "mean_detection_rate": 0.9977905099722169,
+  "min_detection_rate": 0.975103734439834,
+  "mean_class_recall": 0.4917520808422749,
+  "class_recall_by_class": {
+    "Ransomware": 0.4644131714045475,
+    "Spyware": 0.6061776567533428,
+    "Trojan": 0.4046654143689346
+  },
+  "ransomware_mean_class_recall": 0.4644131714045475,
+  "ransomware_rvm_recall": 0.3817111999089027,
+  "mean_benign_fpr": 0.00012479181415693625,
+  "heldout_mean_pct_R6": 0.9763400615238227
+}

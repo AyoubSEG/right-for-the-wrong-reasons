@@ -1,0 +1,6 @@
+version,rule,description,eligible_features,n_ransomware_preds,pct_any_technique,pct_R4,pct_R5,pct_R6,mean_ssr,share_counter_semantic,profiled_runs,profiled_with_technique,runs_T1055,precision_runs,null_runs,p_runs,precision_families,null_families,p_families
+MI,presence,presence only (article),860.0,2352,0.7645,0.0166,0.7479,0.2355,0.1611,0.0014,502,414,309,0.5231,0.4082,0.019,0.4118,0.4088,0.4561
+MI,q90,rarer than the 90th percentile of goodware,751.0,2352,0.1501,0.0009,0.1492,0.8499,0.0215,0.141,502,38,5,0.5263,0.2707,0.1151,0.3636,0.273,0.2221
+MI,lt25,present in < 25% of goodware,779.0,2352,0.2866,0.0009,0.2857,0.7134,0.0428,0.1197,502,69,5,0.4783,0.2291,0.0388,0.2692,0.2259,0.2894
+MI,lt50,present in < 50% of goodware,840.8,2352,0.3002,0.0013,0.2989,0.6998,0.0455,0.117,502,78,5,0.4071,0.2276,0.0586,0.2701,0.2264,0.2771
+MI,more_in_ransomware,more frequent in ransomware than in goodware,725.0,2352,0.557,0.0013,0.5557,0.443,0.0718,0.0907,502,291,5,0.6266,0.5722,0.2399,0.6124,0.5756,0.1592

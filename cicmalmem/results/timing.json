@@ -1,0 +1,19 @@
+{
+  "xgboost_multiclass": {
+    "predict_ms": 0.007150288537404411,
+    "shap_ms": 1.2399472192868097,
+    "reasoning_ms": 0.06539889053702991,
+    "n_samples": 11244
+  },
+  "mlp_multiclass": {
+    "predict_ms": 0.015610456466674803,
+    "shap_ms": 89.83399629592896,
+    "reasoning_ms": 0.04911541938781738,
+    "n_samples": 200
+  },
+  "machine": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+    "cpu_count": 12
+  }
+}

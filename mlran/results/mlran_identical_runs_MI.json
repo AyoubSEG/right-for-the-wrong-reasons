@@ -1,0 +1,30 @@
+{
+  "version": "MI",
+  "n_test": 975,
+  "n_identical": 115,
+  "share_identical": 0.11794871794871795,
+  "identical_ransomware": 47,
+  "identical_goodware": 68,
+  "identical_with_same_label_in_train": 115,
+  "all_test": {
+    "accuracy": 0.9743589743589743,
+    "balanced_accuracy": 0.9748260594560405,
+    "f1": 0.973432518597237,
+    "fpr": 0.03529411764705882,
+    "recall": 0.9849462365591398
+  },
+  "without_identical": {
+    "accuracy": 0.9709302325581395,
+    "balanced_accuracy": 0.971264803308147,
+    "f1": 0.9704840613931524,
+    "fpr": 0.04072398190045249,
+    "recall": 0.9832535885167464
+  },
+  "identical_only": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0,
+    "recall": 1.0
+  }
+}

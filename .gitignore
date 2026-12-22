@@ -1,0 +1,19 @@
+# datasets (not redistributed, see data/README.md)
+data/*
+!data/README.md
+
+# caches and generated files
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+mlran/data/cache/
+cicmalmem/results/models/
+cicmalmem/figures/
+mlran/figures/
+
+# draw.io backup and draft files
+.$*
+
+# the article itself is kept in a private repository
+paper/

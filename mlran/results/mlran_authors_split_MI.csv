@@ -1,0 +1,4 @@
+version,model,accuracy,balanced_accuracy,f1,fpr,recall
+MI,xgboost,0.9744,0.9748,0.9734,0.0353,0.9849
+MI,random_forest,0.9692,0.9699,0.9683,0.0451,0.9849
+MI,logreg,0.9774,0.9779,0.9766,0.0314,0.9871

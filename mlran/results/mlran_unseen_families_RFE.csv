@@ -1,0 +1,4 @@
+version,feature_set,balanced_accuracy,recall,fpr
+RFE,all,0.9812,0.9749,0.0126
+RFE,only_behaviour,0.8896,0.8703,0.0911
+RFE,without_identity_sandbox_provenance,0.9726,0.9585,0.0132

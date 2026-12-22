@@ -1,0 +1,174 @@
+{
+  "multiclass": {
+    "n_test": 11244,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "accuracy_by_seed": {
+      "0": 0.855923159018143,
+      "1": 0.8551227321237994,
+      "2": 0.8567235859124867,
+      "3": 0.8553006047669869,
+      "4": 0.8562789043045179
+    },
+    "same_prediction_all_seeds": 0.9452152258982568,
+    "n_malicious_for_all_seeds": 5361,
+    "same_verdict_all_seeds": 0.9238947957470621,
+    "verdicts_by_seed": {
+      "0": {
+        "R6": 0.9968,
+        "R5": 0.0032
+      },
+      "1": {
+        "R6": 0.9239,
+        "R5": 0.0761
+      },
+      "2": {
+        "R6": 0.9293,
+        "R5": 0.0707
+      },
+      "3": {
+        "R6": 1.0
+      },
+      "4": {
+        "R6": 0.9289,
+        "R5": 0.0711
+      }
+    },
+    "pairwise_mean": {
+      "top5_jaccard": 0.8666604489212212,
+      "top10_jaccard": 0.8927915148956,
+      "same_verdict": 0.9551949263197166,
+      "technique_jaccard": 0.9551949263197166,
+      "n_nonempty": 357.1,
+      "technique_jaccard_nonempty": 0.2884433332226144
+    },
+    "pairwise_std": {
+      "top5_jaccard": 0.043501821674762686,
+      "top10_jaccard": 0.04795620716176548,
+      "same_verdict": 0.03397197676559408,
+      "technique_jaccard": 0.03397197676559408,
+      "technique_jaccard_nonempty": 0.4348357918858049
+    },
+    "top5_jaccard_chance": 0.05426587301587302,
+    "top10_jaccard_chance": 0.11052570150867365
+  },
+  "ransomware_vs_malware": {
+    "n_test": 5769,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "accuracy_by_seed": {
+      "0": 0.7982319292771711,
+      "1": 0.7930317212688508,
+      "2": 0.7975385682093951,
+      "3": 0.7956318252730109,
+      "4": 0.7949384642052348
+    },
+    "same_prediction_all_seeds": 0.8933957358294332,
+    "n_malicious_for_all_seeds": 1336,
+    "same_verdict_all_seeds": 0.9094311377245509,
+    "verdicts_by_seed": {
+      "0": {
+        "R6": 0.5793,
+        "R5": 0.4171,
+        "R4": 0.0037
+      },
+      "1": {
+        "R6": 0.5893,
+        "R5": 0.4046,
+        "R4": 0.0062
+      },
+      "2": {
+        "R6": 0.5715,
+        "R5": 0.4192,
+        "R4": 0.0092
+      },
+      "3": {
+        "R6": 0.5356,
+        "R5": 0.4564,
+        "R4": 0.008
+      },
+      "4": {
+        "R6": 0.5812,
+        "R5": 0.4059,
+        "R4": 0.0129
+      }
+    },
+    "pairwise_mean": {
+      "top5_jaccard": 0.6811822783005417,
+      "top10_jaccard": 0.665050256629598,
+      "same_verdict": 0.9562874251497007,
+      "technique_jaccard": 0.9316878742514969,
+      "n_nonempty": 621.8,
+      "technique_jaccard_nonempty": 0.8532631732165663
+    },
+    "pairwise_std": {
+      "top5_jaccard": 0.02240575601952442,
+      "top10_jaccard": 0.011159373449040975,
+      "same_verdict": 0.0066218899790553565,
+      "technique_jaccard": 0.01269586460996382,
+      "technique_jaccard_nonempty": 0.026929744873712167
+    },
+    "top5_jaccard_chance": 0.05426587301587302,
+    "top10_jaccard_chance": 0.11052570150867365
+  },
+  "perturbation": [
+    {
+      "task": "multiclass",
+      "sigma": 0.05,
+      "n": 5363,
+      "same_prediction": 0.5605,
+      "top5_jaccard": 0.8548,
+      "top10_jaccard": 0.9015,
+      "same_verdict": 0.994,
+      "technique_jaccard": 0.9944,
+      "n_nonempty": 44,
+      "technique_jaccard_nonempty": 0.3182
+    },
+    {
+      "task": "multiclass",
+      "sigma": 0.1,
+      "n": 5363,
+      "same_prediction": 0.4917,
+      "top5_jaccard": 0.799,
+      "top10_jaccard": 0.8503,
+      "same_verdict": 0.9937,
+      "technique_jaccard": 0.9938,
+      "n_nonempty": 41,
+      "technique_jaccard_nonempty": 0.1951
+    },
+    {
+      "task": "ransomware_vs_malware",
+      "sigma": 0.05,
+      "n": 1640,
+      "same_prediction": 0.5549,
+      "top5_jaccard": 0.4192,
+      "top10_jaccard": 0.4927,
+      "same_verdict": 0.4165,
+      "technique_jaccard": 0.6341,
+      "n_nonempty": 1069,
+      "technique_jaccard_nonempty": 0.4386
+    },
+    {
+      "task": "ransomware_vs_malware",
+      "sigma": 0.1,
+      "n": 1640,
+      "same_prediction": 0.536,
+      "top5_jaccard": 0.3521,
+      "top10_jaccard": 0.431,
+      "same_verdict": 0.3561,
+      "technique_jaccard": 0.5284,
+      "n_nonempty": 1183,
+      "technique_jaccard_nonempty": 0.3462
+    }
+  ]
+}

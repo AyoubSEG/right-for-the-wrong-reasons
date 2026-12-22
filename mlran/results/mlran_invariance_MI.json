@@ -1,0 +1,666 @@
+{
+  "version": "MI",
+  "n_behaviour_features": 860,
+  "min_runs_per_family": 10,
+  "thresholds": {
+    "separability": 0.5,
+    "dispersion": 0.1
+  },
+  "all_runs": {
+    "flagged": 169,
+    "flagged_behaviour": 0,
+    "flagged_by_kind": {
+      "CONTEXTUAL": 169
+    },
+    "max_separability_behaviour": 0.4426145553588867,
+    "grid": [
+      {
+        "separability": 0.3,
+        "dispersion": 0.05,
+        "flagged": 528,
+        "flagged_behaviour": 10
+      },
+      {
+        "separability": 0.3,
+        "dispersion": 0.1,
+        "flagged": 579,
+        "flagged_behaviour": 11
+      },
+      {
+        "separability": 0.3,
+        "dispersion": 0.2,
+        "flagged": 682,
+        "flagged_behaviour": 13
+      },
+      {
+        "separability": 0.3,
+        "dispersion": 0.3,
+        "flagged": 701,
+        "flagged_behaviour": 14
+      },
+      {
+        "separability": 0.5,
+        "dispersion": 0.05,
+        "flagged": 167,
+        "flagged_behaviour": 0
+      },
+      {
+        "separability": 0.5,
+        "dispersion": 0.1,
+        "flagged": 169,
+        "flagged_behaviour": 0
+      },
+      {
+        "separability": 0.5,
+        "dispersion": 0.2,
+        "flagged": 191,
+        "flagged_behaviour": 0
+      },
+      {
+        "separability": 0.5,
+        "dispersion": 0.3,
+        "flagged": 199,
+        "flagged_behaviour": 0
+      },
+      {
+        "separability": 0.7,
+        "dispersion": 0.05,
+        "flagged": 0,
+        "flagged_behaviour": 0
+      },
+      {
+        "separability": 0.7,
+        "dispersion": 0.1,
+        "flagged": 0,
+        "flagged_behaviour": 0
+      },
+      {
+        "separability": 0.7,
+        "dispersion": 0.2,
+        "flagged": 1,
+        "flagged_behaviour": 0
+      },
+      {
+        "separability": 0.7,
+        "dispersion": 0.3,
+        "flagged": 1,
+        "flagged_behaviour": 0
+      },
+      {
+        "separability": 0.9,
+        "dispersion": 0.05,
+        "flagged": 0,
+        "flagged_behaviour": 0
+      },
+      {
+        "separability": 0.9,
+        "dispersion": 0.1,
+        "flagged": 0,
+        "flagged_behaviour": 0
+      },
+      {
+        "separability": 0.9,
+        "dispersion": 0.2,
+        "flagged": 0,
+        "flagged_behaviour": 0
+      },
+      {
+        "separability": 0.9,
+        "dispersion": 0.3,
+        "flagged": 0,
+        "flagged_behaviour": 0
+      }
+    ],
+    "n_families": 59
+  },
+  "training_folds": [
+    {
+      "flagged": 168,
+      "flagged_behaviour": 0,
+      "flagged_by_kind": {
+        "CONTEXTUAL": 168
+      },
+      "max_separability_behaviour": 0.445851594209671,
+      "grid": [
+        {
+          "separability": 0.3,
+          "dispersion": 0.05,
+          "flagged": 486,
+          "flagged_behaviour": 6
+        },
+        {
+          "separability": 0.3,
+          "dispersion": 0.1,
+          "flagged": 565,
+          "flagged_behaviour": 11
+        },
+        {
+          "separability": 0.3,
+          "dispersion": 0.2,
+          "flagged": 684,
+          "flagged_behaviour": 13
+        },
+        {
+          "separability": 0.3,
+          "dispersion": 0.3,
+          "flagged": 700,
+          "flagged_behaviour": 16
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.05,
+          "flagged": 167,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.1,
+          "flagged": 168,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.2,
+          "flagged": 191,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.3,
+          "flagged": 196,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.05,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.1,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.2,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.3,
+          "flagged": 1,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.05,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.1,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.2,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.3,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        }
+      ],
+      "n_families": 55
+    },
+    {
+      "flagged": 168,
+      "flagged_behaviour": 0,
+      "flagged_by_kind": {
+        "CONTEXTUAL": 168
+      },
+      "max_separability_behaviour": 0.42783448100090027,
+      "grid": [
+        {
+          "separability": 0.3,
+          "dispersion": 0.05,
+          "flagged": 333,
+          "flagged_behaviour": 8
+        },
+        {
+          "separability": 0.3,
+          "dispersion": 0.1,
+          "flagged": 361,
+          "flagged_behaviour": 9
+        },
+        {
+          "separability": 0.3,
+          "dispersion": 0.2,
+          "flagged": 467,
+          "flagged_behaviour": 12
+        },
+        {
+          "separability": 0.3,
+          "dispersion": 0.3,
+          "flagged": 483,
+          "flagged_behaviour": 12
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.05,
+          "flagged": 167,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.1,
+          "flagged": 168,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.2,
+          "flagged": 193,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.3,
+          "flagged": 199,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.05,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.1,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.2,
+          "flagged": 1,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.3,
+          "flagged": 1,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.05,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.1,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.2,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.3,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        }
+      ],
+      "n_families": 55
+    },
+    {
+      "flagged": 167,
+      "flagged_behaviour": 0,
+      "flagged_by_kind": {
+        "CONTEXTUAL": 167
+      },
+      "max_separability_behaviour": 0.4493291974067688,
+      "grid": [
+        {
+          "separability": 0.3,
+          "dispersion": 0.05,
+          "flagged": 446,
+          "flagged_behaviour": 6
+        },
+        {
+          "separability": 0.3,
+          "dispersion": 0.1,
+          "flagged": 563,
+          "flagged_behaviour": 11
+        },
+        {
+          "separability": 0.3,
+          "dispersion": 0.2,
+          "flagged": 681,
+          "flagged_behaviour": 14
+        },
+        {
+          "separability": 0.3,
+          "dispersion": 0.3,
+          "flagged": 698,
+          "flagged_behaviour": 15
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.05,
+          "flagged": 167,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.1,
+          "flagged": 167,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.2,
+          "flagged": 249,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.3,
+          "flagged": 255,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.05,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.1,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.2,
+          "flagged": 1,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.3,
+          "flagged": 2,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.05,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.1,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.2,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.3,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        }
+      ],
+      "n_families": 56
+    },
+    {
+      "flagged": 167,
+      "flagged_behaviour": 0,
+      "flagged_by_kind": {
+        "CONTEXTUAL": 167
+      },
+      "max_separability_behaviour": 0.44741472601890564,
+      "grid": [
+        {
+          "separability": 0.3,
+          "dispersion": 0.05,
+          "flagged": 448,
+          "flagged_behaviour": 7
+        },
+        {
+          "separability": 0.3,
+          "dispersion": 0.1,
+          "flagged": 575,
+          "flagged_behaviour": 11
+        },
+        {
+          "separability": 0.3,
+          "dispersion": 0.2,
+          "flagged": 683,
+          "flagged_behaviour": 13
+        },
+        {
+          "separability": 0.3,
+          "dispersion": 0.3,
+          "flagged": 706,
+          "flagged_behaviour": 14
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.05,
+          "flagged": 167,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.1,
+          "flagged": 167,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.2,
+          "flagged": 250,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.3,
+          "flagged": 257,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.05,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.1,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.2,
+          "flagged": 1,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.3,
+          "flagged": 2,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.05,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.1,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.2,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.3,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        }
+      ],
+      "n_families": 55
+    },
+    {
+      "flagged": 171,
+      "flagged_behaviour": 0,
+      "flagged_by_kind": {
+        "CONTEXTUAL": 171
+      },
+      "max_separability_behaviour": 0.4426054358482361,
+      "grid": [
+        {
+          "separability": 0.3,
+          "dispersion": 0.05,
+          "flagged": 566,
+          "flagged_behaviour": 10
+        },
+        {
+          "separability": 0.3,
+          "dispersion": 0.1,
+          "flagged": 640,
+          "flagged_behaviour": 12
+        },
+        {
+          "separability": 0.3,
+          "dispersion": 0.2,
+          "flagged": 682,
+          "flagged_behaviour": 14
+        },
+        {
+          "separability": 0.3,
+          "dispersion": 0.3,
+          "flagged": 695,
+          "flagged_behaviour": 14
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.05,
+          "flagged": 167,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.1,
+          "flagged": 171,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.2,
+          "flagged": 192,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.5,
+          "dispersion": 0.3,
+          "flagged": 196,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.05,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.1,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.2,
+          "flagged": 1,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.7,
+          "dispersion": 0.3,
+          "flagged": 1,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.05,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.1,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.2,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        },
+        {
+          "separability": 0.9,
+          "dispersion": 0.3,
+          "flagged": 0,
+          "flagged_behaviour": 0
+        }
+      ],
+      "n_families": 56
+    }
+  ],
+  "training_folds_max": {
+    "flagged_behaviour": 0,
+    "max_separability_behaviour": 0.4493291974067688,
+    "loosest_flagged_behaviour": 16,
+    "flagged": [
+      168,
+      168,
+      167,
+      167,
+      171
+    ]
+  },
+  "negative_control_separability_ge_0_5": 0
+}

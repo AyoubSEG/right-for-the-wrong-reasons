@@ -1,0 +1,199 @@
+#### Ako — ransomware vs other malware (same sandbox)
+# binary 0bc9f1abed356f3dbe16b11be0ab9c63545125fba69f377dfec10a5f9a997e3e
+# family test snapshots: 520, recall 0.59, verdicts {'R6': 0.321, 'R5': 0.263, 'R2': 0.179, 'R3': 0.156, 'R1': 0.077, 'R4': 0.004}
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : Ransomware  (p = 0.540)
+  Symbolic verdict : R6 UNGROUNDED
+  Malice ratio ρ   : 0.67   Semantic support SSR : 0.00
+  Ransomware label : NOT_CORROBORATED
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   handles.nsection                          189  +0.612  COUNTER_SEMANTIC T1055              ref>189
+   malfind.commitCharge                        5  +0.360  COUNTER_SEMANTIC T1055              ref>111
+   ldrmodules.not_in_load                     49  -0.339  REF_SUPPORT      T1055,T1620        ref>52
+   ldrmodules.not_in_load_avg            0.03053  -0.258  REF_SUPPORT      T1055,T1620        ref>0.0315
+   ldrmodules.not_in_mem_avg             0.03053  -0.254  REF_SUPPORT      T1055,T1620        ref>0.0315
+   handles.nkey                              699  +0.182  COUNTER_SEMANTIC T1112,T1547.001    ref>716
+   svcscan.nactive                           120  +0.180  COUNTER_SEMANTIC T1489              ref<118
+   pslist.avg_threads                      9.537  +0.144  CONTEXTUAL       —                  
+   callbacks.ncallbacks                       86  +0.127  COUNTER_SEMANTIC T1014              ref>88
+   malfind.ninjections                         5  +0.110  COUNTER_SEMANTIC T1055,T1620        ref>10
+
+  Grounded ATT&CK techniques:
+   none — no top feature deviates in the direction its technique implies
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact: not assessable (no grounded technique)
+
+  Composition of malicious evidence: grounded 0% | confounded 0% | counter-semantic 92% | contextual 8%
+  Interpretation: statistical-only detection: the model's evidence has no ATT&CK-consistent behavioural reading (contextual / counter-semantic / confounded features).
+========================================================================
+
+#### Conti — ransomware vs other malware (same sandbox)
+# binary 0d42e65b77b4e53adb6af81a8521f32092351a7785ac7443a7d950b6744ea3d6
+# family test snapshots: 339, recall 0.53, verdicts {'R6': 0.333, 'R2': 0.233, 'R5': 0.198, 'R3': 0.165, 'R1': 0.068, 'R4': 0.003}
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : Ransomware  (p = 0.844)
+  Symbolic verdict : R6 UNGROUNDED
+  Malice ratio ρ   : 1.00   Semantic support SSR : 0.00
+  Ransomware label : NOT_CORROBORATED
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   handles.nthread                           828  +0.525  COUNTER_SEMANTIC T1055              ref>831
+   dlllist.avg_dlls_per_proc               40.05  +0.356  CONTEXTUAL       —                  
+   ldrmodules.not_in_init_avg            0.05227  +0.241  COUNTER_SEMANTIC T1055,T1620        ref>0.0567
+   ldrmodules.not_in_load_avg            0.02862  +0.161  COUNTER_SEMANTIC T1055,T1620        ref>0.0315
+   ldrmodules.not_in_mem_avg             0.02862  +0.152  COUNTER_SEMANTIC T1055,T1620        ref>0.0315
+   handles.nfile                             639  +0.138  COUNTER_SEMANTIC T1486,T1083        ref>678
+   handles.ntimer                            120  +0.136  CONTEXTUAL       —                  
+   dlllist.ndlls                            1562  +0.122  CONTEXTUAL       —                  
+   callbacks.ncallbacks                       86  +0.120  COUNTER_SEMANTIC T1014              ref>88
+   pslist.avg_handlers                     220.5  +0.112  CONTEXTUAL       —                  
+
+  Grounded ATT&CK techniques:
+   none — no top feature deviates in the direction its technique implies
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact: not assessable (no grounded technique)
+
+  Composition of malicious evidence: grounded 0% | confounded 0% | counter-semantic 65% | contextual 35%
+  Interpretation: statistical-only detection: the model's evidence has no ATT&CK-consistent behavioural reading (contextual / counter-semantic / confounded features).
+========================================================================
+
+#### Maze — ransomware vs other malware (same sandbox)
+# binary 4ca22c87db70436fc486b3934256e11cd30a5c3455027f8e7ad68265bca9e213
+# family test snapshots: 400, recall 0.68, verdicts {'R6': 0.448, 'R5': 0.228, 'R2': 0.188, 'R3': 0.108, 'R1': 0.03}
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : Ransomware  (p = 0.936)
+  Symbolic verdict : R5 PARTIALLY_GROUNDED
+  Malice ratio ρ   : 0.90   Semantic support SSR : 0.25
+  Ransomware label : CORROBORATED
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   ldrmodules.not_in_mem_avg             0.02636  +0.892  COUNTER_SEMANTIC T1055,T1620        ref>0.0315
+   ldrmodules.not_in_load_avg            0.02636  +0.682  COUNTER_SEMANTIC T1055,T1620        ref>0.0315
+   handles.nsection                          229  +0.640  GROUNDED         T1055              ref>189
+   pslist.avg_threads                      9.244  +0.604  CONTEXTUAL       —                  
+   handles.nkey                              723  +0.284  GROUNDED         T1112,T1547.001    ref>716
+   handles.nthread                           749  -0.258  REF_SUPPORT      T1055              ref>831
+   malfind.commitCharge                        3  +0.204  COUNTER_SEMANTIC T1055              ref>111
+   ldrmodules.not_in_load                     45  +0.178  COUNTER_SEMANTIC T1055,T1620        ref>52
+   ldrmodules.not_in_init_avg            0.05155  +0.173  COUNTER_SEMANTIC T1055,T1620        ref>0.0567
+   pslist.avg_handlers                       196  -0.154  REF_SUPPORT      —                  
+
+  Grounded ATT&CK techniques:
+   T1055      Process Injection                                    w=1.00 [weak] via handles.nsection
+   T1112      Modify Registry                                      w=0.44 [weak] via handles.nkey
+   T1547.001  Boot or Logon Autostart: Registry Run Keys / Startup Folder w=0.44 [weak] via handles.nkey
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact (grounded only): Integrity=1.00, Confidentiality=0.53, Availability=0.23
+
+  Composition of malicious evidence: grounded 25% | confounded 0% | counter-semantic 58% | contextual 17%
+  Interpretation: detection is only partly supported by ATT&CK-consistent evidence.
+========================================================================
+
+#### Pysa — ransomware vs other malware (same sandbox)
+# binary 2578e4c0430ece4fb7059734b4d522942eb2c93edc5e8a544a850ed5adbf8460
+# family test snapshots: 328, recall 0.63, verdicts {'R5': 0.338, 'R6': 0.287, 'R2': 0.253, 'R3': 0.107, 'R4': 0.009, 'R1': 0.006}
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : Ransomware  (p = 0.509)
+  Symbolic verdict : R6 UNGROUNDED
+  Malice ratio ρ   : 0.67   Semantic support SSR : 0.00
+  Ransomware label : NOT_CORROBORATED
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   ldrmodules.not_in_mem_avg             0.02676  +0.681  COUNTER_SEMANTIC T1055,T1620        ref>0.0315
+   ldrmodules.not_in_load_avg            0.02676  +0.372  COUNTER_SEMANTIC T1055,T1620        ref>0.0315
+   handles.nsection                          182  +0.327  COUNTER_SEMANTIC T1055              ref>189
+   handles.nmutant                           269  -0.246  REF_SUPPORT      T1480.002          ref>273
+   dlllist.avg_dlls_per_proc               38.07  -0.233  REF_SUPPORT      —                  
+   handles.nfile                             663  +0.223  COUNTER_SEMANTIC T1486,T1083        ref>678
+   handles.nkey                              694  +0.169  COUNTER_SEMANTIC T1112,T1547.001    ref>716
+   handles.nthread                           765  -0.169  REF_SUPPORT      T1055              ref>831
+   pslist.avg_handlers                     199.5  -0.125  REF_SUPPORT      —                  
+   callbacks.ncallbacks                       87  -0.113  REF_SUPPORT      T1014              ref>88
+
+  Grounded ATT&CK techniques:
+   none — no top feature deviates in the direction its technique implies
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact: not assessable (no grounded technique)
+
+  Composition of malicious evidence: grounded 0% | confounded 0% | counter-semantic 100% | contextual 0%
+  Interpretation: statistical-only detection: the model's evidence has no ATT&CK-consistent behavioural reading (contextual / counter-semantic / confounded features).
+========================================================================
+
+#### Shade — ransomware vs other malware (same sandbox)
+# binary 7aad9d58951f57f592f89115030b1be0317d39c5fae10f02e6996a11cacd7020
+# family test snapshots: 395, recall 0.63, verdicts {'R5': 0.339, 'R6': 0.273, 'R2': 0.185, 'R3': 0.137, 'R1': 0.053, 'R4': 0.013}
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : Ransomware  (p = 0.559)
+  Symbolic verdict : R5 PARTIALLY_GROUNDED
+  Malice ratio ρ   : 0.75   Semantic support SSR : 0.10
+  Ransomware label : WEAK
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   callbacks.ncallbacks                       56  +0.738  COUNTER_SEMANTIC T1014              ref>88
+   pslist.avg_threads                      9.326  +0.312  CONTEXTUAL       —                  
+   handles.nmutant                           257  -0.239  REF_SUPPORT      T1480.002          ref>273
+   ldrmodules.not_in_load                     53  -0.224  REF_SUPPORT      T1055,T1620        ref>52
+   ldrmodules.not_in_load_avg            0.03802  +0.172  GROUNDED         T1055,T1620        ref>0.0315
+   handles.avg_handles_per_proc            201.2  +0.171  CONTEXTUAL       —                  
+   handles.nthread                           720  -0.125  REF_SUPPORT      T1055              ref>831
+   handles.nfile                             663  +0.121  COUNTER_SEMANTIC T1486,T1083        ref>678
+   handles.nsection                          182  +0.115  COUNTER_SEMANTIC T1055              ref>189
+   svcscan.nactive                           120  +0.108  COUNTER_SEMANTIC T1489              ref<118
+
+  Grounded ATT&CK techniques:
+   T1055      Process Injection                                    w=1.00 [medium] via ldrmodules.not_in_load_avg
+   T1620      Reflective Code Loading                              w=1.00 [medium] via ldrmodules.not_in_load_avg
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact (grounded only): Integrity=1.00, Confidentiality=0.50
+
+  Composition of malicious evidence: grounded 10% | confounded 0% | counter-semantic 62% | contextual 28%
+  Interpretation: detection is only partly supported by ATT&CK-consistent evidence.
+========================================================================
+
+#### Ransomware vs benign (multiclass task) — Ako
+# binary 0b81b0e4f46d01ff65e1387af2b376e03b85ef2d60daddb11a4b052e5966701a
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : Ransomware  (p = 0.707)
+  Symbolic verdict : R6 UNGROUNDED
+  Malice ratio ρ   : 0.91   Semantic support SSR : 0.00
+  Ransomware label : NOT_CORROBORATED
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   svcscan.nservices                         389  +1.346  CONTEXTUAL       —                  
+   handles.avg_handles_per_proc            220.6  +1.227  CONTEXTUAL       —                  
+   handles.nsection                          177  +0.431  COUNTER_SEMANTIC T1055              ref>462
+   pslist.avg_threads                      11.44  -0.402  REF_SUPPORT      —                  
+   handles.nevent                           3004  +0.284  CONTEXTUAL       —                  
+   svcscan.shared_process_services           116  +0.199  COUNTER_SEMANTIC T1543.003          ref>118
+   svcscan.process_services                   24  +0.129  COUNTER_SEMANTIC T1543.003          ref>27
+   ldrmodules.not_in_init_avg            0.05227  +0.115  COUNTER_SEMANTIC T1055,T1620        ref>0.0631
+   pslist.avg_handlers                     220.6  +0.114  CONTEXTUAL       —                  
+   handles.nthread                           834  +0.094  COUNTER_SEMANTIC T1055              ref>1.26e+03
+
+  Grounded ATT&CK techniques:
+   none — no top feature deviates in the direction its technique implies
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact: not assessable (no grounded technique)
+
+  Composition of malicious evidence: grounded 0% | confounded 0% | counter-semantic 25% | contextual 75%
+  Interpretation: statistical-only detection: the model's evidence has no ATT&CK-consistent behavioural reading (contextual / counter-semantic / confounded features).
+========================================================================

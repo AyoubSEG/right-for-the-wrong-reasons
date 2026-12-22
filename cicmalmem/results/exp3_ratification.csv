@@ -1,0 +1,5 @@
+kb,environment_audit,n,mean_ssr,pct_any_grounded,pct_R4,pct_R6,pct_T1489_grounded,top_technique,top_technique_share
+corrected,True,5363,0.0014,0.0503,0.0,0.9497,0.0,T1055,0.0503
+corrected,False,5363,0.013,0.0979,0.0,0.9021,0.0,T1055,0.091
+naive_nservices_T1489,True,5363,0.0014,0.0503,0.0,0.9497,0.0,T1055,0.0503
+naive_nservices_T1489,False,5363,0.3258,1.0,0.0041,0.0,1.0,T1489,1.0

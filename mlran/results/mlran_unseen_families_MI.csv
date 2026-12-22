@@ -1,0 +1,4 @@
+version,feature_set,balanced_accuracy,recall,fpr
+MI,all,0.978,0.9701,0.0141
+MI,only_behaviour,0.8999,0.8874,0.0876
+MI,without_identity_sandbox_provenance,0.9755,0.9652,0.0141

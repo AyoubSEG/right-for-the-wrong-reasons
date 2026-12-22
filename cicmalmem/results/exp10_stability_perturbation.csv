@@ -1,0 +1,5 @@
+task,sigma,n,same_prediction,top5_jaccard,top10_jaccard,same_verdict,technique_jaccard,n_nonempty,technique_jaccard_nonempty
+multiclass,0.05,5363,0.5605,0.8548,0.9015,0.994,0.9944,44,0.3182
+multiclass,0.1,5363,0.4917,0.799,0.8503,0.9937,0.9938,41,0.1951
+ransomware_vs_malware,0.05,1640,0.5549,0.4192,0.4927,0.4165,0.6341,1069,0.4386
+ransomware_vs_malware,0.1,1640,0.536,0.3521,0.431,0.3561,0.5284,1183,0.3462

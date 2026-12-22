@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code or these artefacts, please cite the article and this repository."
+title: "Right for the Wrong Reasons? A Knowledge-Guided Audit of Malware Detection Benchmarks with MITRE ATT&CK — code and artefacts"
+type: software
+version: 1.0.0
+date-released: 2026-12-10
+license: MIT
+authors:
+  - family-names: Seghrouchni
+    given-names: Ayoub
+    orcid: "https://orcid.org/0009-0006-9241-2003"
+    affiliation: "LARI laboratory, Mohammed First University, Oujda, Morocco"
+  - family-names: Ouerdi
+    given-names: Noura
+    orcid: "https://orcid.org/0000-0002-3801-8201"
+    affiliation: "LARI laboratory, Mohammed First University, Oujda, Morocco"
+  - family-names: Drocourt
+    given-names: Cyril
+    orcid: "https://orcid.org/0000-0003-1636-9462"
+    affiliation: "MIS Laboratory, Université de Picardie Jules Verne, Amiens, France"
+keywords:
+  - malware detection
+  - dataset audit
+  - MITRE ATT&CK
+  - explainability
+  - memory forensics
+  - ransomware
+preferred-citation:
+  type: article
+  title: "Right for the Wrong Reasons? A Knowledge-Guided Audit of Malware Detection Benchmarks with MITRE ATT&CK"
+  authors:
+    - family-names: Seghrouchni
+      given-names: Ayoub
+    - family-names: Ouerdi
+      given-names: Noura
+    - family-names: Drocourt
+      given-names: Cyril
+  year: 2026
+  status: submitted

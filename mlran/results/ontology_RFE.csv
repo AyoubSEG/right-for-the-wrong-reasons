@@ -1,0 +1,484 @@
+name,category,kind,ttps,strength,source,note
+API:NtProtectVirtualMemory,API,BEHAVIOUR,T1055,weak,curated,
+API:CreateProcessInternalW,API,BEHAVIOUR,T1106,weak,curated,
+API:LdrGetProcedureAddress,API,BEHAVIOUR,T1106,weak,curated,
+API:CreateActCtxW,API,CONTEXTUAL,,,curated,
+API:GetNativeSystemInfo,API,BEHAVIOUR,T1082,weak,curated,
+API:NtAllocateVirtualMemory,API,BEHAVIOUR,T1055,weak,curated,
+API:NtQueryInformationFile,API,CONTEXTUAL,,,curated,
+API:NtOpenProcess,API,BEHAVIOUR,T1055,weak,curated,
+API:CoUninitialize,API,CONTEXTUAL,,,curated,
+API:Process32NextW,API,BEHAVIOUR,T1057,medium,curated,
+API:CreateToolhelp32Snapshot,API,BEHAVIOUR,T1057,medium,curated,
+API:RegSetValueExW,API,BEHAVIOUR,T1112,medium,curated,
+API:GetSystemMetrics,API,CONTEXTUAL,,,curated,
+API:NtDelayExecution,API,BEHAVIOUR,T1497.003,weak,curated,
+API:CoCreateInstance,API,CONTEXTUAL,,,curated,
+API:NtWriteFile,API,BEHAVIOUR,T1486,weak,curated,any write; ransomware writes ciphertext
+API:NtQueryKey,API,CONTEXTUAL,,,curated,
+API:OpenServiceW,API,BEHAVIOUR,T1007;T1489,weak,curated,
+API:GetComputerNameW,API,BEHAVIOUR,T1082,weak,curated,
+API:RegCreateKeyExA,API,BEHAVIOUR,T1112,weak,curated,
+API:SHGetFolderPathW,API,BEHAVIOUR,T1083,weak,curated,
+API:RegCreateKeyExW,API,BEHAVIOUR,T1112,weak,curated,
+API:NtSetInformationFile,API,BEHAVIOUR,T1486;T1070.004,weak,curated,rename / delete
+API:NtQueryDirectoryFile,API,BEHAVIOUR,T1083,medium,curated,
+API:OpenSCManagerW,API,BEHAVIOUR,T1007;T1489,weak,curated,
+API:RegSetValueExA,API,BEHAVIOUR,T1112,medium,curated,
+API:Process32FirstW,API,BEHAVIOUR,T1057,medium,curated,
+API:UuidCreate,API,CONTEXTUAL,,,curated,
+API:FindResourceExW,API,BEHAVIOUR,T1027.009,weak,curated,
+API:RegEnumValueW,API,BEHAVIOUR,T1012,weak,curated,
+API:GetFileAttributesExW,API,BEHAVIOUR,T1083,weak,curated,
+API:DrawTextExW,API,CONTEXTUAL,,,curated,
+API:GetFileVersionInfoSizeW,API,CONTEXTUAL,,,curated,
+API:GetTempPathW,API,CONTEXTUAL,,,curated,
+API:GetFileVersionInfoW,API,CONTEXTUAL,,,curated,
+API:LoadResource,API,BEHAVIOUR,T1027.009,weak,curated,
+API:DeviceIoControl,API,CONTEXTUAL,,,curated,
+API:FindWindowW,API,BEHAVIOUR,T1010,weak,curated,
+API:CreateDirectoryW,API,CONTEXTUAL,,,curated,
+API:GetSystemDirectoryW,API,CONTEXTUAL,,,curated,
+API:RegEnumKeyExW,API,BEHAVIOUR,T1012,weak,curated,
+API:GetDiskFreeSpaceExW,API,BEHAVIOUR,T1082,weak,curated,
+API:SetWindowsHookExW,API,BEHAVIOUR,T1056.001,weak,curated,
+API:GetFileInformationByHandle,API,BEHAVIOUR,T1083,weak,curated,
+API:GetSystemWindowsDirectoryW,API,CONTEXTUAL,,,curated,
+API:WriteConsoleW,API,CONTEXTUAL,,,curated,
+API:GetComputerNameA,API,BEHAVIOUR,T1082,weak,curated,
+API:WriteProcessMemory,API,BEHAVIOUR,T1055,strong,curated,
+API:NtGetContextThread,API,BEHAVIOUR,T1055.003,medium,curated,
+API:NtSetContextThread,API,BEHAVIOUR,T1055.003,strong,curated,
+API:ioctlsocket,API,BEHAVIOUR,T1071,weak,curated,
+API:RegQueryInfoKeyW,API,BEHAVIOUR,T1012,weak,curated,
+API:GetSystemDirectoryA,API,CONTEXTUAL,,,curated,
+API:FindResourceA,API,BEHAVIOUR,T1027.009,weak,curated,
+API:SHGetSpecialFolderLocation,API,BEHAVIOUR,T1083,weak,curated,
+API:RemoveDirectoryA,API,BEHAVIOUR,T1070.004,weak,curated,
+API:SendNotifyMessageW,API,CONTEXTUAL,,,curated,
+API:GlobalMemoryStatus,API,BEHAVIOUR,T1082,weak,curated,
+API:LoadStringA,API,CONTEXTUAL,,,curated,
+API:GetCursorPos,API,BEHAVIOUR,T1497.002,weak,curated,
+API:RemoveDirectoryW,API,BEHAVIOUR,T1070.004,weak,curated,
+API:RegDeleteKeyW,API,BEHAVIOUR,T1112,weak,curated,
+API:RtlAddVectoredExceptionHandler,API,BEHAVIOUR,T1622,weak,curated,
+REG:OPENED:HKEY_CURRENT_USER\Software\Borland\Delphi\Locales,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_CURRENT_USER\Software\Microsoft\CTF\LayoutIcon\0409\00020409,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{748d58ed-7f9a-11ef-945b-806e6f6e6963}\,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:OPENED:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{748d58ee-7f9a-11ef-945b-806e6f6e6963}\,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:OPENED:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{748d58f1-7f9a-11ef-945b-806e6f6e6963}\,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:OPENED:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{887e67eb-1985-11ef-9840-806e6f6e6963}\,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:OPENED:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{887e67ec-1985-11ef-9840-806e6f6e6963}\,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:OPENED:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{887e67ef-1985-11ef-9840-806e6f6e6963}\,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:OPENED:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Wpad\{68AD045D-A60B-4E2E-BC0E-3B43DE6B671F},REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:OPENED:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Comdlg32,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Shell Extensions\Cached,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\CTF\KnownClasses,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\LanguagePack\SurrogateFallback,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\LanguagePack\SurrogateFallback\MS Sans Serif,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows\CurrentVersion\explorer\FolderDescriptions\{7C5A40EF-A0FB-4BFC-874A-C0F2E0B9FA8E},REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows\CurrentVersion\explorer\FolderDescriptions\{7C5A40EF-A0FB-4BFC-874A-C0F2E0B9FA8E}\PropertyBag,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_LOCAL_MACHINE\SYSTEM\ControlSet001\services\Winsock\Setup Migration\Providers\Tcpip,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Winsock\Parameters,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Winsock\Setup Migration\Providers,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_LOCAL_MACHINE\Software\Microsoft\CTF\TIP\{0000897b-83df-4b96-be07-0fb58b01c4a4}\LanguageProfile\0x00000000\{0001bea3-ed56-483d-a2e2-aeae25577436},REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\ProfileList\S-1-5-21-1333523494-3206289307-1491016761-500,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:OPENED:HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\ProfileList\S-1-5-21-349486357-1417008628-870289929-500,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:OPENED:HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\ProfileList\S-1-5-21-4114181432-2397392814-2180606575-500,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:OPENED:HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Installer\UserData,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_LOCAL_MACHINE\Software\Policies\Microsoft\Windows\Installer,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\Class\{4d36e972-e325-11ce-bfc1-08002be10318},REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\LDAP,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\Tcpip6\Parameters\Winsock,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\Tcpip\Parameters\Winsock,REG,CONTEXTUAL,,,curated,registry read/open
+REG:OPENED:HKEY_LOCAL_MACHINE\System\Setup,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_CURRENT_USER\Keyboard Layout\Toggle\Hotkey,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_CURRENT_USER\Keyboard Layout\Toggle\Language Hotkey,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_CURRENT_USER\Keyboard Layout\Toggle\Layout Hotkey,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Command Processor\AutoRun,REG,BEHAVIOUR,T1059.003,weak,curated,cmd.exe started
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Command Processor\CompletionChar,REG,BEHAVIOUR,T1059.003,weak,curated,cmd.exe started
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Command Processor\DefaultColor,REG,BEHAVIOUR,T1059.003,weak,curated,cmd.exe started
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Command Processor\DelayedExpansion,REG,BEHAVIOUR,T1059.003,weak,curated,cmd.exe started
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Command Processor\DisableUNCCheck,REG,BEHAVIOUR,T1059.003,weak,curated,cmd.exe started
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Command Processor\EnableExtensions,REG,BEHAVIOUR,T1059.003,weak,curated,cmd.exe started
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Command Processor\PathCompletionChar,REG,BEHAVIOUR,T1059.003,weak,curated,cmd.exe started
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows NT\CurrentVersion\Windows\DragDelay,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced\UseDoubleClickTimer,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{748d58ed-7f9a-11ef-945b-806e6f6e6963}\Data,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{748d58ed-7f9a-11ef-945b-806e6f6e6963}\Generation,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{748d58ee-7f9a-11ef-945b-806e6f6e6963}\Data,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{748d58ee-7f9a-11ef-945b-806e6f6e6963}\Generation,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{748d58f1-7f9a-11ef-945b-806e6f6e6963}\Data,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{748d58f1-7f9a-11ef-945b-806e6f6e6963}\Generation,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{7ace8c1d-1d34-11ef-b467-806e6f6e6963}\Data,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{7ace8c1d-1d34-11ef-b467-806e6f6e6963}\Generation,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{7ace8c1e-1d34-11ef-b467-806e6f6e6963}\Data,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{7ace8c1e-1d34-11ef-b467-806e6f6e6963}\Generation,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{7ace8c21-1d34-11ef-b467-806e6f6e6963}\Data,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{7ace8c21-1d34-11ef-b467-806e6f6e6963}\Generation,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{887e67eb-1985-11ef-9840-806e6f6e6963}\Data,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{887e67eb-1985-11ef-9840-806e6f6e6963}\Generation,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{887e67ec-1985-11ef-9840-806e6f6e6963}\Data,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{887e67ec-1985-11ef-9840-806e6f6e6963}\Generation,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{887e67ef-1985-11ef-9840-806e6f6e6963}\Data,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\MountPoints2\CPC\Volume\{887e67ef-1985-11ef-9840-806e6f6e6963}\Generation,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Internet Settings\Wpad\WpadOverride,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer\AllowFileCLSIDJunctions,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer\NoClose,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer\NoDrives,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer\NoNetConnectDisconnect,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer\NoRecentDocsHistory,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer\NoRun,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\CTF\TIP\{0000897b-83df-4b96-be07-0fb58b01c4a4}\LanguageProfile\0x00000000\{0001bea3-ed56-483d-a2e2-aeae25577436}\Enable,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\OLE\PageAllocatorSystemHeapIsPrivate,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\OLE\PageAllocatorUseSystemHeap,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\SQMClient\Windows\DisabledSessions\GlobalSession,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\SQMClient\Windows\DisabledSessions\MachineThrottling,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\FontSubstitutes\MS Shell Dlg,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ProfileList\S-1-5-21-1333523494-3206289307-1491016761-500\ProfileImagePath,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ProfileList\S-1-5-21-349486357-1417008628-870289929-500\ProfileImagePath,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ProfileList\S-1-5-21-4114181432-2397392814-2180606575-500\ProfileImagePath,REG,ENV_IDENTITY,,,curated,machine SID / dated volume GUID / interface GUID of the capture VM
+REG:READ:HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\DevicePath,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer\AllowFileCLSIDJunctions,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\CTF\EnableAnchorContext,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows NT\CurrentVersion\Windows\LoadAppInit_DLLs,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows\CurrentVersion\CommonFilesDir,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows\CurrentVersion\ProgramFilesDir,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\Microsoft\Windows\Windows Error Reporting\WMR\Disable,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_LOCAL_MACHINE\SYSTEM\ControlSet001\Control\CMF\Config\SYSTEM,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_LOCAL_MACHINE\SYSTEM\ControlSet001\Control\Nls\CodePage\950,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_LOCAL_MACHINE\SYSTEM\ControlSet001\Control\Nls\Language Groups\1,REG,CONTEXTUAL,,,curated,registry read/open
+REG:READ:HKEY_LOCAL_MACHINE\SYSTEM\ControlSet001\Control\Nls\Locale\00000409,REG,CONTEXTUAL,,,curated,registry read/open
+FILE:EXISTS:c:\,FILE,CONTEXTUAL,,,curated,
+FILE:EXISTS:c:\programdata\microsoft\windows\start menu\programs,FILE,CONTEXTUAL,,,curated,
+FILE:EXISTS:c:\users,FILE,CONTEXTUAL,,,curated,
+FILE:FAILED:\device\netbt_tcpip_{846ee342-7039-11de-9d20-806e6f6e6963},FILE,CONTEXTUAL,,,curated,
+FILE:FAILED:c:\users\administrator\appdata\local\temp,FILE,CONTEXTUAL,,,curated,
+FILE:OPENED:\\?\pipe\wkssvc,FILE,BEHAVIOUR,T1016,weak,curated,workstation-service pipe
+FILE:OPENED:c:\,FILE,CONTEXTUAL,,,curated,
+FILE:OPENED:c:\program files (x86),FILE,CONTEXTUAL,,,curated,
+FILE:OPENED:c:\program files\windows nt\accessories\wordpad.exe,FILE,CONTEXTUAL,,,curated,
+FILE:OPENED:c:\windows\globalization\sorting\sortdefault.nls,FILE,CONTEXTUAL,,,curated,
+FILE:OPENED:c:\windows\system32,FILE,CONTEXTUAL,,,curated,
+FILE:OPENED:c:\windows\system32\en-us\imageres.dll.mui,FILE,CONTEXTUAL,,,curated,
+FILE:OPENED:c:\windows\system32\en-us\netmsg.dll.mui,FILE,CONTEXTUAL,,,curated,
+FILE:READ:\\?\pipe\wkssvc,FILE,BEHAVIOUR,T1016,weak,curated,workstation-service pipe
+FILE:RECREATED:\??\nsi,FILE,CONTEXTUAL,,,curated,
+FILE:WRITTEN:\\?\pipe\wkssvc,FILE,BEHAVIOUR,T1016,weak,curated,workstation-service pipe
+DIRECTORY:CREATED:c:\users,DIRECTORY,CONTEXTUAL,,,curated,
+DIRECTORY:CREATED:c:\users\administrator,DIRECTORY,CONTEXTUAL,,,curated,
+DIRECTORY:CREATED:c:\users\administrator\appdata,DIRECTORY,CONTEXTUAL,,,curated,
+DIRECTORY:CREATED:c:\users\administrator\appdata\local\microsoft\windows\wer\reportarchive,DIRECTORY,CONTEXTUAL,,,curated,
+DIRECTORY:CREATED:c:\users\administrator\appdata\roaming,DIRECTORY,CONTEXTUAL,,,curated,
+DIRECTORY:ENUMERATED:c:\documents and settings\*.*,DIRECTORY,BEHAVIOUR,T1083,medium,curated,directory traversal
+DIRECTORY:ENUMERATED:c:\perflogs\*.*,DIRECTORY,BEHAVIOUR,T1083,medium,curated,directory traversal
+DIRECTORY:ENUMERATED:c:\perflogs\admin\*.*,DIRECTORY,BEHAVIOUR,T1083,medium,curated,directory traversal
+DIRECTORY:ENUMERATED:c:\users\administrator,DIRECTORY,BEHAVIOUR,T1083,medium,curated,directory traversal
+DIRECTORY:ENUMERATED:c:\windows\system32\*.*,DIRECTORY,BEHAVIOUR,T1083,medium,curated,directory traversal
+STRING:                                 h,STRING,CONTEXTUAL,,,curated,static string
+STRING:         (((((                  h,STRING,CONTEXTUAL,,,curated,static string
+STRING:         h((((                  h,STRING,CONTEXTUAL,,,curated,static string
+"STRING:        <requestedexecutionlevel level=""asinvoker"" uiaccess=""false""></requestedexecutionlevel>",STRING,CONTEXTUAL,,,curated,static string
+"STRING:        <supportedos id=""{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}""/>",STRING,CONTEXTUAL,,,curated,static string
+STRING:        },STRING,CONTEXTUAL,,,curated,static string
+STRING:      </requestedprivileges>,STRING,CONTEXTUAL,,,curated,static string
+STRING:      <requestedprivileges>,STRING,CONTEXTUAL,,,curated,static string
+"STRING:    processorarchitecture=""x86""",STRING,CONTEXTUAL,,,curated,static string
+STRING:  </trustinfo>,STRING,CONTEXTUAL,,,curated,static string
+"STRING:  <trustinfo xmlns=""urn:schemas-microsoft-com:asm.v3"">",STRING,CONTEXTUAL,,,curated,static string
+STRING:!this program cannot be run in dos mode.,STRING,CONTEXTUAL,,,curated,static string
+STRING:- abort() has been called,STRING,CONTEXTUAL,,,curated,static string
+STRING:.?avexception@std@@,STRING,CONTEXTUAL,,,curated,static string
+STRING:.aspack,STRING,STATIC_CAPABILITY,T1027.002,weak,curated,
+STRING:.cctor,STRING,CONTEXTUAL,,,curated,static string
+STRING:.data$r,STRING,CONTEXTUAL,,,curated,static string
+STRING:.pdata,STRING,CONTEXTUAL,,,curated,static string
+STRING:.rdata$r,STRING,CONTEXTUAL,,,curated,static string
+STRING:.reloc,STRING,CONTEXTUAL,,,curated,static string
+STRING:7777777,STRING,CONTEXTUAL,,,curated,static string
+STRING:8ldict,STRING,CONTEXTUAL,,,curated,static string
+STRING:9c`u99c\t4,STRING,CONTEXTUAL,,,curated,static string
+STRING:9ldict,STRING,CONTEXTUAL,,,curated,static string
+STRING:;;b&f7b,STRING,CONTEXTUAL,,,curated,static string
+STRING:</application>,STRING,CONTEXTUAL,,,curated,static string
+STRING:</body>,STRING,CONTEXTUAL,,,curated,static string
+STRING:</dependency>,STRING,CONTEXTUAL,,,curated,static string
+STRING:</form>,STRING,CONTEXTUAL,,,curated,static string
+STRING:</html>,STRING,CONTEXTUAL,,,curated,static string
+"STRING:<?xml version=""1.0"" encoding=""utf-8"" standalone=""yes""?>",STRING,CONTEXTUAL,,,curated,static string
+STRING:<dependency>,STRING,CONTEXTUAL,,,curated,static string
+STRING:<head>,STRING,CONTEXTUAL,,,curated,static string
+STRING:>ldict,STRING,CONTEXTUAL,,,curated,static string
+STRING:?da/b6h,STRING,CONTEXTUAL,,,curated,static string
+STRING:@.data,STRING,CONTEXTUAL,,,curated,static string
+STRING:@.reloc,STRING,CONTEXTUAL,,,curated,static string
+STRING:@h??weldj;,STRING,CONTEXTUAL,,,curated,static string
+STRING:@h??weldj>,STRING,CONTEXTUAL,,,curated,static string
+STRING:@hnfhd,STRING,CONTEXTUAL,,,curated,static string
+STRING:__based(,STRING,CONTEXTUAL,,,curated,static string
+STRING:_cicos,STRING,CONTEXTUAL,,,curated,static string
+STRING:_initterm,STRING,CONTEXTUAL,,,curated,static string
+STRING:`.itext,STRING,CONTEXTUAL,,,curated,static string
+STRING:`.rdata,STRING,CONTEXTUAL,,,curated,static string
+STRING:`.rsrc,STRING,CONTEXTUAL,,,curated,static string
+STRING:a_a^a]a\_,STRING,CONTEXTUAL,,,curated,static string
+STRING:a_a^a]a\_^],STRING,CONTEXTUAL,,,curated,static string
+STRING:accept,STRING,CONTEXTUAL,,,curated,static string
+STRING:b4fhd&b,STRING,CONTEXTUAL,,,curated,static string
+STRING:bad allocation,STRING,CONTEXTUAL,,,curated,static string
+STRING:beginpaint,STRING,CONTEXTUAL,,,curated,static string
+STRING:callwindowproca,STRING,CONTEXTUAL,,,curated,static string
+STRING:cmd.exe,STRING,STATIC_CAPABILITY,T1059.003,weak,curated,
+STRING:comctl32.dll,STRING,CONTEXTUAL,,,curated,static string
+STRING:computehash,STRING,CONTEXTUAL,,,curated,static string
+STRING:concat,STRING,CONTEXTUAL,,,curated,static string
+STRING:contains,STRING,CONTEXTUAL,,,curated,static string
+STRING:context,STRING,CONTEXTUAL,,,curated,static string
+STRING:control,STRING,CONTEXTUAL,,,curated,static string
+STRING:corexitprocess,STRING,CONTEXTUAL,,,curated,static string
+STRING:cotaskmemfree,STRING,CONTEXTUAL,,,curated,static string
+STRING:createdirectorya,STRING,CONTEXTUAL,,,curated,static string
+STRING:createdirectoryw,STRING,CONTEXTUAL,,,curated,static string
+STRING:createencryptor,STRING,STATIC_CAPABILITY,T1486,weak,curated,
+STRING:createwindowexa,STRING,CONTEXTUAL,,,curated,static string
+STRING:cryptdecrypt,STRING,STATIC_CAPABILITY,T1140,weak,curated,
+STRING:cryptencrypt,STRING,STATIC_CAPABILITY,T1486,weak,curated,
+STRING:cryptstringtobinarya,STRING,CONTEXTUAL,,,curated,static string
+STRING:d/;rd'c7crd,STRING,CONTEXTUAL,,,curated,static string
+STRING:delete,STRING,CONTEXTUAL,,,curated,static string
+STRING:deletefilea,STRING,STATIC_CAPABILITY,T1070.004,weak,curated,
+STRING:desktop.ini,STRING,CONTEXTUAL,,,curated,static string
+STRING:dispatchmessagea,STRING,CONTEXTUAL,,,curated,static string
+STRING:dispose,STRING,CONTEXTUAL,,,curated,static string
+STRING:dllgetversion,STRING,CONTEXTUAL,,,curated,static string
+STRING:dosdatetimetofiletime,STRING,CONTEXTUAL,,,curated,static string
+STRING:drawtexta,STRING,CONTEXTUAL,,,curated,static string
+STRING:drdhd7h,STRING,CONTEXTUAL,,,curated,static string
+STRING:e(?(e8b,STRING,CONTEXTUAL,,,curated,static string
+STRING:eabort,STRING,CONTEXTUAL,,,curated,static string
+STRING:enablewindow,STRING,CONTEXTUAL,,,curated,static string
+STRING:enddialog,STRING,CONTEXTUAL,,,curated,static string
+STRING:endpaint,STRING,CONTEXTUAL,,,curated,static string
+STRING:entercriticalsection,STRING,CONTEXTUAL,,,curated,static string
+STRING:enumprocesses,STRING,STATIC_CAPABILITY,T1057,weak,curated,
+STRING:exe(;2d,STRING,CONTEXTUAL,,,curated,static string
+STRING:f9:t!v,STRING,CONTEXTUAL,,,curated,static string
+STRING:fileversion,STRING,CONTEXTUAL,,,curated,static string
+STRING:findfirstfilea,STRING,STATIC_CAPABILITY,T1083,weak,curated,
+STRING:findfirstfileexa,STRING,STATIC_CAPABILITY,T1083,weak,curated,
+STRING:findfirstfileexw,STRING,STATIC_CAPABILITY,T1083,weak,curated,
+STRING:flushfilebuffers,STRING,CONTEXTUAL,,,curated,static string
+STRING:get_length,STRING,CONTEXTUAL,,,curated,static string
+STRING:get_name,STRING,CONTEXTUAL,,,curated,static string
+STRING:getcomputernamew,STRING,STATIC_CAPABILITY,T1082,weak,curated,
+STRING:getconsolecp,STRING,CONTEXTUAL,,,curated,static string
+STRING:getconsolemode,STRING,CONTEXTUAL,,,curated,static string
+STRING:getcurrentprocessid,STRING,CONTEXTUAL,,,curated,static string
+STRING:getenvironmentvariablea,STRING,CONTEXTUAL,,,curated,static string
+STRING:getexitcodeprocess,STRING,CONTEXTUAL,,,curated,static string
+STRING:getfileattributesa,STRING,CONTEXTUAL,,,curated,static string
+STRING:getfiles,STRING,STATIC_CAPABILITY,T1083,weak,curated,
+STRING:getfullpathnamea,STRING,CONTEXTUAL,,,curated,static string
+STRING:getlogicaldrives,STRING,STATIC_CAPABILITY,T1083,weak,curated,
+STRING:getmodulefilenamew,STRING,CONTEXTUAL,,,curated,static string
+STRING:getshortpathnamea,STRING,CONTEXTUAL,,,curated,static string
+STRING:getstartupinfow,STRING,CONTEXTUAL,,,curated,static string
+STRING:getsysteminfo,STRING,STATIC_CAPABILITY,T1082,weak,curated,
+STRING:gettempfilenamea,STRING,CONTEXTUAL,,,curated,static string
+STRING:gettempfilenamew,STRING,CONTEXTUAL,,,curated,static string
+STRING:gettemppatha,STRING,CONTEXTUAL,,,curated,static string
+STRING:getwindowrect,STRING,CONTEXTUAL,,,curated,static string
+STRING:globalfree,STRING,CONTEXTUAL,,,curated,static string
+STRING:heapalloc,STRING,CONTEXTUAL,,,curated,static string
+STRING:ienumerator,STRING,CONTEXTUAL,,,curated,static string
+STRING:imagelist_create,STRING,CONTEXTUAL,,,curated,static string
+STRING:imagelist_destroy,STRING,CONTEXTUAL,,,curated,static string
+STRING:initializearray,STRING,CONTEXTUAL,,,curated,static string
+STRING:install,STRING,CONTEXTUAL,,,curated,static string
+STRING:interlockedexchange,STRING,CONTEXTUAL,,,curated,static string
+STRING:internalname,STRING,CONTEXTUAL,,,curated,static string
+STRING:invalidaterect,STRING,CONTEXTUAL,,,curated,static string
+STRING:iphlpapi.dll,STRING,CONTEXTUAL,,,curated,static string
+STRING:isdbcsleadbyte,STRING,CONTEXTUAL,,,curated,static string
+STRING:isvalidcodepage,STRING,CONTEXTUAL,,,curated,static string
+STRING:iswindow,STRING,CONTEXTUAL,,,curated,static string
+STRING:iswindowenabled,STRING,CONTEXTUAL,,,curated,static string
+STRING:iswindowvisible,STRING,CONTEXTUAL,,,curated,static string
+STRING:kernel32.dll,STRING,CONTEXTUAL,,,curated,static string
+STRING:labels,STRING,CONTEXTUAL,,,curated,static string
+STRING:lca<e3,STRING,CONTEXTUAL,,,curated,static string
+STRING:leavecriticalsection,STRING,CONTEXTUAL,,,curated,static string
+STRING:loader error,STRING,CONTEXTUAL,,,curated,static string
+STRING:loadresource,STRING,CONTEXTUAL,,,curated,static string
+STRING:locale,STRING,CONTEXTUAL,,,curated,static string
+STRING:localfree,STRING,CONTEXTUAL,,,curated,static string
+STRING:lockresource,STRING,CONTEXTUAL,,,curated,static string
+STRING:lookup,STRING,CONTEXTUAL,,,curated,static string
+STRING:lstrcata,STRING,CONTEXTUAL,,,curated,static string
+STRING:lstrcmpia,STRING,CONTEXTUAL,,,curated,static string
+STRING:lstrcpya,STRING,CONTEXTUAL,,,curated,static string
+STRING:lstrlena,STRING,CONTEXTUAL,,,curated,static string
+STRING:malloc,STRING,CONTEXTUAL,,,curated,static string
+STRING:memmove,STRING,CONTEXTUAL,,,curated,static string
+STRING:memset,STRING,CONTEXTUAL,,,curated,static string
+STRING:mscoree.dll,STRING,CONTEXTUAL,,,curated,static string
+STRING:msi.dll,STRING,CONTEXTUAL,,,curated,static string
+STRING:msvbvm60.dll,STRING,CONTEXTUAL,,,curated,static string
+STRING:msvcrt.dll,STRING,CONTEXTUAL,,,curated,static string
+STRING:ntdll.dll,STRING,CONTEXTUAL,,,curated,static string
+STRING:nullsoftinst,STRING,PROVENANCE,,,curated,installer framework / packaging
+STRING:oleaut32.dll,STRING,CONTEXTUAL,,,curated,static string
+STRING:oleinitialize,STRING,CONTEXTUAL,,,curated,static string
+STRING:openmutexw,STRING,STATIC_CAPABILITY,T1480.002,weak,curated,
+STRING:operator,STRING,CONTEXTUAL,,,curated,static string
+STRING:originalfilename,STRING,CONTEXTUAL,,,curated,static string
+STRING:p.rsrc,STRING,CONTEXTUAL,,,curated,static string
+STRING:padpadp,STRING,CONTEXTUAL,,,curated,static string
+STRING:pp9e u:ppvwp,STRING,CONTEXTUAL,,,curated,static string
+STRING:pppppp,STRING,CONTEXTUAL,,,curated,static string
+STRING:pppppws,STRING,CONTEXTUAL,,,curated,static string
+STRING:productcode,STRING,CONTEXTUAL,,,curated,static string
+STRING:productversion,STRING,CONTEXTUAL,,,curated,static string
+STRING:programfilesdir,STRING,CONTEXTUAL,,,curated,static string
+STRING:pssssss,STRING,CONTEXTUAL,,,curated,static string
+STRING:qqswj0j@,STRING,CONTEXTUAL,,,curated,static string
+STRING:readfile,STRING,CONTEXTUAL,,,curated,static string
+STRING:readprocessmemory,STRING,STATIC_CAPABILITY,T1055,weak,curated,
+STRING:regclosekey,STRING,CONTEXTUAL,,,curated,static string
+STRING:regdeletekeyexw,STRING,STATIC_CAPABILITY,T1112,weak,curated,
+STRING:regdeletevaluea,STRING,STATIC_CAPABILITY,T1112,weak,curated,
+STRING:regsetvalueexa,STRING,STATIC_CAPABILITY,T1112,weak,curated,
+STRING:remove,STRING,CONTEXTUAL,,,curated,static string
+STRING:removedirectorya,STRING,STATIC_CAPABILITY,T1070.004,weak,curated,
+STRING:removedirectoryw,STRING,STATIC_CAPABILITY,T1070.004,weak,curated,
+STRING:return false;,STRING,CONTEXTUAL,,,curated,static string
+STRING:runtime error     at 00000000,STRING,CONTEXTUAL,,,curated,static string
+STRING:sendmessagea,STRING,CONTEXTUAL,,,curated,static string
+STRING:setbkcolor,STRING,CONTEXTUAL,,,curated,static string
+STRING:setcurrentdirectorya,STRING,CONTEXTUAL,,,curated,static string
+STRING:setdlgitemtexta,STRING,CONTEXTUAL,,,curated,static string
+STRING:setendoffile,STRING,STATIC_CAPABILITY,T1486,weak,curated,
+STRING:setfilepointerex,STRING,STATIC_CAPABILITY,T1486,weak,curated,
+STRING:setfiletime,STRING,STATIC_CAPABILITY,T1070.006,weak,curated,
+STRING:setservicestatus,STRING,STATIC_CAPABILITY,T1543.003,weak,curated,
+STRING:setstdhandle,STRING,CONTEXTUAL,,,curated,static string
+STRING:settimer,STRING,CONTEXTUAL,,,curated,static string
+STRING:setup.exe,STRING,CONTEXTUAL,,,curated,static string
+STRING:setwindowpos,STRING,CONTEXTUAL,,,curated,static string
+STRING:shell32.dll,STRING,CONTEXTUAL,,,curated,static string
+STRING:shellexecutea,STRING,STATIC_CAPABILITY,T1106,weak,curated,
+STRING:shgetmalloc,STRING,CONTEXTUAL,,,curated,static string
+STRING:shlwapi.dll,STRING,CONTEXTUAL,,,curated,static string
+STRING:showwindow,STRING,CONTEXTUAL,,,curated,static string
+STRING:sizeofresource,STRING,CONTEXTUAL,,,curated,static string
+STRING:special,STRING,CONTEXTUAL,,,curated,static string
+STRING:ssvwh ,STRING,CONTEXTUAL,,,curated,static string
+STRING:stringfileinfo,STRING,CONTEXTUAL,,,curated,static string
+STRING:the ordinal %u could not be located in the dynamic link library %s,STRING,CONTEXTUAL,,,curated,static string
+STRING:the procedure entry point %s could not be located in the dynamic link library %s,STRING,CONTEXTUAL,,,curated,static string
+STRING:this program must be run under win32,STRING,CONTEXTUAL,,,curated,static string
+STRING:toarray,STRING,CONTEXTUAL,,,curated,static string
+STRING:trackpopupmenu,STRING,CONTEXTUAL,,,curated,static string
+STRING:translation,STRING,CONTEXTUAL,,,curated,static string
+STRING:unhandledexceptionfilter,STRING,CONTEXTUAL,,,curated,static string
+STRING:uqpxy]y[,STRING,CONTEXTUAL,,,curated,static string
+STRING:user32,STRING,CONTEXTUAL,,,curated,static string
+STRING:uvwatauavawh,STRING,CONTEXTUAL,,,curated,static string
+STRING:varfileinfo,STRING,CONTEXTUAL,,,curated,static string
+STRING:virtualallocex,STRING,STATIC_CAPABILITY,T1055,weak,curated,
+STRING:virtualquery,STRING,CONTEXTUAL,,,curated,static string
+STRING:vs_version_info,STRING,CONTEXTUAL,,,curated,static string
+STRING:watauavawh,STRING,CONTEXTUAL,,,curated,static string
+STRING:wow64disablewow64fsredirection,STRING,CONTEXTUAL,,,curated,static string
+STRING:writeconsolew,STRING,CONTEXTUAL,,,curated,static string
+STRING:wtsapi32.dll,STRING,CONTEXTUAL,,,curated,static string
+STRING:wuser32.dll,STRING,CONTEXTUAL,,,curated,static string
+STRING:wwwpws,STRING,CONTEXTUAL,,,curated,static string
+STRING:wwwwww,STRING,CONTEXTUAL,,,curated,static string
+STRING:wwwwwwww,STRING,CONTEXTUAL,,,curated,static string
+STRING:wwwwwx,STRING,CONTEXTUAL,,,curated,static string
+STRING:y_^][y,STRING,CONTEXTUAL,,,curated,static string
+SYSTEM:DLL_LOADED:advapi32,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:advapi32.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:c:\windows\system32\imm32.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:c:\windows\system32\ole32.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:c:\windows\system32\uxtheme.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:c:\windows\system32\version.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:c:\windows\system32\wship6.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:c:\windows\system32\wshtcpip.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:c:\windows\system32\xmllite.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:c:\windows\syswow64\msctf.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:c:\windows\winsxs\amd64_microsoft.windows.gdiplus_6595b64144ccf1df_1.1.7601.17514_none_2b24536c71ed437a\gdiplus.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:cfgmgr32.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:comctl32.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:crypt32.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:dwmapi.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:gdiplus.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:imm32.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:iphlpapi,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:mpr.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:msimg32.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:msls31.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:netutils.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:nsi.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:rasman.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:riched20,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:riched20.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:shlwapi.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:sspicli.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:urlmon.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:user32,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:usp10.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:uxtheme.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:DLL_LOADED:version.dll,SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:GUID:{000214f9-0000-0000-c000-000000000046},SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:GUID:{2933bf81-7b36-11d2-b20e-00c04f983e60},SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:GUID:{56fdf344-fd6d-11d0-958a-006097c9a090},SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:GUID:{ea1afb91-9e28-4b86-90e9-9e9f8a5eefaf},SYSTEM,CONTEXTUAL,,,curated,
+SYSTEM:GUID:{f5078f32-c551-11d3-89b9-0000f81fe221},SYSTEM,CONTEXTUAL,,,curated,
+DROP:EXTENSION:bmp,DROP,BEHAVIOUR,T1491.001,weak,curated,image dropped (ransom wallpaper?)
+DROP:EXTENSION:dat,DROP,CONTEXTUAL,,,curated,
+DROP:EXTENSION:dll,DROP,CONTEXTUAL,,,curated,
+DROP:EXTENSION:exe,DROP,CONTEXTUAL,,,curated,
+DROP:EXTENSION:ini,DROP,CONTEXTUAL,,,curated,
+DROP:EXTENSION:log,DROP,CONTEXTUAL,,,curated,
+DROP:EXTENSION:png,DROP,BEHAVIOUR,T1491.001,weak,curated,image dropped (ransom wallpaper?)
+DROP:EXTENSION:ttf,DROP,CONTEXTUAL,,,curated,
+DROP:EXTENSION:wav,DROP,CONTEXTUAL,,,curated,
+DROP:EXTENSION:xml,DROP,CONTEXTUAL,,,curated,
+DROP:TYPE:ascii_text,DROP,CONTEXTUAL,,,curated,
+"DROP:TYPE:ascii_text,_with_crlf_line_terminators",DROP,CONTEXTUAL,,,curated,
+DROP:TYPE:empty,DROP,CONTEXTUAL,,,curated,
+"DROP:TYPE:little-endian_utf-16_unicode_text,_with_crlf,_cr_line_terminators",DROP,CONTEXTUAL,,,curated,
+"DROP:TYPE:pc_bitmap,_windows_3.x_format,_164_x_314_x_24",DROP,CONTEXTUAL,,,curated,
+"DROP:TYPE:pe32+_executable_(console)_x86-64,_for_ms_windows",DROP,CONTEXTUAL,,,curated,
+"DROP:TYPE:pe32+_executable_(dll)_(gui)_x86-64,_for_ms_windows",DROP,CONTEXTUAL,,,curated,
+"DROP:TYPE:pe32_executable_(dll)_(console)_intel_80386,_for_ms_windows",DROP,CONTEXTUAL,,,curated,
+"DROP:TYPE:pe32_executable_(dll)_(gui)_intel_80386,_for_ms_windows",DROP,CONTEXTUAL,,,curated,
+"DROP:TYPE:pe32_executable_(dll)_(gui)_intel_80386_(stripped_to_external_pdb),_for_ms_windows",DROP,CONTEXTUAL,,,curated,
+"DROP:TYPE:pe32_executable_(gui)_intel_80386,_for_ms_windows,_nullsoft_installer_self-extracting_archive",DROP,PROVENANCE,,,curated,installer framework / packaging
+"DROP:TYPE:xml_1.0_document,_ascii_text,_with_crlf_line_terminators",DROP,CONTEXTUAL,,,curated,
+"DROP:TYPE:xml_1.0_document,_ascii_text,_with_very_long_lines,_with_crlf_line_terminators",DROP,CONTEXTUAL,,,curated,
+SIGNATURE:allocates_execute_remote_process,SIGNATURE,BEHAVIOUR,T1055,strong,curated,
+SIGNATURE:allocates_rwx,SIGNATURE,BEHAVIOUR,T1055,medium,curated,
+SIGNATURE:antisandbox_foregroundwindows,SIGNATURE,BEHAVIOUR,T1497.002,medium,curated,
+SIGNATURE:antivm_disk_size,SIGNATURE,BEHAVIOUR,T1497.001,medium,curated,
+SIGNATURE:antivm_queries_computername,SIGNATURE,BEHAVIOUR,T1497.001,weak,curated,
+SIGNATURE:console_output,SIGNATURE,CONTEXTUAL,,,curated,
+SIGNATURE:dead_host,SIGNATURE,ENV_CONDITIONED,,,curated,connection to a host the sandbox cannot reach
+SIGNATURE:exe_appdata,SIGNATURE,BEHAVIOUR,T1129,weak,cuckoo,
+SIGNATURE:has_authenticode,SIGNATURE,PROVENANCE,,,curated,signed binary (distribution channel)
+SIGNATURE:injection_modifies_memory,SIGNATURE,BEHAVIOUR,T1055,strong,curated,
+SIGNATURE:injection_ntsetcontextthread,SIGNATURE,BEHAVIOUR,T1055.003,strong,curated,
+SIGNATURE:injection_process_search,SIGNATURE,BEHAVIOUR,T1057,medium,cuckoo,
+SIGNATURE:injection_runpe,SIGNATURE,BEHAVIOUR,T1055.012,strong,curated,
+SIGNATURE:injection_write_memory,SIGNATURE,BEHAVIOUR,T1055,strong,curated,
+SIGNATURE:network_http,SIGNATURE,BEHAVIOUR,T1071.001,medium,curated,
+SIGNATURE:network_icmp,SIGNATURE,BEHAVIOUR,T1095,weak,curated,
+SIGNATURE:nolookup_communication,SIGNATURE,BEHAVIOUR,T1071,weak,curated,contacts an IP without DNS
+SIGNATURE:origin_langid,SIGNATURE,PROVENANCE,,,curated,resource language of the build
+SIGNATURE:packer_entropy,SIGNATURE,STATIC_CAPABILITY,T1027.002,medium,cuckoo,
+SIGNATURE:persistence_autorun,SIGNATURE,BEHAVIOUR,T1547.001;T1053,strong,cuckoo,

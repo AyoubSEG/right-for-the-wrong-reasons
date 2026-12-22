@@ -1,0 +1,16 @@
+version,feature_set,seed,shared_goodware_flagged,n_shared_goodware_flagged,n_shared_goodware,control_goodware_flagged,shared_ransomware_recall,n_shared_ransomware,control_ransomware_recall,n_control_ransomware
+MI,all,0,0.0,0,52,0.0409,0.8395,617,0.982,388
+MI,all,1,0.0,0,52,0.0124,0.8363,617,0.9829,350
+MI,all,2,0.0,0,52,0.022,0.8428,617,0.9946,373
+MI,all,3,0.0,0,52,0.0246,0.8525,617,0.9785,325
+MI,all,4,0.0,0,52,0.0087,0.8525,617,0.9885,349
+MI,without_env_identity,0,0.0385,2,52,0.0273,0.8979,617,0.9768,388
+MI,without_env_identity,1,0.0385,2,52,0.0124,0.906,617,0.9829,350
+MI,without_env_identity,2,0.0192,1,52,0.022,0.8963,617,0.992,373
+MI,without_env_identity,3,0.0192,1,52,0.0246,0.9092,617,0.9754,325
+MI,without_env_identity,4,0.0192,1,52,0.0087,0.9044,617,0.9799,349
+MI,without_identity_sandbox_provenance,0,0.0192,1,52,0.0227,0.9011,617,0.9845,388
+MI,without_identity_sandbox_provenance,1,0.0385,2,52,0.0124,0.9141,617,0.9771,350
+MI,without_identity_sandbox_provenance,2,0.0192,1,52,0.022,0.919,617,0.9893,373
+MI,without_identity_sandbox_provenance,3,0.0192,1,52,0.0205,0.9368,617,0.9785,325
+MI,without_identity_sandbox_provenance,4,0.0192,1,52,0.0044,0.8914,617,0.9799,349

@@ -1,0 +1,20 @@
+family,software,software_name,n_techniques
+akira,S1129,Akira,10
+avoslocker,S1053,AvosLocker,15
+blackbasta,S1070,Black Basta,26
+blackcat,S1068,BlackCat,21
+clop,S0611,Clop,17
+conti,S0575,Conti,16
+deathransom,S0616,DEATHRANSOM,9
+egregor,S0554,Egregor,25
+lockbit,S1199,LockBit 2.0,26
+lockbit,S1202,LockBit 3.0,34
+lockergoga,S0372,LockerGoga,7
+maze,S0449,Maze,23
+play,S1162,Playcrypt,3
+revil,S0496,REvil,35
+royal,S1073,Royal,15
+ryuk,S0446,Ryuk,22
+samsam,S0370,SamSam,5
+wannacry,S0366,WannaCry,16
+wastedlocker,S0612,WastedLocker,20

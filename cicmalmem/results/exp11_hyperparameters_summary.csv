@@ -1,0 +1,5 @@
+task,default_accuracy_mean,default_accuracy_std,tuned_accuracy_mean,tuned_accuracy_std,default_balanced_accuracy_mean,default_balanced_accuracy_std,tuned_balanced_accuracy_mean,tuned_balanced_accuracy_std,gain_balanced_accuracy_pts
+binary,0.9997,0.0004,0.9996,0.0004,0.9997,0.0004,0.9996,0.0004,-0.01
+multiclass,0.8511,0.0039,0.8569,0.0031,0.7747,0.0057,0.7834,0.0048,0.87
+ransomware_family,0.4661,0.0303,0.4661,0.0282,0.459,0.0304,0.4586,0.0272,-0.04
+ransomware_vs_malware,0.7886,0.0075,0.797,0.0015,0.7338,0.0067,0.7525,0.0052,1.87

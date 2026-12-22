@@ -1,0 +1,74 @@
+{
+  "n_benign_395": 21455,
+  "n_benign_392": 7238,
+  "n_non_svcscan_separating": 31,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "summary": [
+    {
+      "direction": "392 -> 395",
+      "features": "all",
+      "unseen_benign_flagged_mean": 0.0596,
+      "unseen_benign_flagged_std": 0.1216,
+      "seen_benign_flagged_mean": 0.0,
+      "seen_benign_flagged_std": 0.0,
+      "malware_detected_mean": 1.0,
+      "malware_detected_std": 0.0
+    },
+    {
+      "direction": "392 -> 395",
+      "features": "no_eit",
+      "unseen_benign_flagged_mean": 0.9813,
+      "unseen_benign_flagged_std": 0.0072,
+      "seen_benign_flagged_mean": 0.0036,
+      "seen_benign_flagged_std": 0.0065,
+      "malware_detected_mean": 0.9975,
+      "malware_detected_std": 0.0042
+    },
+    {
+      "direction": "392 -> 395",
+      "features": "no_svcscan",
+      "unseen_benign_flagged_mean": 0.0204,
+      "unseen_benign_flagged_std": 0.0084,
+      "seen_benign_flagged_mean": 0.0003,
+      "seen_benign_flagged_std": 0.0004,
+      "malware_detected_mean": 0.9998,
+      "malware_detected_std": 0.0004
+    },
+    {
+      "direction": "395 -> 392",
+      "features": "all",
+      "unseen_benign_flagged_mean": 0.9985,
+      "unseen_benign_flagged_std": 0.0,
+      "seen_benign_flagged_mean": 0.0,
+      "seen_benign_flagged_std": 0.0,
+      "malware_detected_mean": 1.0,
+      "malware_detected_std": 0.0
+    },
+    {
+      "direction": "395 -> 392",
+      "features": "no_eit",
+      "unseen_benign_flagged_mean": 0.5599,
+      "unseen_benign_flagged_std": 0.1764,
+      "seen_benign_flagged_mean": 0.0,
+      "seen_benign_flagged_std": 0.0001,
+      "malware_detected_mean": 0.9988,
+      "malware_detected_std": 0.0009
+    },
+    {
+      "direction": "395 -> 392",
+      "features": "no_svcscan",
+      "unseen_benign_flagged_mean": 0.6031,
+      "unseen_benign_flagged_std": 0.0993,
+      "seen_benign_flagged_mean": 0.0,
+      "seen_benign_flagged_std": 0.0001,
+      "malware_detected_mean": 0.9999,
+      "malware_detected_std": 0.0001
+    }
+  ]
+}

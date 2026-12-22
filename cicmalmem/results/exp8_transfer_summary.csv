@@ -1,0 +1,7 @@
+direction,features,unseen_benign_flagged_mean,unseen_benign_flagged_std,seen_benign_flagged_mean,seen_benign_flagged_std,malware_detected_mean,malware_detected_std
+392 -> 395,all,0.0596,0.1216,0.0,0.0,1.0,0.0
+392 -> 395,no_eit,0.9813,0.0072,0.0036,0.0065,0.9975,0.0042
+392 -> 395,no_svcscan,0.0204,0.0084,0.0003,0.0004,0.9998,0.0004
+395 -> 392,all,0.9985,0.0,0.0,0.0,1.0,0.0
+395 -> 392,no_eit,0.5599,0.1764,0.0,0.0001,0.9988,0.0009
+395 -> 392,no_svcscan,0.6031,0.0993,0.0,0.0001,0.9999,0.0001

@@ -1,0 +1,6 @@
+feature_set,n_features,cv_accuracy_mean,cv_accuracy_std
+all,52.0,0.9997,0.0004
+contextual_only,12.0,0.9993,0.0007
+eit_clean,24.8,0.9985,0.0018
+eit_clean_indicators,23.0,0.9965,0.0012
+indicators_only,40.0,0.9995,0.0006

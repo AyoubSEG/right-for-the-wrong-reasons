@@ -1,0 +1,267 @@
+{
+  "n_groups_family_key": 2906,
+  "n_distinct_hashes": 2887,
+  "n_hashes_two_families": 19,
+  "n_rows_two_families": 366,
+  "family_pairs": {
+    "180solutions / Emotet": 7,
+    "Emotet / Pysa": 3,
+    "CWS / Emotet": 3,
+    "Conti / Emotet": 3,
+    "Emotet / Transponder": 2,
+    "Emotet / Shade": 1
+  },
+  "detection_seed42": [
+    {
+      "task": "binary",
+      "key": "family_key",
+      "accuracy": 0.99976,
+      "std": 0.00023,
+      "balanced_accuracy": 0.99976,
+      "hashes_both_sides": 30,
+      "leaking_rows": 289
+    },
+    {
+      "task": "binary",
+      "key": "hash_key",
+      "accuracy": 0.99966,
+      "std": 0.00039,
+      "balanced_accuracy": 0.99965,
+      "hashes_both_sides": 0,
+      "leaking_rows": 0
+    },
+    {
+      "task": "multiclass",
+      "key": "family_key",
+      "accuracy": 0.84939,
+      "std": 0.00719,
+      "balanced_accuracy": 0.77235,
+      "hashes_both_sides": 30,
+      "leaking_rows": 289
+    },
+    {
+      "task": "multiclass",
+      "key": "hash_key",
+      "accuracy": 0.85112,
+      "std": 0.00391,
+      "balanced_accuracy": 0.77466,
+      "hashes_both_sides": 0,
+      "leaking_rows": 0
+    },
+    {
+      "task": "ransomware_family",
+      "key": "family_key",
+      "accuracy": 0.46605,
+      "std": 0.03035,
+      "balanced_accuracy": 0.45896,
+      "hashes_both_sides": 0,
+      "leaking_rows": 0
+    },
+    {
+      "task": "ransomware_family",
+      "key": "hash_key",
+      "accuracy": 0.46605,
+      "std": 0.03035,
+      "balanced_accuracy": 0.45896,
+      "hashes_both_sides": 0,
+      "leaking_rows": 0
+    },
+    {
+      "task": "ransomware_vs_malware",
+      "key": "family_key",
+      "accuracy": 0.78853,
+      "std": 0.01983,
+      "balanced_accuracy": 0.73276,
+      "hashes_both_sides": 28,
+      "leaking_rows": 274
+    },
+    {
+      "task": "ransomware_vs_malware",
+      "key": "hash_key",
+      "accuracy": 0.78863,
+      "std": 0.00753,
+      "balanced_accuracy": 0.7338,
+      "hashes_both_sides": 0,
+      "leaking_rows": 0
+    }
+  ],
+  "detection_four_seeds": [
+    {
+      "task": "binary",
+      "key": "family_key",
+      "accuracy": 0.99971,
+      "balanced_accuracy": 0.99971
+    },
+    {
+      "task": "binary",
+      "key": "hash_key",
+      "accuracy": 0.9997,
+      "balanced_accuracy": 0.9997
+    },
+    {
+      "task": "multiclass",
+      "key": "family_key",
+      "accuracy": 0.84914,
+      "balanced_accuracy": 0.77197
+    },
+    {
+      "task": "multiclass",
+      "key": "hash_key",
+      "accuracy": 0.84965,
+      "balanced_accuracy": 0.77253
+    },
+    {
+      "task": "ransomware_family",
+      "key": "family_key",
+      "accuracy": 0.4676,
+      "balanced_accuracy": 0.46344
+    },
+    {
+      "task": "ransomware_family",
+      "key": "hash_key",
+      "accuracy": 0.4676,
+      "balanced_accuracy": 0.46344
+    },
+    {
+      "task": "ransomware_vs_malware",
+      "key": "family_key",
+      "accuracy": 0.78704,
+      "balanced_accuracy": 0.73058
+    },
+    {
+      "task": "ransomware_vs_malware",
+      "key": "hash_key",
+      "accuracy": 0.78753,
+      "balanced_accuracy": 0.73175
+    }
+  ],
+  "verdicts": [
+    {
+      "key": "family_key",
+      "task": "binary",
+      "n": 28827,
+      "pct_R4": 0.0,
+      "pct_R5": 0.03080445415756062,
+      "pct_R6": 0.9691955458424394,
+      "R6_min": 0.8783362218370884,
+      "R6_max": 1.0,
+      "mean_ssr": 0.0020697835778215566,
+      "mean_ssr_fold_max": 0.009515383695625669
+    },
+    {
+      "key": "family_key",
+      "task": "multiclass",
+      "n": 28823,
+      "pct_R4": 0.0,
+      "pct_R5": 0.043021198348541095,
+      "pct_R6": 0.9569788016514589,
+      "R6_min": 0.8778162911611785,
+      "R6_max": 0.9998263285863147,
+      "mean_ssr": 0.0038219168219908012,
+      "mean_ssr_fold_max": 0.01505031012456461
+    },
+    {
+      "key": "family_key",
+      "task": "ransomware_vs_malware",
+      "n": 7406,
+      "pct_R4": 0.009046718876586552,
+      "pct_R5": 0.396705374021064,
+      "pct_R6": 0.5942479071023494,
+      "R6_min": 0.5558493060145406,
+      "R6_max": 0.637155297532656,
+      "mean_ssr": 0.11180178922931444,
+      "mean_ssr_fold_max": 0.1342587469591335
+    },
+    {
+      "key": "hash_key",
+      "task": "binary",
+      "n": 28819,
+      "pct_R4": 0.0,
+      "pct_R5": 0.0285575488393074,
+      "pct_R6": 0.9714424511606926,
+      "R6_min": 0.9365244536940687,
+      "R6_max": 1.0,
+      "mean_ssr": 0.0008365559949071133,
+      "mean_ssr_fold_max": 0.0019583697907932644
+    },
+    {
+      "key": "hash_key",
+      "task": "multiclass",
+      "n": 28819,
+      "pct_R4": 0.0,
+      "pct_R5": 0.055727124466497795,
+      "pct_R6": 0.9442728755335023,
+      "R6_min": 0.8843619972260749,
+      "R6_max": 1.0,
+      "mean_ssr": 0.002146913090183527,
+      "mean_ssr_fold_max": 0.004592490353899013
+    },
+    {
+      "key": "hash_key",
+      "task": "ransomware_vs_malware",
+      "n": 7455,
+      "pct_R4": 0.011267605633802818,
+      "pct_R5": 0.4104627766599598,
+      "pct_R6": 0.5782696177062374,
+      "R6_min": 0.5433566433566434,
+      "R6_max": 0.6059431524547804,
+      "mean_ssr": 0.11970486088054584,
+      "mean_ssr_fold_max": 0.14848734894846255
+    }
+  ],
+  "inverted_family_key": {
+    "n_binaries": 2906,
+    "n_indicators": 40,
+    "n_inverted": 20,
+    "features": [
+      "callbacks.ncallbacks",
+      "handles.ndirectory",
+      "handles.nfile",
+      "handles.nkey",
+      "handles.nmutant",
+      "handles.nsection",
+      "handles.nthread",
+      "ldrmodules.not_in_init",
+      "ldrmodules.not_in_init_avg",
+      "ldrmodules.not_in_load",
+      "ldrmodules.not_in_load_avg",
+      "ldrmodules.not_in_mem",
+      "ldrmodules.not_in_mem_avg",
+      "malfind.commitCharge",
+      "malfind.ninjections",
+      "malfind.protection",
+      "malfind.uniqueInjections",
+      "svcscan.kernel_drivers",
+      "svcscan.process_services",
+      "svcscan.shared_process_services"
+    ]
+  },
+  "inverted_hash_key": {
+    "n_binaries": 2887,
+    "n_indicators": 40,
+    "n_inverted": 20,
+    "features": [
+      "callbacks.ncallbacks",
+      "handles.ndirectory",
+      "handles.nfile",
+      "handles.nkey",
+      "handles.nmutant",
+      "handles.nsection",
+      "handles.nthread",
+      "ldrmodules.not_in_init",
+      "ldrmodules.not_in_init_avg",
+      "ldrmodules.not_in_load",
+      "ldrmodules.not_in_load_avg",
+      "ldrmodules.not_in_mem",
+      "ldrmodules.not_in_mem_avg",
+      "malfind.commitCharge",
+      "malfind.ninjections",
+      "malfind.protection",
+      "malfind.uniqueInjections",
+      "svcscan.kernel_drivers",
+      "svcscan.process_services",
+      "svcscan.shared_process_services"
+    ]
+  },
+  "inverted_sets_identical": true
+}

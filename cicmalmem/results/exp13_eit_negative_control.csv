@@ -1,0 +1,5 @@
+malicious_class,reference,n_families,n_features,n_flagged_iqr,n_flagged_range,max_separability,n_separability_ge_05
+Ransomware,other malware (same sandbox),5,52,0,0,0.1479,0
+Spyware,other malware (same sandbox),5,52,0,0,0.0979,0
+Trojan,other malware (same sandbox),5,52,0,0,0.1769,0
+all malware,benign (other environment),15,52,27,7,0.995,29

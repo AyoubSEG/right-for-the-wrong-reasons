@@ -1,0 +1,1491 @@
+{
+  "exp1_group_cv_accuracy": {
+    "binary": {
+      "logreg": 0.9986,
+      "majority": 0.5034,
+      "mlp": 0.9996,
+      "random_forest": 0.9996,
+      "svm": 0.9985,
+      "xgboost": 0.9997
+    },
+    "multiclass": {
+      "logreg": 0.7421,
+      "majority": 0.5034,
+      "mlp": 0.8009,
+      "random_forest": 0.8485,
+      "svm": 0.742,
+      "xgboost": 0.8511
+    },
+    "ransomware_family": {
+      "logreg": 0.3366,
+      "majority": 0.2095,
+      "mlp": 0.3974,
+      "random_forest": 0.4463,
+      "svm": 0.3417,
+      "xgboost": 0.4661
+    },
+    "ransomware_vs_malware": {
+      "logreg": 0.6795,
+      "majority": 0.6695,
+      "mlp": 0.7355,
+      "random_forest": 0.7933,
+      "svm": 0.6877,
+      "xgboost": 0.7886
+    }
+  },
+  "exp1_xgboost": {
+    "binary": {
+      "accuracy_mean": 0.9997,
+      "accuracy_std": 0.0004,
+      "balanced_accuracy_mean": 0.9997,
+      "mcc_mean": 0.9993,
+      "auc_roc_mean": 1.0
+    },
+    "multiclass": {
+      "accuracy_mean": 0.8511,
+      "accuracy_std": 0.0039,
+      "balanced_accuracy_mean": 0.7747,
+      "mcc_mean": 0.7759,
+      "auc_roc_mean": 0.9587
+    },
+    "ransomware_family": {
+      "accuracy_mean": 0.4661,
+      "accuracy_std": 0.0303,
+      "balanced_accuracy_mean": 0.459,
+      "mcc_mean": 0.33,
+      "auc_roc_mean": 0.7596
+    },
+    "ransomware_vs_malware": {
+      "accuracy_mean": 0.7886,
+      "accuracy_std": 0.0075,
+      "balanced_accuracy_mean": 0.7338,
+      "mcc_mean": 0.5026,
+      "auc_roc_mean": 0.8421
+    }
+  },
+  "exp1_leakage_gap_pts": {
+    "binary": 0.03,
+    "multiclass": 2.02,
+    "ransomware_family": 10.24,
+    "ransomware_vs_malware": 2.75
+  },
+  "exp2": {
+    "nservices_family_medians_unique": [
+      389.0
+    ],
+    "nservices_benign_median": 395.0,
+    "eit_n_confounded": 27,
+    "best_stump": {
+      "feature": "svcscan.nservices",
+      "kind": "contextual",
+      "stump_accuracy": 0.9980434009249377
+    },
+    "n_features_stump_ge_99": 3,
+    "best_stumps_cv": [
+      {
+        "feature": "svcscan.nservices",
+        "cv_accuracy_mean": 0.996487,
+        "cv_accuracy_std": 0.000923
+      },
+      {
+        "feature": "svcscan.shared_process_services",
+        "cv_accuracy_mean": 0.996297,
+        "cv_accuracy_std": 0.000919
+      },
+      {
+        "feature": "svcscan.kernel_drivers",
+        "cv_accuracy_mean": 0.995729,
+        "cv_accuracy_std": 0.000961
+      },
+      {
+        "feature": "handles.nmutant",
+        "cv_accuracy_mean": 0.98749,
+        "cv_accuracy_std": 0.001732
+      },
+      {
+        "feature": "dlllist.avg_dlls_per_proc",
+        "cv_accuracy_mean": 0.987324,
+        "cv_accuracy_std": 0.0015
+      }
+    ],
+    "eit_n_confounded_range": 7,
+    "eit_threshold_sensitivity": {
+      "n_iqr_min": 20,
+      "n_iqr_max": 31,
+      "n_range_min": 3,
+      "n_range_max": 25
+    },
+    "n_inverted_indicators": 20,
+    "n_indicators": 40,
+    "ablation_binary_cv": [
+      {
+        "feature_set": "all",
+        "n_features": 52.0,
+        "cv_accuracy_mean": 0.9997,
+        "cv_accuracy_std": 0.0004
+      },
+      {
+        "feature_set": "contextual_only",
+        "n_features": 12.0,
+        "cv_accuracy_mean": 0.9993,
+        "cv_accuracy_std": 0.0007
+      },
+      {
+        "feature_set": "eit_clean",
+        "n_features": 24.8,
+        "cv_accuracy_mean": 0.9985,
+        "cv_accuracy_std": 0.0018
+      },
+      {
+        "feature_set": "eit_clean_indicators",
+        "n_features": 23.0,
+        "cv_accuracy_mean": 0.9965,
+        "cv_accuracy_std": 0.0012
+      },
+      {
+        "feature_set": "indicators_only",
+        "n_features": 40.0,
+        "cv_accuracy_mean": 0.9995,
+        "cv_accuracy_std": 0.0006
+      }
+    ]
+  },
+  "exp3": {
+    "binary": {
+      "malicious_preds": {
+        "n": 5364,
+        "mean_ssr": 0.0,
+        "pct_R4": 0.0,
+        "pct_R5": 0.0,
+        "pct_R6": 1.0,
+        "evidence_composition": {
+          "share_grounded": 0.0,
+          "share_confounded": 0.012,
+          "share_counter": 0.1475,
+          "share_contextual": 0.8405
+        }
+      },
+      "fn_guard": {
+        "n_ref_preds": 5880,
+        "n_false_negatives": 2,
+        "R2_flagged": 2,
+        "R2_precision": 1.0,
+        "R2_recall": 1.0,
+        "base_error_rate": 0.0003401360544217687,
+        "conf_baseline_precision": 1.0,
+        "conf_baseline_recall": 1.0,
+        "auc_error_from_low_confidence": 1.0,
+        "auc_error_from_malice_ratio": 1.0
+      },
+      "ransomware_tag": null,
+      "error_rate_by_rule": {
+        "R1": {
+          "n": 5858.0,
+          "error_rate": 0.0
+        },
+        "R2": {
+          "n": 2.0,
+          "error_rate": 1.0
+        },
+        "R3": {
+          "n": 20.0,
+          "error_rate": 0.0
+        },
+        "R6": {
+          "n": 5364.0,
+          "error_rate": 0.0002
+        }
+      },
+      "timing_ms": {
+        "predict_ms": 0.0010254500981795327,
+        "shap_ms": 0.023927967644212764,
+        "reasoning_ms": 0.0635239841334975,
+        "n": 11244
+      }
+    },
+    "multiclass": {
+      "malicious_preds": {
+        "n": 5363,
+        "mean_ssr": 0.0013871762028157997,
+        "pct_R4": 0.0,
+        "pct_R5": 0.050344956181241844,
+        "pct_R6": 0.9496550438187582,
+        "evidence_composition": {
+          "share_grounded": 0.0014,
+          "share_confounded": 0.0116,
+          "share_counter": 0.1645,
+          "share_contextual": 0.8225
+        }
+      },
+      "fn_guard": {
+        "n_ref_preds": 5881,
+        "n_false_negatives": 3,
+        "R2_flagged": 0,
+        "R2_precision": 0.0,
+        "R2_recall": 0.0,
+        "base_error_rate": 0.0005101173269852066,
+        "conf_baseline_precision": 0.0,
+        "conf_baseline_recall": 0.0,
+        "auc_error_from_low_confidence": 1.0,
+        "auc_error_from_malice_ratio": 1.0
+      },
+      "ransomware_tag": {
+        "NOT_CORROBORATED": 0.9364,
+        "WEAK": 0.0636
+      },
+      "error_rate_by_rule": {
+        "R1": {
+          "n": 5879.0,
+          "error_rate": 0.0002
+        },
+        "R3": {
+          "n": 2.0,
+          "error_rate": 1.0
+        },
+        "R5": {
+          "n": 270.0,
+          "error_rate": 0.1815
+        },
+        "R6": {
+          "n": 5093.0,
+          "error_rate": 0.3089
+        }
+      },
+      "timing_ms": {
+        "predict_ms": 0.0025142303610645295,
+        "shap_ms": 0.7490730082085446,
+        "reasoning_ms": 0.06354400077692261,
+        "n": 11244
+      }
+    },
+    "ransomware_vs_malware": {
+      "malicious_preds": {
+        "n": 1618,
+        "mean_ssr": 0.12142330148167355,
+        "pct_R4": 0.00865265760197775,
+        "pct_R5": 0.41903584672435107,
+        "pct_R6": 0.5723114956736712,
+        "evidence_composition": {
+          "share_grounded": 0.1214,
+          "share_confounded": 0.0,
+          "share_counter": 0.5882,
+          "share_contextual": 0.2903
+        }
+      },
+      "fn_guard": {
+        "n_ref_preds": 4151,
+        "n_false_negatives": 770,
+        "R2_flagged": 1021,
+        "R2_precision": 0.39471106758080315,
+        "R2_recall": 0.5233766233766234,
+        "base_error_rate": 0.18549747048903878,
+        "conf_baseline_precision": 0.40940254652301666,
+        "conf_baseline_recall": 0.5428571428571428,
+        "auc_error_from_low_confidence": 0.7483822891098845,
+        "auc_error_from_malice_ratio": 0.7497280448034662
+      },
+      "ransomware_tag": {
+        "NOT_CORROBORATED": 0.5723,
+        "WEAK": 0.241,
+        "CORROBORATED": 0.1867
+      },
+      "error_rate_by_rule": {
+        "R1": {
+          "n": 1563.0,
+          "error_rate": 0.0627
+        },
+        "R2": {
+          "n": 1021.0,
+          "error_rate": 0.3947
+        },
+        "R3": {
+          "n": 1567.0,
+          "error_rate": 0.1717
+        },
+        "R4": {
+          "n": 14.0,
+          "error_rate": 0.2143
+        },
+        "R5": {
+          "n": 678.0,
+          "error_rate": 0.2035
+        },
+        "R6": {
+          "n": 926.0,
+          "error_rate": 0.2862
+        }
+      },
+      "timing_ms": {
+        "predict_ms": 0.002078609959177013,
+        "shap_ms": 0.25078410973353,
+        "reasoning_ms": 0.07414330145084873,
+        "n": 5769
+      }
+    },
+    "v3_vs_v4": {
+      "malicious_preds": 5363,
+      "v3_pct_with_any_ttp": 1.0,
+      "v3_total_activations": 39760,
+      "v3_valid_activation_rate": 0.010890342052313883,
+      "v3_ransomware_confirmed_on_true_ransomware": 1.0,
+      "v4_R4_on_true_ransomware": 0.0,
+      "v4_any_grounded_on_true_ransomware": 0.07243816254416961
+    },
+    "sensitivity_range": {
+      "mean_ssr_min": 0.0,
+      "mean_ssr_max": 0.020849480296055097,
+      "pct_R6_min": 0.02051090807383927,
+      "pct_R6_max": 1.0,
+      "max_ssr_setting": {
+        "q": 0.5,
+        "top_n": 52,
+        "eit": false,
+        "mean_ssr": 0.020849480296055097,
+        "pct_R6": 0.02051090807383927,
+        "pct_R4": 0.0,
+        "pct_any_grounded": 0.9794890919261607
+      }
+    },
+    "model_agnostic_mlp": {
+      "n": 400,
+      "mlp_accuracy_subset": 0.685,
+      "mlp_mal_pred_mean_ssr": 0.029633419340941707,
+      "mlp_mal_pred_pct_R6": 0.91,
+      "xgb_mal_pred_mean_ssr": 0.001351363363583846,
+      "xgb_mal_pred_pct_R6": 0.95,
+      "mlp_timing_ms": {
+        "predict_ms": 0.005033016204833984,
+        "shap_ms": 66.4071935415268,
+        "reasoning_ms": 0.02547919750213623,
+        "n": 400
+      }
+    },
+    "ssr_max_with_eit": 0.0088,
+    "ssr_min_without_eit": 0.0125,
+    "ratification": [
+      {
+        "kb": "corrected",
+        "environment_audit": true,
+        "n": 5363,
+        "mean_ssr": 0.0014,
+        "pct_any_grounded": 0.0503,
+        "pct_R4": 0.0,
+        "pct_R6": 0.9497,
+        "pct_T1489_grounded": 0.0,
+        "top_technique": "T1055",
+        "top_technique_share": 0.0503
+      },
+      {
+        "kb": "corrected",
+        "environment_audit": false,
+        "n": 5363,
+        "mean_ssr": 0.013,
+        "pct_any_grounded": 0.0979,
+        "pct_R4": 0.0,
+        "pct_R6": 0.9021,
+        "pct_T1489_grounded": 0.0,
+        "top_technique": "T1055",
+        "top_technique_share": 0.091
+      },
+      {
+        "kb": "naive_nservices_T1489",
+        "environment_audit": true,
+        "n": 5363,
+        "mean_ssr": 0.0014,
+        "pct_any_grounded": 0.0503,
+        "pct_R4": 0.0,
+        "pct_R6": 0.9497,
+        "pct_T1489_grounded": 0.0,
+        "top_technique": "T1055",
+        "top_technique_share": 0.0503
+      },
+      {
+        "kb": "naive_nservices_T1489",
+        "environment_audit": false,
+        "n": 5363,
+        "mean_ssr": 0.3258,
+        "pct_any_grounded": 1.0,
+        "pct_R4": 0.0041,
+        "pct_R6": 0.0,
+        "pct_T1489_grounded": 1.0,
+        "top_technique": "T1489",
+        "top_technique_share": 1.0
+      }
+    ]
+  },
+  "exp4": {
+    "counter": {
+      "n_test": 606.6667,
+      "recall": 1.0,
+      "mean_abs_E_semantic_feats": 0.3885,
+      "mean_abs_E_counter_feats": 7.5382,
+      "v4_T1055_grounded": 0.0368,
+      "v4_T1014_grounded": 0.0,
+      "v4_any_T1014_grounded": 0.0146,
+      "v3_T1055_activated": 0.0729,
+      "v3_T1014_activated": 1.0,
+      "pct_R4": 0.0,
+      "pct_R5": 0.3193,
+      "pct_R6": 0.6807,
+      "mean_ssr": 0.0187
+    },
+    "none": {
+      "n_test": 573.6667,
+      "recall": 0.2432,
+      "mean_abs_E_semantic_feats": 0.7991,
+      "mean_abs_E_counter_feats": 0.6737,
+      "v4_T1055_grounded": 0.1075,
+      "v4_T1014_grounded": 0.0,
+      "v4_any_T1014_grounded": 0.0026,
+      "v3_T1055_activated": 0.123,
+      "v3_T1014_activated": 0.0759,
+      "pct_R4": 0.1092,
+      "pct_R5": 0.5409,
+      "pct_R6": 0.3499,
+      "mean_ssr": 0.2425
+    },
+    "semantic": {
+      "n_test": 760.3333,
+      "recall": 0.999,
+      "mean_abs_E_semantic_feats": 7.0748,
+      "mean_abs_E_counter_feats": 0.355,
+      "v4_T1055_grounded": 1.0,
+      "v4_T1014_grounded": 0.0,
+      "v4_any_T1014_grounded": 0.0073,
+      "v3_T1055_activated": 1.0,
+      "v3_T1014_activated": 0.0396,
+      "pct_R4": 1.0,
+      "pct_R5": 0.0,
+      "pct_R6": 0.0,
+      "mean_ssr": 0.8642
+    }
+  },
+  "exp5": {
+    "mean_detection_rate": 0.9977905099722169,
+    "min_detection_rate": 0.975103734439834,
+    "mean_class_recall": 0.4917520808422749,
+    "class_recall_by_class": {
+      "Ransomware": 0.4644131714045475,
+      "Spyware": 0.6061776567533428,
+      "Trojan": 0.4046654143689346
+    },
+    "ransomware_mean_class_recall": 0.4644131714045475,
+    "ransomware_rvm_recall": 0.3817111999089027,
+    "mean_benign_fpr": 0.00012479181415693625,
+    "heldout_mean_pct_R6": 0.9763400615238227
+  },
+  "exp6": {
+    "deletion": [
+      {
+        "k": 1,
+        "drop_topk": 0.01889999955892563,
+        "drop_random": 0.003100000089034438,
+        "flip_topk": 0.0173,
+        "flip_random": 0.0013
+      },
+      {
+        "k": 2,
+        "drop_topk": 0.17970000207424164,
+        "drop_random": 0.007000000216066837,
+        "flip_topk": 0.1207,
+        "flip_random": 0.0038
+      },
+      {
+        "k": 3,
+        "drop_topk": 0.399399995803833,
+        "drop_random": 0.013000000268220901,
+        "flip_topk": 0.4143,
+        "flip_random": 0.0085
+      },
+      {
+        "k": 5,
+        "drop_topk": 0.942799985408783,
+        "drop_random": 0.02810000069439411,
+        "flip_topk": 0.9927,
+        "flip_random": 0.0227
+      },
+      {
+        "k": 10,
+        "drop_topk": 0.9988999962806702,
+        "drop_random": 0.10170000046491623,
+        "flip_topk": 1.0,
+        "flip_random": 0.1038
+      }
+    ],
+    "evasion": [
+      {
+        "k": 1,
+        "n_evaded": 52,
+        "evasion_rate": 0.0173,
+        "pct_R1": 0.8846,
+        "pct_R2": 0.0,
+        "pct_R3": 0.1154
+      },
+      {
+        "k": 2,
+        "n_evaded": 362,
+        "evasion_rate": 0.1207,
+        "pct_R1": 0.7017,
+        "pct_R2": 0.0,
+        "pct_R3": 0.2983
+      },
+      {
+        "k": 3,
+        "n_evaded": 1243,
+        "evasion_rate": 0.4143,
+        "pct_R1": 0.9944,
+        "pct_R2": 0.0,
+        "pct_R3": 0.0056
+      },
+      {
+        "k": 5,
+        "n_evaded": 2978,
+        "evasion_rate": 0.9927,
+        "pct_R1": 1.0,
+        "pct_R2": 0.0,
+        "pct_R3": 0.0
+      },
+      {
+        "k": 10,
+        "n_evaded": 3000,
+        "evasion_rate": 1.0,
+        "pct_R1": 1.0,
+        "pct_R2": 0.0,
+        "pct_R3": 0.0
+      }
+    ],
+    "noise": [
+      {
+        "sigma": 0.0,
+        "accuracy": 0.8555,
+        "malware_missed": 3,
+        "pct_missed_flagged_R2": 0.0,
+        "benign_pct_R2": 0.0
+      },
+      {
+        "sigma": 0.1,
+        "accuracy": 0.7357,
+        "malware_missed": 4,
+        "pct_missed_flagged_R2": 0.0,
+        "benign_pct_R2": 0.0
+      },
+      {
+        "sigma": 0.2,
+        "accuracy": 0.7168,
+        "malware_missed": 11,
+        "pct_missed_flagged_R2": 0.0,
+        "benign_pct_R2": 0.0
+      },
+      {
+        "sigma": 0.3,
+        "accuracy": 0.7049,
+        "malware_missed": 36,
+        "pct_missed_flagged_R2": 0.0278,
+        "benign_pct_R2": 0.0002
+      },
+      {
+        "sigma": 0.5,
+        "accuracy": 0.6803,
+        "malware_missed": 308,
+        "pct_missed_flagged_R2": 0.0227,
+        "benign_pct_R2": 0.0015
+      },
+      {
+        "sigma": 1.0,
+        "accuracy": 0.6272,
+        "malware_missed": 1020,
+        "pct_missed_flagged_R2": 0.0176,
+        "benign_pct_R2": 0.0128
+      }
+    ]
+  },
+  "exp7": {
+    "supervised": {
+      "group_cv_acc_mean": 0.46605338026345866,
+      "group_cv_acc_std": 0.030345098615390434,
+      "leaky_cv_acc_mean": 0.5684747984676102,
+      "chance": 0.2,
+      "majority": 0.22331829153111554
+    },
+    "consistency": {
+      "profiled_families": [
+        "Conti",
+        "Maze",
+        "Pysa"
+      ],
+      "n_true_ransomware_detected": 1212,
+      "n_with_profile": 659,
+      "pct_insufficient_evidence": 0.5857359635811836,
+      "pct_tied_top": 0.19423368740515934,
+      "top1_agreement_when_decided": 0.22758620689655173,
+      "chance": 0.3333333333333333,
+      "n_decided": 145
+    },
+    "external_check_T1055": {
+      "documented_families": [
+        "Conti",
+        "Maze"
+      ],
+      "not_documented_families": [
+        "Pysa"
+      ],
+      "binaries_with_T1055_grounded_by_family": {
+        "Ako": "26/46",
+        "Conti": "21/26",
+        "Maze": "30/35",
+        "Pysa": "24/33",
+        "Shade": "24/35"
+      },
+      "rate_documented": 0.8360655737704918,
+      "rate_not_documented": 0.7272727272727273,
+      "fisher_odds_ratio": 1.9125,
+      "fisher_p_one_sided": 0.1622254852417101,
+      "note": "Only one family lacks T1055 in its profile; ATT&CK pages list observed techniques, not absent ones. Read as a plausibility check, not as a validation."
+    },
+    "profile_chi2": {
+      "chi2": 266.3592952642776,
+      "p_value": 9.168955264573824e-39,
+      "dof": 32,
+      "cramers_v": 0.17944388601530398
+    }
+  },
+  "exp8": {
+    "n_benign_395": 21455,
+    "n_benign_392": 7238,
+    "n_non_svcscan_separating": 31,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "summary": [
+      {
+        "direction": "392 -> 395",
+        "features": "all",
+        "unseen_benign_flagged_mean": 0.0596,
+        "unseen_benign_flagged_std": 0.1216,
+        "seen_benign_flagged_mean": 0.0,
+        "seen_benign_flagged_std": 0.0,
+        "malware_detected_mean": 1.0,
+        "malware_detected_std": 0.0
+      },
+      {
+        "direction": "392 -> 395",
+        "features": "no_eit",
+        "unseen_benign_flagged_mean": 0.9813,
+        "unseen_benign_flagged_std": 0.0072,
+        "seen_benign_flagged_mean": 0.0036,
+        "seen_benign_flagged_std": 0.0065,
+        "malware_detected_mean": 0.9975,
+        "malware_detected_std": 0.0042
+      },
+      {
+        "direction": "392 -> 395",
+        "features": "no_svcscan",
+        "unseen_benign_flagged_mean": 0.0204,
+        "unseen_benign_flagged_std": 0.0084,
+        "seen_benign_flagged_mean": 0.0003,
+        "seen_benign_flagged_std": 0.0004,
+        "malware_detected_mean": 0.9998,
+        "malware_detected_std": 0.0004
+      },
+      {
+        "direction": "395 -> 392",
+        "features": "all",
+        "unseen_benign_flagged_mean": 0.9985,
+        "unseen_benign_flagged_std": 0.0,
+        "seen_benign_flagged_mean": 0.0,
+        "seen_benign_flagged_std": 0.0,
+        "malware_detected_mean": 1.0,
+        "malware_detected_std": 0.0
+      },
+      {
+        "direction": "395 -> 392",
+        "features": "no_eit",
+        "unseen_benign_flagged_mean": 0.5599,
+        "unseen_benign_flagged_std": 0.1764,
+        "seen_benign_flagged_mean": 0.0,
+        "seen_benign_flagged_std": 0.0001,
+        "malware_detected_mean": 0.9988,
+        "malware_detected_std": 0.0009
+      },
+      {
+        "direction": "395 -> 392",
+        "features": "no_svcscan",
+        "unseen_benign_flagged_mean": 0.6031,
+        "unseen_benign_flagged_std": 0.0993,
+        "seen_benign_flagged_mean": 0.0,
+        "seen_benign_flagged_std": 0.0001,
+        "malware_detected_mean": 0.9999,
+        "malware_detected_std": 0.0001
+      }
+    ]
+  },
+  "exp9": {
+    "ratio_identities": {
+      "n_rows": 58596,
+      "n_benign": 29298,
+      "n_malware": 29298,
+      "malware_consistent": 1.0,
+      "benign_consistent": 0.057375930097617586,
+      "benign_first_inconsistent_position": 1535,
+      "benign_consistent_before_boundary": 1.0,
+      "benign_consistent_after_boundary": 0.0052587976803659545,
+      "benign_consistent_by_decile_of_file": [
+        1541,
+        11,
+        19,
+        12,
+        13,
+        25,
+        18,
+        11,
+        15,
+        16
+      ]
+    },
+    "benign_rows_after_dedup": {
+      "real": 1532,
+      "synthetic": 27699,
+      "real_by_nservices": {
+        "395": 1137,
+        "392": 379,
+        "393": 8,
+        "388": 5,
+        "389": 2,
+        "391": 1
+      },
+      "all_by_nservices": {
+        "395": 21455,
+        "392": 7238,
+        "393": 224,
+        "394": 170,
+        "388": 85,
+        "389": 25
+      }
+    },
+    "detection": [
+      {
+        "benign": "all_rows",
+        "task": "binary",
+        "accuracy_mean": 0.9997,
+        "balanced_accuracy_mean": 0.9997,
+        "mcc_mean": 0.9994,
+        "benign_fpr_mean": 0.0001,
+        "malware_recall_mean": 0.9996,
+        "accuracy_std": 0.0003,
+        "balanced_accuracy_std": 0.0003,
+        "mcc_std": 0.0006,
+        "benign_fpr_std": 0.0001,
+        "malware_recall_std": 0.0006
+      },
+      {
+        "benign": "all_rows",
+        "task": "multiclass",
+        "accuracy_mean": 0.8492,
+        "balanced_accuracy_mean": 0.7718,
+        "mcc_mean": 0.773,
+        "benign_fpr_mean": 0.0001,
+        "malware_recall_mean": 0.9995,
+        "accuracy_std": 0.0083,
+        "balanced_accuracy_std": 0.0125,
+        "mcc_std": 0.0125,
+        "benign_fpr_std": 0.0001,
+        "malware_recall_std": 0.0007
+      },
+      {
+        "benign": "real_benign_only",
+        "task": "binary",
+        "accuracy_mean": 0.9997,
+        "balanced_accuracy_mean": 0.9983,
+        "mcc_mean": 0.9968,
+        "benign_fpr_mean": 0.0033,
+        "malware_recall_mean": 0.9998,
+        "accuracy_std": 0.0003,
+        "balanced_accuracy_std": 0.0012,
+        "mcc_std": 0.0031,
+        "benign_fpr_std": 0.0025,
+        "malware_recall_std": 0.0003
+      },
+      {
+        "benign": "real_benign_only",
+        "task": "multiclass",
+        "accuracy_mean": 0.7141,
+        "balanced_accuracy_mean": 0.7735,
+        "mcc_mean": 0.59,
+        "benign_fpr_mean": 0.0026,
+        "malware_recall_mean": 0.9999,
+        "accuracy_std": 0.011,
+        "balanced_accuracy_std": 0.008,
+        "mcc_std": 0.0156,
+        "benign_fpr_std": 0.0022,
+        "malware_recall_std": 0.0003
+      }
+    ],
+    "best_stumps_real_benign": [
+      {
+        "feature": "svcscan.shared_process_services",
+        "balanced_accuracy_mean": 0.9962,
+        "balanced_accuracy_std": 0.002
+      },
+      {
+        "feature": "svcscan.kernel_drivers",
+        "balanced_accuracy_mean": 0.9962,
+        "balanced_accuracy_std": 0.002
+      },
+      {
+        "feature": "svcscan.nservices",
+        "balanced_accuracy_mean": 0.9961,
+        "balanced_accuracy_std": 0.0019
+      },
+      {
+        "feature": "handles.nmutant",
+        "balanced_accuracy_mean": 0.9861,
+        "balanced_accuracy_std": 0.0034
+      },
+      {
+        "feature": "handles.nsection",
+        "balanced_accuracy_mean": 0.9851,
+        "balanced_accuracy_std": 0.0025
+      }
+    ],
+    "audit_real_vs_all": [
+      {
+        "benign": "all_rows",
+        "n_benign": 29231,
+        "eit_confounded_iqr": 27,
+        "eit_confounded_range": 7,
+        "n_indicators": 40,
+        "n_inverted": 20,
+        "malfind_inverted": 4,
+        "confounded": [
+          "dlllist.avg_dlls_per_proc",
+          "dlllist.ndlls",
+          "handles.avg_handles_per_proc",
+          "handles.ndesktop",
+          "handles.nevent",
+          "handles.nfile",
+          "handles.nhandles",
+          "handles.nkey",
+          "handles.nmutant",
+          "handles.nsection",
+          "handles.nthread",
+          "handles.ntimer",
+          "ldrmodules.not_in_init",
+          "ldrmodules.not_in_load",
+          "ldrmodules.not_in_load_avg",
+          "ldrmodules.not_in_mem",
+          "ldrmodules.not_in_mem_avg",
+          "malfind.commitCharge",
+          "malfind.uniqueInjections",
+          "pslist.avg_handlers",
+          "pslist.avg_threads",
+          "pslist.nppid",
+          "svcscan.kernel_drivers",
+          "svcscan.nactive",
+          "svcscan.nservices",
+          "svcscan.process_services",
+          "svcscan.shared_process_services"
+        ]
+      },
+      {
+        "benign": "real_benign_only",
+        "n_benign": 1532,
+        "eit_confounded_iqr": 27,
+        "eit_confounded_range": 7,
+        "n_indicators": 40,
+        "n_inverted": 20,
+        "malfind_inverted": 4,
+        "confounded": [
+          "dlllist.avg_dlls_per_proc",
+          "dlllist.ndlls",
+          "handles.avg_handles_per_proc",
+          "handles.ndesktop",
+          "handles.nevent",
+          "handles.nfile",
+          "handles.nhandles",
+          "handles.nkey",
+          "handles.nmutant",
+          "handles.nsection",
+          "handles.nthread",
+          "handles.ntimer",
+          "ldrmodules.not_in_init",
+          "ldrmodules.not_in_load",
+          "ldrmodules.not_in_load_avg",
+          "ldrmodules.not_in_mem",
+          "ldrmodules.not_in_mem_avg",
+          "malfind.commitCharge",
+          "malfind.uniqueInjections",
+          "pslist.avg_handlers",
+          "pslist.avg_threads",
+          "pslist.nppid",
+          "svcscan.kernel_drivers",
+          "svcscan.nactive",
+          "svcscan.nservices",
+          "svcscan.process_services",
+          "svcscan.shared_process_services"
+        ]
+      }
+    ],
+    "eit_flag_agreement": {
+      "both": 27,
+      "only_all": [],
+      "only_real": []
+    },
+    "transfer_real_benign": [
+      {
+        "direction": "392 -> 395",
+        "features": "all",
+        "unseen_benign_flagged_mean": 0.4918,
+        "unseen_benign_flagged_std": 0.0963,
+        "seen_benign_flagged_mean": 0.0053,
+        "seen_benign_flagged_std": 0.0072,
+        "malware_detected_mean": 1.0,
+        "malware_detected_std": 0.0,
+        "n_unseen_benign_mean": 1137.0
+      },
+      {
+        "direction": "392 -> 395",
+        "features": "no_eit",
+        "unseen_benign_flagged_mean": 0.9641,
+        "unseen_benign_flagged_std": 0.0265,
+        "seen_benign_flagged_mean": 0.0658,
+        "seen_benign_flagged_std": 0.0596,
+        "malware_detected_mean": 0.9987,
+        "malware_detected_std": 0.002,
+        "n_unseen_benign_mean": 1137.0
+      },
+      {
+        "direction": "392 -> 395",
+        "features": "no_svcscan",
+        "unseen_benign_flagged_mean": 0.4631,
+        "unseen_benign_flagged_std": 0.01,
+        "seen_benign_flagged_mean": 0.0079,
+        "seen_benign_flagged_std": 0.0072,
+        "malware_detected_mean": 0.9998,
+        "malware_detected_std": 0.0004,
+        "n_unseen_benign_mean": 1137.0
+      },
+      {
+        "direction": "395 -> 392",
+        "features": "all",
+        "unseen_benign_flagged_mean": 1.0,
+        "unseen_benign_flagged_std": 0.0,
+        "seen_benign_flagged_mean": 0.0,
+        "seen_benign_flagged_std": 0.0,
+        "malware_detected_mean": 1.0,
+        "malware_detected_std": 0.0,
+        "n_unseen_benign_mean": 379.0
+      },
+      {
+        "direction": "395 -> 392",
+        "features": "no_eit",
+        "unseen_benign_flagged_mean": 0.8876,
+        "unseen_benign_flagged_std": 0.1648,
+        "seen_benign_flagged_mean": 0.0079,
+        "seen_benign_flagged_std": 0.009,
+        "malware_detected_mean": 0.9992,
+        "malware_detected_std": 0.001,
+        "n_unseen_benign_mean": 379.0
+      },
+      {
+        "direction": "395 -> 392",
+        "features": "no_svcscan",
+        "unseen_benign_flagged_mean": 0.695,
+        "unseen_benign_flagged_std": 0.0262,
+        "seen_benign_flagged_mean": 0.0035,
+        "seen_benign_flagged_std": 0.0048,
+        "malware_detected_mean": 1.0,
+        "malware_detected_std": 0.0,
+        "n_unseen_benign_mean": 379.0
+      }
+    ]
+  },
+  "exp10": {
+    "multiclass": {
+      "n_test": 11244,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "accuracy_by_seed": {
+        "0": 0.855923159018143,
+        "1": 0.8551227321237994,
+        "2": 0.8567235859124867,
+        "3": 0.8553006047669869,
+        "4": 0.8562789043045179
+      },
+      "same_prediction_all_seeds": 0.9452152258982568,
+      "n_malicious_for_all_seeds": 5361,
+      "same_verdict_all_seeds": 0.9238947957470621,
+      "verdicts_by_seed": {
+        "0": {
+          "R6": 0.9968,
+          "R5": 0.0032
+        },
+        "1": {
+          "R6": 0.9239,
+          "R5": 0.0761
+        },
+        "2": {
+          "R6": 0.9293,
+          "R5": 0.0707
+        },
+        "3": {
+          "R6": 1.0
+        },
+        "4": {
+          "R6": 0.9289,
+          "R5": 0.0711
+        }
+      },
+      "pairwise_mean": {
+        "top5_jaccard": 0.8666604489212212,
+        "top10_jaccard": 0.8927915148956,
+        "same_verdict": 0.9551949263197166,
+        "technique_jaccard": 0.9551949263197166,
+        "n_nonempty": 357.1,
+        "technique_jaccard_nonempty": 0.2884433332226144
+      },
+      "pairwise_std": {
+        "top5_jaccard": 0.043501821674762686,
+        "top10_jaccard": 0.04795620716176548,
+        "same_verdict": 0.03397197676559408,
+        "technique_jaccard": 0.03397197676559408,
+        "technique_jaccard_nonempty": 0.4348357918858049
+      },
+      "top5_jaccard_chance": 0.05426587301587302,
+      "top10_jaccard_chance": 0.11052570150867365
+    },
+    "ransomware_vs_malware": {
+      "n_test": 5769,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "accuracy_by_seed": {
+        "0": 0.7982319292771711,
+        "1": 0.7930317212688508,
+        "2": 0.7975385682093951,
+        "3": 0.7956318252730109,
+        "4": 0.7949384642052348
+      },
+      "same_prediction_all_seeds": 0.8933957358294332,
+      "n_malicious_for_all_seeds": 1336,
+      "same_verdict_all_seeds": 0.9094311377245509,
+      "verdicts_by_seed": {
+        "0": {
+          "R6": 0.5793,
+          "R5": 0.4171,
+          "R4": 0.0037
+        },
+        "1": {
+          "R6": 0.5893,
+          "R5": 0.4046,
+          "R4": 0.0062
+        },
+        "2": {
+          "R6": 0.5715,
+          "R5": 0.4192,
+          "R4": 0.0092
+        },
+        "3": {
+          "R6": 0.5356,
+          "R5": 0.4564,
+          "R4": 0.008
+        },
+        "4": {
+          "R6": 0.5812,
+          "R5": 0.4059,
+          "R4": 0.0129
+        }
+      },
+      "pairwise_mean": {
+        "top5_jaccard": 0.6811822783005417,
+        "top10_jaccard": 0.665050256629598,
+        "same_verdict": 0.9562874251497007,
+        "technique_jaccard": 0.9316878742514969,
+        "n_nonempty": 621.8,
+        "technique_jaccard_nonempty": 0.8532631732165663
+      },
+      "pairwise_std": {
+        "top5_jaccard": 0.02240575601952442,
+        "top10_jaccard": 0.011159373449040975,
+        "same_verdict": 0.0066218899790553565,
+        "technique_jaccard": 0.01269586460996382,
+        "technique_jaccard_nonempty": 0.026929744873712167
+      },
+      "top5_jaccard_chance": 0.05426587301587302,
+      "top10_jaccard_chance": 0.11052570150867365
+    },
+    "perturbation": [
+      {
+        "task": "multiclass",
+        "sigma": 0.05,
+        "n": 5363,
+        "same_prediction": 0.5605,
+        "top5_jaccard": 0.8548,
+        "top10_jaccard": 0.9015,
+        "same_verdict": 0.994,
+        "technique_jaccard": 0.9944,
+        "n_nonempty": 44,
+        "technique_jaccard_nonempty": 0.3182
+      },
+      {
+        "task": "multiclass",
+        "sigma": 0.1,
+        "n": 5363,
+        "same_prediction": 0.4917,
+        "top5_jaccard": 0.799,
+        "top10_jaccard": 0.8503,
+        "same_verdict": 0.9937,
+        "technique_jaccard": 0.9938,
+        "n_nonempty": 41,
+        "technique_jaccard_nonempty": 0.1951
+      },
+      {
+        "task": "ransomware_vs_malware",
+        "sigma": 0.05,
+        "n": 1640,
+        "same_prediction": 0.5549,
+        "top5_jaccard": 0.4192,
+        "top10_jaccard": 0.4927,
+        "same_verdict": 0.4165,
+        "technique_jaccard": 0.6341,
+        "n_nonempty": 1069,
+        "technique_jaccard_nonempty": 0.4386
+      },
+      {
+        "task": "ransomware_vs_malware",
+        "sigma": 0.1,
+        "n": 1640,
+        "same_prediction": 0.536,
+        "top5_jaccard": 0.3521,
+        "top10_jaccard": 0.431,
+        "same_verdict": 0.3561,
+        "technique_jaccard": 0.5284,
+        "n_nonempty": 1183,
+        "technique_jaccard_nonempty": 0.3462
+      }
+    ]
+  },
+  "exp11": {
+    "grid": [
+      {
+        "max_depth": 4,
+        "n_estimators": 200,
+        "learning_rate": 0.05
+      },
+      {
+        "max_depth": 4,
+        "n_estimators": 200,
+        "learning_rate": 0.1
+      },
+      {
+        "max_depth": 4,
+        "n_estimators": 400,
+        "learning_rate": 0.05
+      },
+      {
+        "max_depth": 4,
+        "n_estimators": 400,
+        "learning_rate": 0.1
+      },
+      {
+        "max_depth": 6,
+        "n_estimators": 200,
+        "learning_rate": 0.05
+      },
+      {
+        "max_depth": 6,
+        "n_estimators": 200,
+        "learning_rate": 0.1
+      },
+      {
+        "max_depth": 6,
+        "n_estimators": 400,
+        "learning_rate": 0.05
+      },
+      {
+        "max_depth": 6,
+        "n_estimators": 400,
+        "learning_rate": 0.1
+      },
+      {
+        "max_depth": 8,
+        "n_estimators": 200,
+        "learning_rate": 0.05
+      },
+      {
+        "max_depth": 8,
+        "n_estimators": 200,
+        "learning_rate": 0.1
+      },
+      {
+        "max_depth": 8,
+        "n_estimators": 400,
+        "learning_rate": 0.05
+      },
+      {
+        "max_depth": 8,
+        "n_estimators": 400,
+        "learning_rate": 0.1
+      }
+    ],
+    "summary": [
+      {
+        "task": "binary",
+        "default_accuracy_mean": 0.9997,
+        "default_accuracy_std": 0.0004,
+        "tuned_accuracy_mean": 0.9996,
+        "tuned_accuracy_std": 0.0004,
+        "default_balanced_accuracy_mean": 0.9997,
+        "default_balanced_accuracy_std": 0.0004,
+        "tuned_balanced_accuracy_mean": 0.9996,
+        "tuned_balanced_accuracy_std": 0.0004,
+        "gain_balanced_accuracy_pts": -0.01
+      },
+      {
+        "task": "multiclass",
+        "default_accuracy_mean": 0.8511,
+        "default_accuracy_std": 0.0039,
+        "tuned_accuracy_mean": 0.8569,
+        "tuned_accuracy_std": 0.0031,
+        "default_balanced_accuracy_mean": 0.7747,
+        "default_balanced_accuracy_std": 0.0057,
+        "tuned_balanced_accuracy_mean": 0.7834,
+        "tuned_balanced_accuracy_std": 0.0048,
+        "gain_balanced_accuracy_pts": 0.87
+      },
+      {
+        "task": "ransomware_family",
+        "default_accuracy_mean": 0.4661,
+        "default_accuracy_std": 0.0303,
+        "tuned_accuracy_mean": 0.4661,
+        "tuned_accuracy_std": 0.0282,
+        "default_balanced_accuracy_mean": 0.459,
+        "default_balanced_accuracy_std": 0.0304,
+        "tuned_balanced_accuracy_mean": 0.4586,
+        "tuned_balanced_accuracy_std": 0.0272,
+        "gain_balanced_accuracy_pts": -0.04
+      },
+      {
+        "task": "ransomware_vs_malware",
+        "default_accuracy_mean": 0.7886,
+        "default_accuracy_std": 0.0075,
+        "tuned_accuracy_mean": 0.797,
+        "tuned_accuracy_std": 0.0015,
+        "default_balanced_accuracy_mean": 0.7338,
+        "default_balanced_accuracy_std": 0.0067,
+        "tuned_balanced_accuracy_mean": 0.7525,
+        "tuned_balanced_accuracy_std": 0.0052,
+        "gain_balanced_accuracy_pts": 1.87
+      }
+    ],
+    "chosen": {
+      "binary": {
+        "6 / 200 / 0.1": 1,
+        "6 / 400 / 0.05": 1,
+        "4 / 400 / 0.1": 1,
+        "4 / 200 / 0.05": 1,
+        "6 / 200 / 0.05": 1
+      },
+      "multiclass": {
+        "8 / 400 / 0.05": 4,
+        "6 / 400 / 0.1": 1
+      },
+      "ransomware_family": {
+        "8 / 200 / 0.05": 2,
+        "8 / 200 / 0.1": 1,
+        "6 / 200 / 0.05": 1,
+        "6 / 200 / 0.1": 1
+      },
+      "ransomware_vs_malware": {
+        "8 / 400 / 0.1": 5
+      }
+    },
+    "elapsed_min": 391.8486079454422
+  },
+  "exp12": [
+    {
+      "task": "multiclass",
+      "explainer": "treeshap",
+      "n": 400,
+      "pct_R4": 0.0,
+      "pct_R5": 0.0525,
+      "pct_R6": 0.9475,
+      "mean_ssr": 0.0015,
+      "pct_any_grounded": 0.0525,
+      "verdict_agreement_with_treeshap": 1.0,
+      "top10_jaccard_with_treeshap": 1.0
+    },
+    {
+      "task": "multiclass",
+      "explainer": "saabas",
+      "n": 400,
+      "pct_R4": 0.0,
+      "pct_R5": 0.0,
+      "pct_R6": 1.0,
+      "mean_ssr": 0.0,
+      "pct_any_grounded": 0.0,
+      "verdict_agreement_with_treeshap": 0.9475,
+      "top10_jaccard_with_treeshap": 0.76
+    },
+    {
+      "task": "multiclass",
+      "explainer": "lime_like",
+      "n": 400,
+      "pct_R4": 0.0,
+      "pct_R5": 0.06,
+      "pct_R6": 0.94,
+      "mean_ssr": 0.0045,
+      "pct_any_grounded": 0.06,
+      "verdict_agreement_with_treeshap": 0.9175,
+      "top10_jaccard_with_treeshap": 0.599
+    },
+    {
+      "task": "ransomware_vs_malware",
+      "explainer": "treeshap",
+      "n": 400,
+      "pct_R4": 0.01,
+      "pct_R5": 0.43,
+      "pct_R6": 0.56,
+      "mean_ssr": 0.1225,
+      "pct_any_grounded": 0.44,
+      "verdict_agreement_with_treeshap": 1.0,
+      "top10_jaccard_with_treeshap": 1.0
+    },
+    {
+      "task": "ransomware_vs_malware",
+      "explainer": "saabas",
+      "n": 400,
+      "pct_R4": 0.0125,
+      "pct_R5": 0.37,
+      "pct_R6": 0.6175,
+      "mean_ssr": 0.1039,
+      "pct_any_grounded": 0.3825,
+      "verdict_agreement_with_treeshap": 0.915,
+      "top10_jaccard_with_treeshap": 0.6536
+    },
+    {
+      "task": "ransomware_vs_malware",
+      "explainer": "lime_like",
+      "n": 400,
+      "pct_R4": 0.0475,
+      "pct_R5": 0.28,
+      "pct_R6": 0.6725,
+      "mean_ssr": 0.1045,
+      "pct_any_grounded": 0.3275,
+      "verdict_agreement_with_treeshap": 0.765,
+      "top10_jaccard_with_treeshap": 0.2415
+    }
+  ],
+  "timing": {
+    "xgboost_multiclass": {
+      "predict_ms": 0.007150288537404411,
+      "shap_ms": 1.2399472192868097,
+      "reasoning_ms": 0.06539889053702991,
+      "n_samples": 11244
+    },
+    "mlp_multiclass": {
+      "predict_ms": 0.015610456466674803,
+      "shap_ms": 89.83399629592896,
+      "reasoning_ms": 0.04911541938781738,
+      "n_samples": 200
+    },
+    "machine": {
+      "platform": "Windows-11-10.0.26300-SP0",
+      "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+      "cpu_count": 12
+    }
+  },
+  "case_studies": {
+    "Ako": {
+      "test_snapshots": 520,
+      "recall": 0.5884615384615385,
+      "verdicts": {
+        "R6": 0.321,
+        "R5": 0.263,
+        "R2": 0.179,
+        "R3": 0.156,
+        "R1": 0.077,
+        "R4": 0.004
+      },
+      "chosen_rule": "R6",
+      "chosen_ssr": 0.0,
+      "chosen_group": "0bc9f1abed356f3dbe16b11be0ab9c63545125fba69f377dfec10a5f9a997e3e",
+      "chosen_techniques": ""
+    },
+    "Conti": {
+      "test_snapshots": 339,
+      "recall": 0.5339233038348082,
+      "verdicts": {
+        "R6": 0.333,
+        "R2": 0.233,
+        "R5": 0.198,
+        "R3": 0.165,
+        "R1": 0.068,
+        "R4": 0.003
+      },
+      "chosen_rule": "R6",
+      "chosen_ssr": 0.0,
+      "chosen_group": "0d42e65b77b4e53adb6af81a8521f32092351a7785ac7443a7d950b6744ea3d6",
+      "chosen_techniques": ""
+    },
+    "Maze": {
+      "test_snapshots": 400,
+      "recall": 0.675,
+      "verdicts": {
+        "R6": 0.448,
+        "R5": 0.228,
+        "R2": 0.188,
+        "R3": 0.108,
+        "R1": 0.03
+      },
+      "chosen_rule": "R5",
+      "chosen_ssr": 0.25250330999229875,
+      "chosen_group": "4ca22c87db70436fc486b3934256e11cd30a5c3455027f8e7ad68265bca9e213",
+      "chosen_techniques": "T1055;T1112;T1547.001"
+    },
+    "Pysa": {
+      "test_snapshots": 328,
+      "recall": 0.6341463414634146,
+      "verdicts": {
+        "R5": 0.338,
+        "R6": 0.287,
+        "R2": 0.253,
+        "R3": 0.107,
+        "R4": 0.009,
+        "R1": 0.006
+      },
+      "chosen_rule": "R6",
+      "chosen_ssr": 0.0,
+      "chosen_group": "2578e4c0430ece4fb7059734b4d522942eb2c93edc5e8a544a850ed5adbf8460",
+      "chosen_techniques": ""
+    },
+    "Shade": {
+      "test_snapshots": 395,
+      "recall": 0.6253164556962025,
+      "verdicts": {
+        "R5": 0.339,
+        "R6": 0.273,
+        "R2": 0.185,
+        "R3": 0.137,
+        "R1": 0.053,
+        "R4": 0.013
+      },
+      "chosen_rule": "R5",
+      "chosen_ssr": 0.09896592128204335,
+      "chosen_group": "7aad9d58951f57f592f89115030b1be0317d39c5fae10f02e6996a11cacd7020",
+      "chosen_techniques": "T1055;T1620"
+    }
+  }
+}

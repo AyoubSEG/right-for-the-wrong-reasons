@@ -1,0 +1,14 @@
+version,feature_set,n_features,accuracy,balanced_accuracy,f1,fpr,recall
+RFE,all,483,0.9692,0.9696,0.9681,0.0392,0.9785
+RFE,only_behaviour,76,0.9333,0.9355,0.9336,0.1118,0.9828
+RFE,without_behaviour,407,0.9723,0.9728,0.9713,0.0373,0.9828
+RFE,only_contextual,343,0.9754,0.9756,0.9744,0.0294,0.9806
+RFE,without_contextual,140,0.9651,0.9651,0.9635,0.0353,0.9656
+RFE,only_env_identity,31,0.6687,0.6833,0.7422,0.6333,1.0
+RFE,without_env_identity,452,0.9733,0.9736,0.9722,0.0314,0.9785
+RFE,only_provenance,4,0.6328,0.6157,0.3891,0.0137,0.2452
+RFE,without_provenance,479,0.9703,0.9706,0.9691,0.0373,0.9785
+RFE,only_static_capability,28,0.8667,0.863,0.8485,0.0569,0.7828
+RFE,without_static_capability,455,0.9733,0.9737,0.9723,0.0333,0.9806
+RFE,without_identity_sandbox_provenance,447,0.9764,0.9768,0.9755,0.0314,0.9849
+RFE,behaviour_and_capability,104,0.9579,0.9582,0.9562,0.0471,0.9634

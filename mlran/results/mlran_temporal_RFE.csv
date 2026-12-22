@@ -1,0 +1,4 @@
+version,feature_set,n_train,n_test,accuracy,balanced_accuracy,f1,fpr,recall
+RFE,all,2830,2050,0.9415,0.947,0.9544,0.0358,0.9297
+RFE,without_identity_sandbox_provenance,2830,2050,0.938,0.9457,0.9515,0.03,0.9215
+RFE,only_behaviour,2830,2050,0.8005,0.8386,0.826,0.0415,0.7187

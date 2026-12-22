@@ -1,0 +1,3 @@
+version,feature_set,n_profiled_runs,n_with_accepted_technique,precision_accepted,null_mean,p_value,precision_present_model_free,null_mean_present,p_value_present,mean_n_accepted,mean_n_present
+MI,all,502,414,0.5231,0.5074,0.1069,0.4833,0.4672,0.015,1.7585,8.5806
+MI,without_identity_sandbox_provenance,500,424,0.5338,0.5264,0.2897,0.4841,0.4683,0.019,2.0212,8.51

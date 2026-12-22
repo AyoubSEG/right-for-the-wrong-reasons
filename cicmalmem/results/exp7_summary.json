@@ -1,0 +1,50 @@
+{
+  "supervised": {
+    "group_cv_acc_mean": 0.46605338026345866,
+    "group_cv_acc_std": 0.030345098615390434,
+    "leaky_cv_acc_mean": 0.5684747984676102,
+    "chance": 0.2,
+    "majority": 0.22331829153111554
+  },
+  "consistency": {
+    "profiled_families": [
+      "Conti",
+      "Maze",
+      "Pysa"
+    ],
+    "n_true_ransomware_detected": 1212,
+    "n_with_profile": 659,
+    "pct_insufficient_evidence": 0.5857359635811836,
+    "pct_tied_top": 0.19423368740515934,
+    "top1_agreement_when_decided": 0.22758620689655173,
+    "chance": 0.3333333333333333,
+    "n_decided": 145
+  },
+  "external_check_T1055": {
+    "documented_families": [
+      "Conti",
+      "Maze"
+    ],
+    "not_documented_families": [
+      "Pysa"
+    ],
+    "binaries_with_T1055_grounded_by_family": {
+      "Ako": "26/46",
+      "Conti": "21/26",
+      "Maze": "30/35",
+      "Pysa": "24/33",
+      "Shade": "24/35"
+    },
+    "rate_documented": 0.8360655737704918,
+    "rate_not_documented": 0.7272727272727273,
+    "fisher_odds_ratio": 1.9125,
+    "fisher_p_one_sided": 0.1622254852417101,
+    "note": "Only one family lacks T1055 in its profile; ATT&CK pages list observed techniques, not absent ones. Read as a plausibility check, not as a validation."
+  },
+  "profile_chi2": {
+    "chi2": 266.3592952642776,
+    "p_value": 9.168955264573824e-39,
+    "dof": 32,
+    "cramers_v": 0.17944388601530398
+  }
+}

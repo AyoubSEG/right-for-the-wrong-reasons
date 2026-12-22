@@ -1,0 +1,435 @@
+### task=binary  true=Benign  rule=R1
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : Benign  (p = 1.000)
+  Symbolic verdict : R1 REF_CONSISTENT
+  Malice ratio ρ   : 0.00   Semantic support SSR : 0.00
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   svcscan.nservices                         395  -3.235  REF_SUPPORT      —                  
+   svcscan.process_services                   27  -2.157  REF_SUPPORT      T1543.003          ref>27
+   handles.avg_handles_per_proc              305  -1.574  REF_SUPPORT      —                  
+   pslist.avg_threads                      13.81  -0.867  REF_SUPPORT      —                  
+   handles.nevent                           4727  -0.748  REF_SUPPORT      —                  
+   handles.nthread                          1314  -0.629  REF_SUPPORT      T1055              ref>1.26e+03
+   pslist.nppid                               13  -0.469  REF_SUPPORT      T1134.004          ref>17
+   malfind.commitCharge                        6  -0.364  REF_SUPPORT      T1055              ref>8
+   handles.nsection                          438  -0.317  REF_SUPPORT      T1055              ref>462
+   svcscan.shared_process_services           118  -0.249  REF_SUPPORT      T1543.003          ref>118
+
+  Grounded ATT&CK techniques:
+   none — no top feature deviates in the direction its technique implies
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact: not assessable (no grounded technique)
+
+  Composition of malicious evidence: grounded 0% | confounded 0% | counter-semantic 0% | contextual 0%
+  Interpretation: prediction is consistent with the reference (benign) profile.
+========================================================================
+
+### task=binary  true=Malware  rule=R2
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : Benign  (p = 0.519)
+  Symbolic verdict : R2 REVIEW_POSSIBLE_FN
+  Malice ratio ρ   : 0.56   Semantic support SSR : 0.00
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   svcscan.nservices                         389  +3.845  CONTEXTUAL       —                  
+   handles.nevent                           3520  -2.324  REF_SUPPORT      —                  
+   malfind.commitCharge                       93  +0.955  CONFOUNDED       T1055              ref>8
+   pslist.avg_threads                      10.69  +0.834  CONTEXTUAL       —                  
+   ldrmodules.not_in_init_avg            0.05771  -0.648  REF_SUPPORT      T1055,T1620        ref>0.0631
+   dlllist.ndlls                            1922  -0.633  REF_SUPPORT      —                  
+   ldrmodules.not_in_load_avg            0.03524  -0.374  REF_SUPPORT      T1055,T1620        ref>0.0428
+   pslist.nppid                               17  -0.313  REF_SUPPORT      T1134.004          ref>17
+   svcscan.shared_process_services           116  +0.310  COUNTER_SEMANTIC T1543.003          ref>118
+   psxview.not_in_pslist_false_avg       0.08163  -0.296  REF_SUPPORT      T1014              ref>0.139
+
+  Grounded ATT&CK techniques:
+   none — no top feature deviates in the direction its technique implies
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact: not assessable (no grounded technique)
+
+  Composition of malicious evidence: grounded 0% | confounded 16% | counter-semantic 5% | contextual 79%
+  Interpretation: predicted benign, but substantial malicious evidence remains — analyst review (possible false negative).
+========================================================================
+
+### task=binary  true=Benign  rule=R3
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : Benign  (p = 0.995)
+  Symbolic verdict : R3 REF_LOW_CONFIDENCE
+  Malice ratio ρ   : 0.30   Semantic support SSR : 0.00
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   svcscan.process_services                   26  -6.803  REF_SUPPORT      T1543.003          ref>27
+   svcscan.nservices                         388  +1.286  CONTEXTUAL       —                  
+   psxview.not_in_deskthrd                     4  -1.162  REF_SUPPORT      T1014              ref>14
+   pslist.avg_threads                      16.41  -1.015  REF_SUPPORT      —                  
+   handles.nsection                           69  +0.577  COUNTER_SEMANTIC T1055              ref>462
+   malfind.uniqueInjections                    1  +0.525  COUNTER_SEMANTIC T1055              ref>1.6
+   handles.nsemaphore                        372  +0.441  CONTEXTUAL       —                  
+   callbacks.ncallbacks                       88  +0.383  COUNTER_SEMANTIC T1014              ref>88
+   handles.nevent                           1679  +0.377  CONTEXTUAL       —                  
+   handles.nthread                           601  +0.321  COUNTER_SEMANTIC T1055              ref>1.26e+03
+
+  Grounded ATT&CK techniques:
+   none — no top feature deviates in the direction its technique implies
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact: not assessable (no grounded technique)
+
+  Composition of malicious evidence: grounded 0% | confounded 0% | counter-semantic 46% | contextual 54%
+  Interpretation: predicted benign with mixed evidence — low confidence.
+========================================================================
+
+### task=binary  true=Benign  rule=R6
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : Malware  (p = 1.000)
+  Symbolic verdict : R6 UNGROUNDED
+  Malice ratio ρ   : 0.96   Semantic support SSR : 0.00
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   svcscan.nservices                         389  +4.116  CONTEXTUAL       —                  
+   handles.avg_handles_per_proc            212.3  +3.107  CONTEXTUAL       —                  
+   pslist.avg_threads                      10.56  +1.039  CONTEXTUAL       —                  
+   handles.nevent                           3161  -0.483  REF_SUPPORT      —                  
+   handles.nsection                          184  +0.472  COUNTER_SEMANTIC T1055              ref>462
+   pslist.avg_handlers                     202.8  +0.388  CONTEXTUAL       —                  
+   dlllist.avg_dlls_per_proc                38.5  +0.373  CONTEXTUAL       —                  
+   svcscan.shared_process_services           116  +0.341  COUNTER_SEMANTIC T1543.003          ref>118
+   ldrmodules.not_in_init_avg            0.05444  +0.288  COUNTER_SEMANTIC T1055,T1620        ref>0.0631
+   ldrmodules.not_in_load_avg            0.03037  +0.251  COUNTER_SEMANTIC T1055,T1620        ref>0.0428
+
+  Grounded ATT&CK techniques:
+   none — no top feature deviates in the direction its technique implies
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact: not assessable (no grounded technique)
+
+  Composition of malicious evidence: grounded 0% | confounded 0% | counter-semantic 13% | contextual 87%
+  Interpretation: statistical-only detection: the model's evidence has no ATT&CK-consistent behavioural reading (contextual / counter-semantic / confounded features).
+========================================================================
+
+### task=multiclass  true=Benign  rule=R1
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : Benign  (p = 1.000)
+  Symbolic verdict : R1 REF_CONSISTENT
+  Malice ratio ρ   : 0.00   Semantic support SSR : 0.00
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   svcscan.process_services                   27  -2.914  REF_SUPPORT      T1543.003          ref>27
+   svcscan.nservices                         395  -2.546  REF_SUPPORT      —                  
+   handles.avg_handles_per_proc              305  -1.986  REF_SUPPORT      —                  
+   handles.nevent                           4727  -1.172  REF_SUPPORT      —                  
+   handles.nthread                          1314  -0.909  REF_SUPPORT      T1055              ref>1.26e+03
+   pslist.avg_threads                      13.81  -0.758  REF_SUPPORT      —                  
+   svcscan.shared_process_services           118  -0.492  REF_SUPPORT      T1543.003          ref>118
+   handles.ntimer                            145  -0.400  REF_SUPPORT      —                  
+   handles.nsection                          438  -0.266  REF_SUPPORT      T1055              ref>462
+   dlllist.avg_dlls_per_proc               50.44  -0.264  REF_SUPPORT      —                  
+
+  Grounded ATT&CK techniques:
+   none — no top feature deviates in the direction its technique implies
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact: not assessable (no grounded technique)
+
+  Composition of malicious evidence: grounded 0% | confounded 0% | counter-semantic 0% | contextual 0%
+  Interpretation: prediction is consistent with the reference (benign) profile.
+========================================================================
+
+### task=multiclass  true=Trojan  rule=R3
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : Benign  (p = 0.656)
+  Symbolic verdict : R3 REF_LOW_CONFIDENCE
+  Malice ratio ρ   : 0.25   Semantic support SSR : 0.00
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   handles.nevent                           4051  -2.124  REF_SUPPORT      —                  
+   handles.nthread                          1141  -1.677  REF_SUPPORT      T1055              ref>1.26e+03
+   handles.avg_handles_per_proc            243.7  -1.409  REF_SUPPORT      —                  
+   svcscan.nservices                         389  +1.104  CONTEXTUAL       —                  
+   malfind.commitCharge                      201  +0.958  CONFOUNDED       T1055              ref>8
+   pslist.avg_threads                      11.45  -0.497  REF_SUPPORT      —                  
+   handles.ntimer                            149  -0.439  REF_SUPPORT      —                  
+   ldrmodules.not_in_init_avg            0.05841  -0.406  REF_SUPPORT      T1055,T1620        ref>0.0631
+   dlllist.ndlls                            2366  -0.327  REF_SUPPORT      —                  
+   psxview.not_in_pslist_false_avg             0  +0.289  COUNTER_SEMANTIC T1014              ref>0.139
+
+  Grounded ATT&CK techniques:
+   none — no top feature deviates in the direction its technique implies
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact: not assessable (no grounded technique)
+
+  Composition of malicious evidence: grounded 0% | confounded 41% | counter-semantic 12% | contextual 47%
+  Interpretation: predicted benign with mixed evidence — low confidence.
+========================================================================
+
+### task=multiclass  true=Ransomware  rule=R5
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : Spyware  (p = 0.807)
+  Symbolic verdict : R5 PARTIALLY_GROUNDED
+  Malice ratio ρ   : 1.00   Semantic support SSR : 0.03
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   svcscan.nservices                         389  +1.103  CONTEXTUAL       —                  
+   handles.avg_handles_per_proc            217.6  +1.025  CONTEXTUAL       —                  
+   pslist.avg_threads                      9.182  +0.521  CONTEXTUAL       —                  
+   malfind.commitCharge                 2.34e+04  +0.472  CONFOUNDED       T1055              ref>8
+   handles.nevent                           2911  +0.210  CONTEXTUAL       —                  
+   handles.nsection                          174  +0.188  COUNTER_SEMANTIC T1055              ref>462
+   svcscan.shared_process_services           116  +0.169  COUNTER_SEMANTIC T1543.003          ref>118
+   svcscan.process_services                   24  +0.116  COUNTER_SEMANTIC T1543.003          ref>27
+   dlllist.avg_dlls_per_proc                36.2  +0.112  CONTEXTUAL       —                  
+   malfind.ninjections                       115  +0.107  GROUNDED         T1055,T1620        ref>7
+
+  Grounded ATT&CK techniques:
+   T1055      Process Injection                                    w=1.00 [strong] via malfind.ninjections
+   T1620      Reflective Code Loading                              w=1.00 [strong] via malfind.ninjections
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact (grounded only): Integrity=1.00, Confidentiality=0.50
+
+  Composition of malicious evidence: grounded 3% | confounded 12% | counter-semantic 12% | contextual 74%
+  Interpretation: detection is only partly supported by ATT&CK-consistent evidence.
+========================================================================
+
+### task=multiclass  true=Benign  rule=R6
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : Trojan  (p = 0.521)
+  Symbolic verdict : R6 UNGROUNDED
+  Malice ratio ρ   : 0.85   Semantic support SSR : 0.00
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   svcscan.nservices                         389  +1.351  CONTEXTUAL       —                  
+   handles.avg_handles_per_proc            212.3  +1.298  CONTEXTUAL       —                  
+   handles.nevent                           3161  -0.696  REF_SUPPORT      —                  
+   pslist.avg_threads                      10.56  +0.518  CONTEXTUAL       —                  
+   handles.nsection                          184  +0.242  COUNTER_SEMANTIC T1055              ref>462
+   svcscan.shared_process_services           116  +0.209  COUNTER_SEMANTIC T1543.003          ref>118
+   pslist.avg_handlers                     202.8  +0.127  CONTEXTUAL       —                  
+   dlllist.avg_dlls_per_proc                38.5  +0.112  CONTEXTUAL       —                  
+   svcscan.process_services                   24  +0.110  COUNTER_SEMANTIC T1543.003          ref>27
+   ldrmodules.not_in_init_avg            0.05444  +0.106  COUNTER_SEMANTIC T1055,T1620        ref>0.0631
+
+  Grounded ATT&CK techniques:
+   none — no top feature deviates in the direction its technique implies
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact: not assessable (no grounded technique)
+
+  Composition of malicious evidence: grounded 0% | confounded 0% | counter-semantic 16% | contextual 84%
+  Interpretation: statistical-only detection: the model's evidence has no ATT&CK-consistent behavioural reading (contextual / counter-semantic / confounded features).
+========================================================================
+
+### task=ransomware_vs_malware  true=Ransomware  rule=R1
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : OtherMalware  (p = 0.947)
+  Symbolic verdict : R1 REF_CONSISTENT
+  Malice ratio ρ   : 0.23   Semantic support SSR : 0.57
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   ldrmodules.not_in_load_avg            0.03073  -0.730  REF_SUPPORT      T1055,T1620        ref>0.0315
+   malfind.commitCharge                1.852e+04  -0.551  REF_SUPPORT      T1055              ref>111
+   handles.nsemaphore                        698  +0.363  CONTEXTUAL       —                  
+   ldrmodules.not_in_mem_avg             0.03073  -0.357  REF_SUPPORT      T1055,T1620        ref>0.0315
+   handles.ntimer                            129  -0.346  REF_SUPPORT      —                  
+   handles.nmutant                           285  -0.311  REF_SUPPORT      T1480.002          ref>273
+   pslist.avg_threads                      10.16  -0.294  REF_SUPPORT      —                  
+   handles.nfile                             867  +0.246  GROUNDED         T1486,T1083        ref>678
+   handles.nkey                              731  +0.227  GROUNDED         T1112,T1547.001    ref>716
+   ldrmodules.not_in_mem                      54  -0.218  REF_SUPPORT      T1055,T1620        ref>52
+
+  Grounded ATT&CK techniques:
+   T1486      Data Encrypted for Impact                            w=1.00 [weak] via handles.nfile
+   T1083      File and Directory Discovery                         w=1.00 [weak] via handles.nfile
+   T1112      Modify Registry                                      w=0.92 [weak] via handles.nkey
+   T1547.001  Boot or Logon Autostart: Registry Run Keys / Startup Folder w=0.92 [weak] via handles.nkey
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact (grounded only): Integrity=1.00, Availability=0.68, Confidentiality=0.35
+
+  Composition of malicious evidence: grounded 57% | confounded 0% | counter-semantic 0% | contextual 43%
+  Interpretation: prediction is consistent with the reference (benign) profile.
+========================================================================
+
+### task=ransomware_vs_malware  true=Ransomware  rule=R2
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : OtherMalware  (p = 0.806)
+  Symbolic verdict : R2 REVIEW_POSSIBLE_FN
+  Malice ratio ρ   : 0.52   Semantic support SSR : 0.20
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   ldrmodules.not_in_load                     43  -0.511  REF_SUPPORT      T1055,T1620        ref>52
+   malfind.commitCharge                 2.34e+04  -0.505  REF_SUPPORT      T1055              ref>111
+   ldrmodules.not_in_mem_avg             0.02684  +0.478  COUNTER_SEMANTIC T1055,T1620        ref>0.0315
+   handles.nfile                             854  +0.338  GROUNDED         T1486,T1083        ref>678
+   ldrmodules.not_in_init                     82  -0.322  REF_SUPPORT      T1055,T1620        ref>94
+   handles.nsemaphore                        671  +0.262  CONTEXTUAL       —                  
+   handles.nmutant                           262  -0.256  REF_SUPPORT      T1480.002          ref>273
+   pslist.avg_threads                      9.182  +0.231  CONTEXTUAL       —                  
+   handles.nkey                              710  +0.216  COUNTER_SEMANTIC T1112,T1547.001    ref>716
+   ldrmodules.not_in_load_avg            0.02684  +0.183  COUNTER_SEMANTIC T1055,T1620        ref>0.0315
+
+  Grounded ATT&CK techniques:
+   T1486      Data Encrypted for Impact                            w=1.00 [weak] via handles.nfile
+   T1083      File and Directory Discovery                         w=1.00 [weak] via handles.nfile
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact (grounded only): Integrity=1.00, Availability=1.00, Confidentiality=1.00
+
+  Composition of malicious evidence: grounded 20% | confounded 0% | counter-semantic 51% | contextual 29%
+  Interpretation: predicted benign, but substantial malicious evidence remains — analyst review (possible false negative).
+========================================================================
+
+### task=ransomware_vs_malware  true=Ransomware  rule=R3
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : OtherMalware  (p = 0.852)
+  Symbolic verdict : R3 REF_LOW_CONFIDENCE
+  Malice ratio ρ   : 0.34   Semantic support SSR : 0.49
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   ldrmodules.not_in_load_avg            0.03054  -0.695  REF_SUPPORT      T1055,T1620        ref>0.0315
+   handles.ntimer                            129  -0.355  REF_SUPPORT      —                  
+   handles.nsemaphore                        704  +0.337  CONTEXTUAL       —                  
+   handles.nmutant                           285  -0.319  REF_SUPPORT      T1480.002          ref>273
+   handles.nsection                          198  +0.309  GROUNDED         T1055              ref>189
+   ldrmodules.not_in_init_avg             0.0543  -0.273  REF_SUPPORT      T1055,T1620        ref>0.0567
+   ldrmodules.not_in_load                     54  -0.262  REF_SUPPORT      T1055,T1620        ref>52
+   handles.nkey                              731  +0.231  GROUNDED         T1112,T1547.001    ref>716
+   svcscan.nactive                           123  +0.220  COUNTER_SEMANTIC T1489              ref<118
+   ldrmodules.not_in_mem_avg             0.03054  -0.219  REF_SUPPORT      T1055,T1620        ref>0.0315
+
+  Grounded ATT&CK techniques:
+   T1055      Process Injection                                    w=1.00 [weak] via handles.nsection
+   T1112      Modify Registry                                      w=0.75 [weak] via handles.nkey
+   T1547.001  Boot or Logon Autostart: Registry Run Keys / Startup Folder w=0.75 [weak] via handles.nkey
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact (grounded only): Integrity=1.00, Confidentiality=0.40, Availability=0.30
+
+  Composition of malicious evidence: grounded 49% | confounded 0% | counter-semantic 20% | contextual 31%
+  Interpretation: predicted benign with mixed evidence — low confidence.
+========================================================================
+
+### task=ransomware_vs_malware  true=Ransomware  rule=R4
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : Ransomware  (p = 0.879)
+  Symbolic verdict : R4 GROUNDED
+  Malice ratio ρ   : 0.78   Semantic support SSR : 0.54
+  Ransomware label : CORROBORATED
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   handles.nfile                             753  +0.587  GROUNDED         T1486,T1083        ref>678
+   malfind.commitCharge                2.299e+04  -0.540  REF_SUPPORT      T1055              ref>111
+   ldrmodules.not_in_mem_avg             0.02525  +0.521  COUNTER_SEMANTIC T1055,T1620        ref>0.0315
+   handles.nkey                              731  +0.471  GROUNDED         T1112,T1547.001    ref>716
+   pslist.avg_threads                      8.385  +0.353  CONTEXTUAL       —                  
+   handles.nmutant                           299  -0.289  REF_SUPPORT      T1480.002          ref>273
+   handles.nsemaphore                        711  +0.277  CONTEXTUAL       —                  
+   malfind.ninjections                       104  +0.275  GROUNDED         T1055,T1620        ref>10
+   malfind.uniqueInjections                14.86  +0.261  GROUNDED         T1055              ref>1.75
+   ldrmodules.not_in_load_avg            0.02525  +0.224  COUNTER_SEMANTIC T1055,T1620        ref>0.0315
+
+  Grounded ATT&CK techniques:
+   T1055      Process Injection                                    w=1.00 [strong] via malfind.ninjections, malfind.uniqueInjections
+   T1620      Reflective Code Loading                              w=0.51 [strong] via malfind.ninjections
+   T1486      Data Encrypted for Impact                            w=0.33 [weak] via handles.nfile
+   T1083      File and Directory Discovery                         w=0.33 [weak] via handles.nfile
+   T1112      Modify Registry                                      w=0.26 [weak] via handles.nkey
+   T1547.001  Boot or Logon Autostart: Registry Run Keys / Startup Folder w=0.26 [weak] via handles.nkey
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact (grounded only): Integrity=1.00, Confidentiality=0.56, Availability=0.25
+
+  Composition of malicious evidence: grounded 54% | confounded 0% | counter-semantic 25% | contextual 21%
+  Interpretation: detection is supported by ATT&CK-consistent behavioural evidence.
+========================================================================
+
+### task=ransomware_vs_malware  true=Ransomware  rule=R5
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : Ransomware  (p = 0.574)
+  Symbolic verdict : R5 PARTIALLY_GROUNDED
+  Malice ratio ρ   : 0.66   Semantic support SSR : 0.21
+  Ransomware label : WEAK
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   handles.nsemaphore                        652  +0.418  CONTEXTUAL       —                  
+   malfind.commitCharge                1.856e+04  -0.397  REF_SUPPORT      T1055              ref>111
+   handles.nfile                             852  +0.318  GROUNDED         T1486,T1083        ref>678
+   ldrmodules.not_in_load                     45  +0.250  COUNTER_SEMANTIC T1055,T1620        ref>52
+   ldrmodules.not_in_load_avg            0.02804  +0.200  COUNTER_SEMANTIC T1055,T1620        ref>0.0315
+   handles.nkey                              701  +0.196  COUNTER_SEMANTIC T1112,T1547.001    ref>716
+   handles.ntimer                            122  -0.141  REF_SUPPORT      —                  
+   pslist.avg_threads                       9.61  +0.132  CONTEXTUAL       —                  
+   handles.nhandles                         8672  -0.127  REF_SUPPORT      —                  
+   handles.nevent                           2917  -0.114  REF_SUPPORT      —                  
+
+  Grounded ATT&CK techniques:
+   T1486      Data Encrypted for Impact                            w=1.00 [weak] via handles.nfile
+   T1083      File and Directory Discovery                         w=1.00 [weak] via handles.nfile
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact (grounded only): Integrity=1.00, Availability=1.00, Confidentiality=1.00
+
+  Composition of malicious evidence: grounded 21% | confounded 0% | counter-semantic 43% | contextual 36%
+  Interpretation: detection is only partly supported by ATT&CK-consistent evidence.
+========================================================================
+
+### task=ransomware_vs_malware  true=Ransomware  rule=R6
+========================================================================
+  Value-aware ATT&CK verifier — report
+  Knowledge: ATT&CK v20.1 (attack.mitre.org, checked 2026-11-12)
+========================================================================
+  Model prediction : Ransomware  (p = 0.865)
+  Symbolic verdict : R6 UNGROUNDED
+  Malice ratio ρ   : 0.81   Semantic support SSR : 0.00
+  Ransomware label : NOT_CORROBORATED
+
+  Top evidence (malice SHAP > 0 pushes toward malicious):
+   callbacks.ncallbacks                       55  +1.108  COUNTER_SEMANTIC T1014              ref>88
+   handles.nthread                           811  +0.500  COUNTER_SEMANTIC T1055              ref>831
+   svcscan.nactive                           123  +0.345  COUNTER_SEMANTIC T1489              ref<118
+   handles.nmutant                           267  -0.277  REF_SUPPORT      T1480.002          ref>273
+   handles.nsemaphore                        647  +0.265  CONTEXTUAL       —                  
+   handles.nsection                          184  +0.243  COUNTER_SEMANTIC T1055              ref>189
+   ldrmodules.not_in_load                     63  -0.239  REF_SUPPORT      T1055,T1620        ref>52
+   handles.nfile                             669  +0.203  COUNTER_SEMANTIC T1486,T1083        ref>678
+   handles.avg_handles_per_proc              205  +0.168  CONTEXTUAL       —                  
+   ldrmodules.not_in_mem                      63  -0.142  REF_SUPPORT      T1055,T1620        ref>52
+
+  Grounded ATT&CK techniques:
+   none — no top feature deviates in the direction its technique implies
+  Not assessable from these features: T1490, T1041, T1071
+  CIA impact: not assessable (no grounded technique)
+
+  Composition of malicious evidence: grounded 0% | confounded 0% | counter-semantic 85% | contextual 15%
+  Interpretation: statistical-only detection: the model's evidence has no ATT&CK-consistent behavioural reading (contextual / counter-semantic / confounded features).
+========================================================================
